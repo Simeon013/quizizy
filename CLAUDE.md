@@ -77,6 +77,15 @@ Mécanisme intégré de Laravel (`Password::sendResetLink` / `Password::reset`, 
 - Emails aux couleurs du cahier : gabarits publiés dans `resources/views/vendor/mail/html` (papier quadrillé, marge rouge, bouton encre), polices système (les messageries ignorent les polices web). Phrases anglaises des notifications traduites dans `lang/fr.json`.
 - **L'envoi réel n'est pas configuré** : `MAIL_MAILER=log` écrit les emails dans `storage/logs/laravel.log`. À régler (`MAIL_*`) avant la mise en ligne.
 
+## Images de partage (3 décembre 2026)
+
+L'aperçu d'un lien collé dans WhatsApp, Facebook ou un SMS : titre, description et image **dans le HTML servi** (`app.blade.php`), car les robots d'aperçu n'exécutent pas le JavaScript. Chaque page publique passe sa fiche par `withViewData('partage', …)` (accueil, matière, quiz, `/rejoindre`) ; sans fiche, celle de l'accueil. **Un brouillon n'a ni fiche ni image** (404).
+
+- `App\Partage\Partage` : les fiches et leur adresse, `/partage/<type>/<clé>-<empreinte>.jpg`. L'empreinte suit ce qui est écrit sur l'image : un titre modifié change l'adresse, et les réseaux (qui gardent une image par adresse) redemandent la nouvelle. **Après un changement du dessin, incrémenter `Partage::GABARIT`.**
+- `GenerateurPartage` (GD, 1200 × 630) : une page du cahier (quadrillage, marge rouge, trous), intercalaire de la matière, titre au feutre avec surligneur (trois lignes au plus, points de suspension au-delà), note au stylo vert, Gribouille (même géométrie que `lib/gribouille.js` : « ? » curieux, ou « ! » rieur pour l'accueil et le direct), post-it. Dessiné au double puis réduit, pour adoucir les bords. Polices statiques dans `resources/polices/` (licences dans `LISEZMOI.md`), converties depuis `@fontsource` : GD ne lit ni le WOFF2 ni les polices variables.
+- `PartageController` : dessine à la première demande, efface l'image précédente de la même page, écrit le fichier dans `public/partage` (ignoré par git), servi ensuite en statique. **Empreinte inconnue : redirection vers l'actuelle, rien n'est écrit** (sinon, disque rempli en variant l'adresse). Limite `partage`.
+- Sur la copie, « Défier un ami » partage **le quiz** (jamais la copie, qui reste à soi) avec la note : « J'ai eu 8/10 à « … ». À toi ! » (`navigator.share`, sinon message copié). Seulement pour un quiz publié.
+
 ## Contenu
 
 `database/seeders/contenu/*.php` : une matière par fichier, **le premier choix de chaque question est le bon** (mélangé à l'affichage). `ContenuSeeder` met à jour par slug et peut tourner en production ; il ne remplace jamais les questions d'un quiz déjà joué (la suppression effacerait les réponses en cascade). Chaque question a 4 choix, une explication et un indice : un test le vérifie. **Aucun chiffre ni fait sans être sûr** : une phrase non vérifiée (« popularisée par Baudelaire ») a été retirée.
@@ -115,4 +124,4 @@ Vérifier le rendu à 375 et 1280 px, en clair et en sombre, sans débordement h
 2. **Fait** : mode en direct (voir plus haut). À envisager : Pusher si l'interrogation régulière devient trop lourde pour l'hébergement (au-delà de quelques dizaines de joueurs), limites de l'offre gratuite à vérifier.
 3. **Fait** : l'atelier (voir plus haut). Jamais essayé avec une vraie clé d'API dans cette session : la qualité des questions proposées reste à juger sur de vrais textes.
 4. **Fait** : mot de passe oublié (voir plus haut ; l'envoi d'emails reste à configurer à la mise en ligne).
-5. Images de partage, administration.
+5. **Fait** : images de partage (voir plus haut). Reste : l'administration.

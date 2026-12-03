@@ -7,6 +7,7 @@ use App\Direct\Vues;
 use App\Models\Participant;
 use App\Models\Quiz;
 use App\Models\Salle;
+use App\Partage\Partage;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -28,7 +29,7 @@ class DirectController extends Controller
     {
         return Inertia::render('Direct/Rejoindre', [
             'code' => preg_replace('/\D/', '', (string) $request->query('code', '')),
-        ]);
+        ])->withViewData('partage', Partage::rejoindre());
     }
 
     public function rejoindre(Request $request): RedirectResponse

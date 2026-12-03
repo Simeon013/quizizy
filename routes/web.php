@@ -7,13 +7,21 @@ use App\Http\Controllers\Auth\MotDePasseController;
 use App\Http\Controllers\CahierController;
 use App\Http\Controllers\CatalogueController;
 use App\Http\Controllers\DirectController;
+use App\Http\Controllers\PartageController;
 use App\Http\Controllers\PartieController;
+use App\Partage\Partage;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [CatalogueController::class, 'accueil'])->name('accueil');
 Route::get('/matieres', [CatalogueController::class, 'index'])->name('matieres');
 Route::get('/matieres/{matiere}', [CatalogueController::class, 'matiere'])->name('matieres.show');
 Route::get('/quiz/{quiz}', [CatalogueController::class, 'quiz'])->name('quiz.show');
+
+// Image d'aperçu d'un lien (WhatsApp, Facebook…), écrite dans public/partage après la première demande.
+Route::get('/partage/{type}/{fichier}', [PartageController::class, 'image'])
+    ->whereIn('type', Partage::TYPES)
+    ->where('fichier', '[a-z0-9-]+\.jpg')
+    ->middleware('throttle:partage')->name('partage.image');
 
 // Jouer : ouvert aux invités, la partie est alors liée à leur session.
 Route::post('/quiz/{quiz}/parties', [PartieController::class, 'demarrer'])

@@ -6,6 +6,7 @@ use App\Models\Matiere;
 use App\Models\Partie;
 use App\Models\Question;
 use App\Models\Quiz;
+use App\Partage\Partage;
 use Illuminate\Http\Request;
 use Inertia\Inertia;
 use Inertia\Response;
@@ -20,7 +21,7 @@ class CatalogueController extends Controller
         return Inertia::render('Accueil', [
             'matieres' => $this->listeMatieres(),
             'questionsEnTout' => Question::count(),
-        ]);
+        ])->withViewData('partage', Partage::accueil());
     }
 
     private function listeMatieres(): array
@@ -51,7 +52,7 @@ class CatalogueController extends Controller
                 'questions' => min($q->questions_count, (int) config('eureka.questions_par_partie')),
                 'meilleure' => $termines[$q->id] ?? null,
             ])->all(),
-        ]);
+        ])->withViewData('partage', Partage::matiere($matiere));
     }
 
     public function quiz(Request $request, Quiz $quiz): Response
@@ -77,7 +78,7 @@ class CatalogueController extends Controller
             'matiere' => $quiz->matiere->resume(),
             'meilleure' => $this->terminesParQuiz($request)[$quiz->id] ?? null,
             'enCours' => $enCours,
-        ]);
+        ])->withViewData('partage', $quiz->publie ? Partage::quiz($quiz) : null); // un brouillon ne se partage pas
     }
 
     /**

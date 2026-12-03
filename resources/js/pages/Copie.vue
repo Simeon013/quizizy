@@ -1,7 +1,7 @@
 <script setup>
 /** La copie rendue : la note au stylo rouge, le tampon, le mot vert, le corrigé. */
 import { Head, Link, router } from '@inertiajs/vue3';
-import { computed, onMounted } from 'vue';
+import { computed, onMounted, ref } from 'vue';
 import ChoixReponse from '../composants/ChoixReponse.vue';
 import Gommette from '../composants/Gommette.vue';
 import Gribouille from '../composants/Gribouille.vue';
@@ -32,6 +32,28 @@ const pose = computed(() => (ratio.value >= 0.8 ? 'bravo' : ratio.value >= 0.5 ?
 const erreurs = computed(() => props.questions.filter((q) => !q.juste).length);
 
 const rejouer = () => router.post(`/quiz/${props.partie.quiz}/parties`);
+
+// Défier un ami : on partage le quiz (jamais la copie, qui reste à soi), avec sa note.
+const defiCopie = ref(false);
+async function defier() {
+    const url = `${window.location.origin}/quiz/${props.partie.quiz}`;
+    const text = `J'ai eu ${props.partie.bonnes}/${props.partie.total} à « ${props.partie.titre} » sur Eurêka. À toi !`;
+    if (navigator.share) {
+        try {
+            await navigator.share({ title: props.partie.titre, text, url });
+            return;
+        } catch (e) {
+            if (e?.name === 'AbortError') return; // partage refermé : rien à faire
+        }
+    }
+    try {
+        await navigator.clipboard.writeText(`${text} ${url}`);
+        defiCopie.value = true;
+        setTimeout(() => (defiCopie.value = false), 3000);
+    } catch {
+        window.prompt('Copie ce message pour défier un ami :', `${text} ${url}`);
+    }
+}
 
 onMounted(async () => {
     // Le tampon touche la feuille 0,4 s + l'élan après l'arrivée sur la page.
@@ -85,6 +107,10 @@ const etat = (c) => (c.juste ? 'juste' : 'fausse');
                 </div>
                 <div class="copie-actions">
                     <button v-if="partie.quiz" type="button" class="btn btn-plein" @click="rejouer">Refaire ce quiz</button>
+                    <button v-if="partie.quiz && partie.partageable" type="button" class="btn" @click="defier">
+                        {{ defiCopie ? 'Message copié, à coller où tu veux' : 'Défier un ami' }}
+                    </button>
+                    <p class="sr-only" aria-live="polite">{{ defiCopie ? 'Message de défi copié.' : '' }}</p>
                     <Link v-if="partie.matiere" :href="`/matieres/${partie.matiere.slug}`" class="btn">Autres quiz de {{ partie.matiere.nom }}</Link>
                     <Link v-if="!invite" href="/cahier" class="btn btn-discret">Mon cahier</Link>
                     <Link v-else href="/matieres" class="btn btn-discret">Toutes les matières</Link>

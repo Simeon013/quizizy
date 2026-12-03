@@ -142,6 +142,8 @@ class PartieController extends Controller
             'points' => $partie->points,
             'serie' => $partie->serie,
             'quiz' => $partie->quiz?->slug,
+            // Seul un quiz publié se partage : un brouillon n'est jouable que par son auteur.
+            'partageable' => (bool) $partie->quiz?->publie,
             'matiere' => $partie->quiz?->matiere->resume(),
         ];
     }

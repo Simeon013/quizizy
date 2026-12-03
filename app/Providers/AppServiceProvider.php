@@ -24,6 +24,8 @@ class AppServiceProvider extends ServiceProvider
             Limit::perMinute(20)->by('parties-minute|'.$r->ip()),
             Limit::perDay(400)->by('parties-jour|'.$r->ip()),
         ]);
+        // Dessiner une image coûte : les réseaux n'en demandent qu'une par adresse.
+        RateLimiter::for('partage', fn (Request $r) => Limit::perMinute(30)->by('partage|'.$r->ip()));
         RateLimiter::for('jeu', fn (Request $r) => Limit::perMinute(180)->by('jeu|'.$r->ip()));
         // En direct, toute une classe partage souvent la même adresse IP (même box,
         // même réseau d'école) : on compte par joueur (ou par compte pour l'animateur),
