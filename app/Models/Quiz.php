@@ -42,4 +42,10 @@ class Quiz extends Model
     {
         return $this->hasMany(Question::class)->orderBy('ordre');
     }
+
+    /** @return HasMany<Partie, $this> */
+    public function parties(): HasMany
+    {
+        return $this->hasMany(Partie::class);
+    }
 }

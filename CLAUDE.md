@@ -86,6 +86,15 @@ L'aperçu d'un lien collé dans WhatsApp, Facebook ou un SMS : titre, descriptio
 - `PartageController` : dessine à la première demande, efface l'image précédente de la même page, écrit le fichier dans `public/partage` (ignoré par git), servi ensuite en statique. **Empreinte inconnue : redirection vers l'actuelle, rien n'est écrit** (sinon, disque rempli en variant l'adresse). Limite `partage`.
 - Sur la copie, « Défier un ami » partage **le quiz** (jamais la copie, qui reste à soi) avec la note : « J'ai eu 8/10 à « … ». À toi ! » (`navigator.share`, sinon message copié). Seulement pour un quiz publié.
 
+## Administration (3 décembre 2026)
+
+`/admin`, réservée aux comptes `is_admin` (middleware `admin` : **404 pour tout autre**, pas 403). Donner l'accès : `php artisan eureka:admin <email>` (`--retirer` pour l'ôter) ; c'est le seul chemin, `is_admin` reste hors de `#[Fillable]`. Lien « Admin » dans le menu des seuls administrateurs. Quatre intercalaires (`composants/admin/CadreAdmin.vue`, `Admin\AdminController`) :
+
+- **Fréquentation** : copies rendues (dont sans compte), parties commencées, comptes actifs et créés, salles et joueurs en direct, quiz d'atelier hors catalogue, histogramme par jour, quiz les plus joués. Période de 7, 30 ou 90 jours, en journées locales ramenées en UTC (`App\Admin\Periode`, comme le quota de l'atelier).
+- **Atelier** : les quiz d'atelier publiés, non mis au catalogue en premier ; « Mettre au catalogue » / « Retirer ». Les brouillons ne sont que comptés : ils appartiennent à leur auteur.
+- **Coût de l'IA** : journal `generations`, coût **estimé** d'après `eureka.atelier.prix` (prix publics en dollars par million de jetons, relevés le 3/12/2026 : à revoir s'ils changent ; un modèle absent est signalé et hors estimation). Comptes qui en demandent le plus, dernières demandes déclinées ou en échec.
+- **Comptes** : nom, adresse **masquée** (`s•••@domaine`), inscription, dernière partie, copies, quiz écrits, propositions IA ; recherche par nom (`%` et `_` cherchés tels quels). Jamais une adresse entière, ni le contenu d'une copie.
+
 ## Contenu
 
 `database/seeders/contenu/*.php` : une matière par fichier, **le premier choix de chaque question est le bon** (mélangé à l'affichage). `ContenuSeeder` met à jour par slug et peut tourner en production ; il ne remplace jamais les questions d'un quiz déjà joué (la suppression effacerait les réponses en cascade). Chaque question a 4 choix, une explication et un indice : un test le vérifie. **Aucun chiffre ni fait sans être sûr** : une phrase non vérifiée (« popularisée par Baudelaire ») a été retirée.
@@ -124,4 +133,4 @@ Vérifier le rendu à 375 et 1280 px, en clair et en sombre, sans débordement h
 2. **Fait** : mode en direct (voir plus haut). À envisager : Pusher si l'interrogation régulière devient trop lourde pour l'hébergement (au-delà de quelques dizaines de joueurs), limites de l'offre gratuite à vérifier.
 3. **Fait** : l'atelier (voir plus haut). Jamais essayé avec une vraie clé d'API dans cette session : la qualité des questions proposées reste à juger sur de vrais textes.
 4. **Fait** : mot de passe oublié (voir plus haut ; l'envoi d'emails reste à configurer à la mise en ligne).
-5. **Fait** : images de partage (voir plus haut). Reste : l'administration.
+5. **Fait** : images de partage et administration (voir plus haut).

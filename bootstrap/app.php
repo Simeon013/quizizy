@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Middleware\EnTetesSecurite;
+use App\Http\Middleware\EstAdmin;
 use App\Http\Middleware\HandleInertiaRequests;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -20,6 +21,7 @@ return Application::configure(basePath: dirname(__DIR__))
             HandleInertiaRequests::class,
             EnTetesSecurite::class,
         ]);
+        $middleware->alias(['admin' => EstAdmin::class]);
         $middleware->redirectGuestsTo(fn () => route('connexion'));
         $middleware->redirectUsersTo(fn () => route('cahier'));
     })

@@ -15,7 +15,7 @@ class HandleInertiaRequests extends Middleware
 
         return [
             ...parent::share($request),
-            'utilisateur' => $user ? ['nom' => $user->name] : null,
+            'utilisateur' => $user ? ['nom' => $user->name, 'admin' => (bool) $user->is_admin] : null,
             'flash' => [
                 'succes' => fn () => $request->session()->get('succes'),
                 'alerte' => fn () => $request->session()->get('alerte'),

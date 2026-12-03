@@ -46,6 +46,18 @@ class User extends Authenticatable
         return $this->hasMany(Partie::class);
     }
 
+    /** Les quiz écrits dans l'atelier. @return HasMany<Quiz, $this> */
+    public function quizEcrits(): HasMany
+    {
+        return $this->hasMany(Quiz::class, 'auteur_id');
+    }
+
+    /** @return HasMany<Generation, $this> */
+    public function generations(): HasMany
+    {
+        return $this->hasMany(Generation::class);
+    }
+
     /** @return HasMany<Gommette, $this> */
     public function gommettes(): HasMany
     {

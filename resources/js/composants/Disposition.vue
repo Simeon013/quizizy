@@ -22,6 +22,7 @@ const liens = computed(() => [
               { href: '/a-revoir', texte: 'À revoir' },
               { href: '/bulletin', texte: 'Bulletin' },
               { href: '/atelier', texte: 'Atelier' },
+              ...(utilisateur.value.admin ? [{ href: '/admin', texte: 'Admin' }] : []),
           ]
         : []),
 ]);
@@ -117,6 +118,7 @@ const deconnecter = () => router.post('/deconnexion');
     margin-left: auto;
 }
 .nav-lien {
+    white-space: nowrap;
     font-weight: 700;
     color: var(--encre);
     text-decoration: none;
@@ -182,6 +184,10 @@ const deconnecter = () => router.post('/deconnexion');
 @media (min-width: 1100px) {
     .nav {
         display: flex;
+        gap: 0;
+    }
+    .nav-lien {
+        padding-inline: 9px;
     }
     .entete-outils {
         margin-left: 8px;

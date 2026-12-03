@@ -21,5 +21,15 @@ return [
         // Générations par compte et par jour (chaque appel coûte) ; les administrateurs n'ont pas de limite.
         'generations_par_jour' => (int) env('EUREKA_GENERATIONS_PAR_JOUR', 5),
         'source_max' => 12000,
+        // Prix publics de l'API, en dollars par million de jetons [entrée, sortie], relevés
+        // le 3/12/2026. Servent à estimer le coût dans l'administration ; un modèle absent
+        // de la liste n'a pas d'estimation. À revoir si les prix changent.
+        'prix' => [
+            'claude-opus-5-5' => [4.0, 20.0],
+            'claude-opus-5' => [5.0, 25.0],
+            'claude-opus-4-8' => [5.0, 25.0],
+            'claude-sonnet-5-5' => [2.0, 10.0],
+            'claude-haiku-5-5' => [0.10, 0.50],
+        ],
     ],
 ];

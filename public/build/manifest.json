@@ -1,6 +1,6 @@
 {
-  "_AttenteRedaction-BsFXEQGo.js": {
-    "file": "assets/AttenteRedaction-BsFXEQGo.js",
+  "_AttenteRedaction-93MGVUCH.js": {
+    "file": "assets/AttenteRedaction-93MGVUCH.js",
     "name": "AttenteRedaction",
     "imports": [
       "__plugin-vue_export-helper-CS6j5NdQ.js",
@@ -13,6 +13,34 @@
   "_AttenteRedaction-C3__HZSr.css": {
     "file": "assets/AttenteRedaction-C3__HZSr.css",
     "src": "_AttenteRedaction-C3__HZSr.css"
+  },
+  "_Barres-Cr-J2X_a.css": {
+    "file": "assets/Barres-Cr-J2X_a.css",
+    "src": "_Barres-Cr-J2X_a.css"
+  },
+  "_Barres-cuRFrdCP.js": {
+    "file": "assets/Barres-cuRFrdCP.js",
+    "name": "Barres",
+    "imports": [
+      "__plugin-vue_export-helper-CS6j5NdQ.js"
+    ],
+    "css": [
+      "assets/Barres-Cr-J2X_a.css"
+    ]
+  },
+  "_CadreAdmin-CZL7ioV8.css": {
+    "file": "assets/CadreAdmin-CZL7ioV8.css",
+    "src": "_CadreAdmin-CZL7ioV8.css"
+  },
+  "_CadreAdmin-CmrYqZ4F.js": {
+    "file": "assets/CadreAdmin-CmrYqZ4F.js",
+    "name": "CadreAdmin",
+    "imports": [
+      "__plugin-vue_export-helper-CS6j5NdQ.js"
+    ],
+    "css": [
+      "assets/CadreAdmin-CZL7ioV8.css"
+    ]
   },
   "_Ecrit-246Ezx6J.js": {
     "file": "assets/Ecrit-246Ezx6J.js",
@@ -170,7 +198,7 @@
     "isDynamicEntry": true
   },
   "resources/js/app.js": {
-    "file": "assets/app-BNYuGRfP.js",
+    "file": "assets/app-CCb74gQm.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
@@ -181,6 +209,10 @@
     "dynamicImports": [
       "resources/js/pages/ARevoir.vue",
       "resources/js/pages/Accueil.vue",
+      "resources/js/pages/Admin/Apercu.vue",
+      "resources/js/pages/Admin/Atelier.vue",
+      "resources/js/pages/Admin/Comptes.vue",
+      "resources/js/pages/Admin/Ia.vue",
       "resources/js/pages/Atelier/Index.vue",
       "resources/js/pages/Atelier/Nouveau.vue",
       "resources/js/pages/Atelier/Quiz.vue",
@@ -201,7 +233,7 @@
       "resources/js/pages/Quiz.vue"
     ],
     "css": [
-      "assets/app-BFRq_pfr.css"
+      "assets/app-yMTLrCQb.css"
     ],
     "assets": [
       "assets/permanent-marker-latin-400-normal-BF23djCy.woff2",
@@ -215,7 +247,7 @@
     ]
   },
   "resources/js/pages/ARevoir.vue": {
-    "file": "assets/ARevoir-HkCWcNlQ.js",
+    "file": "assets/ARevoir-XTKJ3M4s.js",
     "name": "ARevoir",
     "src": "resources/js/pages/ARevoir.vue",
     "isDynamicEntry": true,
@@ -228,7 +260,7 @@
     ]
   },
   "resources/js/pages/Accueil.vue": {
-    "file": "assets/Accueil-tbXUNxWB.js",
+    "file": "assets/Accueil-1YhadluE.js",
     "name": "Accueil",
     "src": "resources/js/pages/Accueil.vue",
     "isDynamicEntry": true,
@@ -245,8 +277,62 @@
       "assets/Accueil-Dvffno7H.css"
     ]
   },
+  "resources/js/pages/Admin/Apercu.vue": {
+    "file": "assets/Apercu-8gjs26uB.js",
+    "name": "Apercu",
+    "src": "resources/js/pages/Admin/Apercu.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-CS6j5NdQ.js",
+      "_Barres-cuRFrdCP.js",
+      "_CadreAdmin-CmrYqZ4F.js"
+    ],
+    "css": [
+      "assets/Apercu-B0Bl7i7N.css"
+    ]
+  },
+  "resources/js/pages/Admin/Atelier.vue": {
+    "file": "assets/Atelier-CaSWXC8b.js",
+    "name": "Atelier",
+    "src": "resources/js/pages/Admin/Atelier.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-CS6j5NdQ.js",
+      "_CadreAdmin-CmrYqZ4F.js"
+    ],
+    "css": [
+      "assets/Atelier-uehDKhiS.css"
+    ]
+  },
+  "resources/js/pages/Admin/Comptes.vue": {
+    "file": "assets/Comptes-CgG7-umT.js",
+    "name": "Comptes",
+    "src": "resources/js/pages/Admin/Comptes.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-CS6j5NdQ.js",
+      "_CadreAdmin-CmrYqZ4F.js"
+    ],
+    "css": [
+      "assets/Comptes-DlIUNzyo.css"
+    ]
+  },
+  "resources/js/pages/Admin/Ia.vue": {
+    "file": "assets/Ia-DpEzbz2v.js",
+    "name": "Ia",
+    "src": "resources/js/pages/Admin/Ia.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-CS6j5NdQ.js",
+      "_Barres-cuRFrdCP.js",
+      "_CadreAdmin-CmrYqZ4F.js"
+    ],
+    "css": [
+      "assets/Ia-Bqw6a6q4.css"
+    ]
+  },
   "resources/js/pages/Atelier/Index.vue": {
-    "file": "assets/Index-wuoI16DY.js",
+    "file": "assets/Index-D0yqQZuH.js",
     "name": "Index",
     "src": "resources/js/pages/Atelier/Index.vue",
     "isDynamicEntry": true,
@@ -259,33 +345,33 @@
     ]
   },
   "resources/js/pages/Atelier/Nouveau.vue": {
-    "file": "assets/Nouveau-YsnL_4eX.js",
+    "file": "assets/Nouveau-Cb1R_NEE.js",
     "name": "Nouveau",
     "src": "resources/js/pages/Atelier/Nouveau.vue",
     "isDynamicEntry": true,
     "imports": [
       "__plugin-vue_export-helper-CS6j5NdQ.js",
-      "_AttenteRedaction-BsFXEQGo.js"
+      "_AttenteRedaction-93MGVUCH.js"
     ],
     "css": [
       "assets/Nouveau-CgmPQkA8.css"
     ]
   },
   "resources/js/pages/Atelier/Quiz.vue": {
-    "file": "assets/Quiz-SGVN19Vj.js",
+    "file": "assets/Quiz-De3NBqMR.js",
     "name": "Quiz",
     "src": "resources/js/pages/Atelier/Quiz.vue",
     "isDynamicEntry": true,
     "imports": [
       "__plugin-vue_export-helper-CS6j5NdQ.js",
-      "_AttenteRedaction-BsFXEQGo.js"
+      "_AttenteRedaction-93MGVUCH.js"
     ],
     "css": [
       "assets/Quiz-BMcvzp5V.css"
     ]
   },
   "resources/js/pages/Auth/Connexion.vue": {
-    "file": "assets/Connexion-BLnaS3S-.js",
+    "file": "assets/Connexion-CzmYGl0a.js",
     "name": "Connexion",
     "src": "resources/js/pages/Auth/Connexion.vue",
     "isDynamicEntry": true,
@@ -298,7 +384,7 @@
     ]
   },
   "resources/js/pages/Auth/Inscription.vue": {
-    "file": "assets/Inscription-W0j0TEuO.js",
+    "file": "assets/Inscription-CXqubWmn.js",
     "name": "Inscription",
     "src": "resources/js/pages/Auth/Inscription.vue",
     "isDynamicEntry": true,
@@ -311,7 +397,7 @@
     ]
   },
   "resources/js/pages/Auth/NouveauMotDePasse.vue": {
-    "file": "assets/NouveauMotDePasse-DuBHzvVI.js",
+    "file": "assets/NouveauMotDePasse-DYfn7Yte.js",
     "name": "NouveauMotDePasse",
     "src": "resources/js/pages/Auth/NouveauMotDePasse.vue",
     "isDynamicEntry": true,
@@ -324,7 +410,7 @@
     ]
   },
   "resources/js/pages/Auth/Oubli.vue": {
-    "file": "assets/Oubli-BkYzDMqa.js",
+    "file": "assets/Oubli-DCuWcjU9.js",
     "name": "Oubli",
     "src": "resources/js/pages/Auth/Oubli.vue",
     "isDynamicEntry": true,
@@ -350,7 +436,7 @@
     ]
   },
   "resources/js/pages/Cahier.vue": {
-    "file": "assets/Cahier-Bn565oP_.js",
+    "file": "assets/Cahier-CAWf5Hvb.js",
     "name": "Cahier",
     "src": "resources/js/pages/Cahier.vue",
     "isDynamicEntry": true,
@@ -364,7 +450,7 @@
     ]
   },
   "resources/js/pages/Copie.vue": {
-    "file": "assets/Copie-DzFJVW3R.js",
+    "file": "assets/Copie-Cy80kgZ8.js",
     "name": "Copie",
     "src": "resources/js/pages/Copie.vue",
     "isDynamicEntry": true,
@@ -383,7 +469,7 @@
     ]
   },
   "resources/js/pages/Direct/Ecran.vue": {
-    "file": "assets/Ecran-CrN9KvcW.js",
+    "file": "assets/Ecran-CXigCGUQ.js",
     "name": "Ecran",
     "src": "resources/js/pages/Direct/Ecran.vue",
     "isDynamicEntry": true,
@@ -403,7 +489,7 @@
     ]
   },
   "resources/js/pages/Direct/Manette.vue": {
-    "file": "assets/Manette-BWDoqtHN.js",
+    "file": "assets/Manette-CGy4vIfx.js",
     "name": "Manette",
     "src": "resources/js/pages/Direct/Manette.vue",
     "isDynamicEntry": true,
@@ -418,7 +504,7 @@
     ]
   },
   "resources/js/pages/Direct/Rejoindre.vue": {
-    "file": "assets/Rejoindre-D5Qs9AHf.js",
+    "file": "assets/Rejoindre-CFJn7c0R.js",
     "name": "Rejoindre",
     "src": "resources/js/pages/Direct/Rejoindre.vue",
     "isDynamicEntry": true,
@@ -431,7 +517,7 @@
     ]
   },
   "resources/js/pages/Erreur.vue": {
-    "file": "assets/Erreur-ArWszN9V.js",
+    "file": "assets/Erreur-DjiQtqtG.js",
     "name": "Erreur",
     "src": "resources/js/pages/Erreur.vue",
     "isDynamicEntry": true,
@@ -468,7 +554,7 @@
     ]
   },
   "resources/js/pages/Partie.vue": {
-    "file": "assets/Partie-D5cV5zlF.js",
+    "file": "assets/Partie-DtizSn7r.js",
     "name": "Partie",
     "src": "resources/js/pages/Partie.vue",
     "isDynamicEntry": true,
@@ -485,7 +571,7 @@
     ]
   },
   "resources/js/pages/Quiz.vue": {
-    "file": "assets/Quiz-D97l6Sdf.js",
+    "file": "assets/Quiz-TlRWeCU-.js",
     "name": "Quiz",
     "src": "resources/js/pages/Quiz.vue",
     "isDynamicEntry": true,

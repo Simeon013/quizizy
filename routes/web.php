@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\AdminController;
 use App\Http\Controllers\AtelierController;
 use App\Http\Controllers\Auth\ConnexionController;
 use App\Http\Controllers\Auth\InscriptionController;
@@ -70,6 +71,15 @@ Route::middleware('auth')->group(function () {
         Route::post('/{quiz}/publier', 'publier')->name('publier');
         Route::post('/{quiz}/depublier', 'depublier')->name('depublier');
         Route::post('/{quiz}/catalogue', 'catalogue')->name('catalogue');
+    });
+
+    // L'administration : 404 pour qui n'est pas administrateur.
+    Route::prefix('admin')->name('admin.')->middleware('admin')->controller(AdminController::class)->group(function () {
+        Route::get('/', 'apercu')->name('apercu');
+        Route::get('/atelier', 'atelier')->name('atelier');
+        Route::post('/quiz/{quiz}/catalogue', 'catalogue')->name('catalogue');
+        Route::get('/ia', 'ia')->name('ia');
+        Route::get('/comptes', 'comptes')->name('comptes');
     });
 
     Route::get('/cahier', [CahierController::class, 'cahier'])->name('cahier');
