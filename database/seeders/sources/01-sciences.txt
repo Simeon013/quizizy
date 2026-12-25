@@ -1,0 +1,496 @@
+@nom Sciences
+@slug sciences
+@onglet ciel
+@description Le corps humain, la Terre et le ciel au-dessus de nos têtes.
+
+# Le corps humain | le-corps-humain | Os, organes et sens : ce qui se passe sous la peau.
+
+Q: Combien d'os compte le squelette d'un adulte ?
+= 206
+- 186
+- 250
+- 300
+E: Un adulte compte 206 os. Un nouveau-né en a davantage : certains se soudent entre eux en grandissant.
+I: Un peu plus de 200.
+
+Q: Quel organe pompe le sang dans tout le corps ?
+= Le cœur
+- Les poumons
+- Le foie
+- Les reins
+E: Le cœur est un muscle qui bat environ 100 000 fois par jour pour faire circuler le sang.
+I: Il bat sans que tu y penses.
+
+Q: Quel est le plus grand organe du corps humain ?
+= La peau
+- Le foie
+- Le cerveau
+- L'intestin grêle
+E: La peau est un organe à part entière. Chez un adulte, elle couvre environ 2 m².
+I: Tu la vois tous les jours.
+
+Q: Quel gaz les poumons font-ils passer dans le sang ?
+= L'oxygène
+- Le dioxyde de carbone
+- L'azote
+- L'hélium
+E: À chaque inspiration, l'oxygène passe des alvéoles des poumons au sang. Le dioxyde de carbone fait le chemin inverse et part à l'expiration.
+I: Sans lui, pas de respiration.
+
+Q: Où se trouve le fémur ?
+= Dans la cuisse
+- Dans le bras
+- Dans le dos
+- Dans le crâne
+E: Le fémur est l'os de la cuisse. C'est le plus long os du corps humain.
+I: C'est le plus long os du corps.
+
+Q: Combien de dents compte la denture complète d'un adulte ?
+= 32
+- 28
+- 24
+- 36
+E: Un adulte a 32 dents en comptant les quatre dents de sagesse. Un enfant a 20 dents de lait.
+I: Les dents de sagesse comptent.
+
+Q: Quel sens dépend des papilles ?
+= Le goût
+- L'odorat
+- Le toucher
+- L'ouïe
+E: Les papilles, surtout présentes sur la langue, abritent les bourgeons du goût.
+I: Elles sont sur la langue.
+
+Q: Quelle partie du sang transporte l'oxygène ?
+= Les globules rouges
+- Les globules blancs
+- Les plaquettes
+- Le plasma
+E: Les globules rouges contiennent l'hémoglobine, qui fixe l'oxygène. Les globules blancs défendent le corps, les plaquettes arrêtent les saignements.
+I: Ils donnent sa couleur au sang.
+
+
+Q: Quels organes filtrent le sang pour fabriquer l'urine ?
+= Les reins
+- Le foie
+- La rate
+- L'estomac
+E: Les deux reins filtrent le sang en continu et rejettent les déchets dans l'urine.
+I: On en a deux, en forme de haricot.
+
+Q: Quel est le plus petit os du corps humain ?
+= L'étrier
+- La rotule
+- La phalange du petit doigt
+- La clavicule
+E: L'étrier, caché dans l'oreille moyenne, mesure environ 3 mm. Il transmet les vibrations du son vers l'oreille interne.
+I: Il est caché dans l'oreille.
+# L'espace et la Terre | l-espace-et-la-terre | Planètes, étoiles et marées : un tour du système solaire.
+
+Q: Quelle planète est la plus proche du Soleil ?
+= Mercure
+- Vénus
+- Mars
+- La Terre
+E: Mercure est la planète la plus proche du Soleil, et aussi la plus petite du système solaire.
+I: C'est aussi la plus petite.
+
+Q: Quelle planète est surnommée « la planète rouge » ?
+= Mars
+- Jupiter
+- Vénus
+- Saturne
+E: Le sol de Mars est riche en oxyde de fer, autrement dit en rouille : c'est ce qui lui donne sa couleur.
+I: Son sol est couvert de rouille.
+
+Q: Combien de temps la Terre met-elle pour faire le tour du Soleil ?
+= Environ 365 jours
+- 24 heures
+- Environ 30 jours
+- Environ 10 ans
+E: La Terre fait le tour du Soleil en un peu plus de 365 jours. Ces quelques heures en trop expliquent l'année bissextile, tous les quatre ans.
+I: C'est la durée d'une année.
+
+Q: Quelle est la plus grande planète du système solaire ?
+= Jupiter
+- Saturne
+- Neptune
+- La Terre
+E: Jupiter est une géante gazeuse : on pourrait y loger plus de 1 000 Terres.
+I: Une géante gazeuse.
+
+Q: Qu'est-ce que le Soleil ?
+= Une étoile
+- Une planète
+- Une comète
+- Un satellite
+E: Le Soleil est une étoile, comme celles que l'on voit la nuit. Elle nous paraît bien plus grosse parce qu'elle est beaucoup plus proche.
+I: Il brille de sa propre lumière.
+
+Q: Combien de planètes compte le système solaire ?
+= 8
+- 9
+- 7
+- 10
+E: Le système solaire compte 8 planètes. Pluton a été reclassée « planète naine » en 2006.
+I: Pluton ne compte plus.
+
+Q: Quel astre provoque surtout les marées ?
+= La Lune
+- Le Soleil
+- Mars
+- Vénus
+E: L'attraction de la Lune soulève les océans. Le Soleil y contribue aussi, mais moins.
+I: Elle tourne autour de la Terre.
+
+Q: Comment s'appelle notre galaxie ?
+= La Voie lactée
+- Andromède
+- La Grande Ourse
+- Orion
+E: Nous vivons dans la Voie lactée. Andromède est la grande galaxie voisine. La Grande Ourse et Orion sont des constellations.
+I: Son nom évoque le lait.
+
+Q: Combien de temps la Terre met-elle pour faire un tour sur elle-même ?
+= Environ 24 heures
+- Environ 12 heures
+- Environ 7 jours
+- Environ 30 jours
+E: Une rotation complète dure environ 24 heures : c'est ce qui fait alterner le jour et la nuit.
+I: La durée d'une journée.
+
+Q: Quelle planète est célèbre pour ses grands anneaux bien visibles ?
+= Saturne
+- Mars
+- Mercure
+- Vénus
+E: Saturne a les anneaux les plus spectaculaires, faits de glace et de poussières. Jupiter, Uranus et Neptune en ont aussi, beaucoup plus discrets.
+I: La sixième planète en partant du Soleil.
+
+# Chimie et matière | chimie-et-matiere | Atomes, éléments et états de la matière.
+
+Q: Quel est le symbole chimique de l'oxygène ?
+= O
+- Ox
+- Og
+- Om
+E: Chaque élément a un symbole d'une ou deux lettres. L'oxygène, c'est simplement O.
+I: Une seule lettre.
+
+Q: Quel élément a pour symbole Fe ?
+= Le fer
+- Le fluor
+- L'étain
+- Le phosphore
+E: Fe vient du latin « ferrum ». Le fluor s'écrit F, l'étain Sn, le phosphore P.
+I: Du latin « ferrum ».
+
+Q: Quel élément a pour symbole Au ?
+= L'or
+- L'argent
+- L'aluminium
+- Le cuivre
+E: Au vient du latin « aurum ». L'argent s'écrit Ag, l'aluminium Al et le cuivre Cu.
+I: Du latin « aurum ».
+
+Q: Quel métal est liquide à température ambiante ?
+= Le mercure
+- Le plomb
+- L'étain
+- Le zinc
+E: Le mercure est le seul métal liquide à température ambiante. On l'utilisait autrefois dans les thermomètres, mais il est toxique.
+I: Il était dans les vieux thermomètres.
+
+Q: Comment appelle-t-on le passage de l'état solide à l'état liquide ?
+= La fusion
+- La solidification
+- L'évaporation
+- La condensation
+E: Le glaçon qui fond subit une fusion. L'inverse, du liquide au solide, s'appelle la solidification.
+I: Ce qui arrive à un glaçon au soleil.
+
+Q: Quelle est la formule chimique de l'eau ?
+= H₂O
+- CO₂
+- O₂
+- NaCl
+E: Une molécule d'eau associe deux atomes d'hydrogène et un atome d'oxygène.
+I: Deux hydrogènes, un oxygène.
+
+Q: Quel gaz est le plus abondant dans l'air que nous respirons ?
+= L'azote
+- L'oxygène
+- Le dioxyde de carbone
+- L'argon
+E: L'air contient environ 78 % d'azote et 21 % d'oxygène. Le reste est surtout de l'argon.
+I: Ce n'est pas celui dont on a besoin pour vivre.
+
+Q: Quel est l'élément le plus léger ?
+= L'hydrogène
+- L'hélium
+- Le lithium
+- Le carbone
+E: L'hydrogène est l'élément numéro 1 du tableau périodique, et le plus léger de tous.
+I: Il ouvre le tableau périodique.
+
+Q: Quel chimiste a publié le premier tableau périodique des éléments, en 1869 ?
+= Dmitri Mendeleïev
+- Marie Curie
+- Antoine Lavoisier
+- Isaac Newton
+E: Le Russe Dmitri Mendeleïev a classé les éléments connus et laissé des cases vides pour ceux qui restaient à découvrir.
+I: Un chimiste russe.
+
+Q: Qu'est-ce que le sel de cuisine, pour un chimiste ?
+= Du chlorure de sodium
+- Du carbonate de calcium
+- Du bicarbonate de soude
+- Du sulfate de cuivre
+E: Le sel de cuisine est du chlorure de sodium, de formule NaCl.
+I: Sa formule est NaCl.
+
+# Physique du quotidien | physique-du-quotidien | Lumière, son, aimants : la science de tous les jours.
+
+Q: Qu'est-ce qui va le plus vite ?
+= La lumière
+- Le son
+- Un avion de ligne
+- Une fusée
+E: La lumière parcourt environ 300 000 km par seconde, le son environ 340 mètres par seconde dans l'air. C'est pour ça qu'on voit l'éclair avant d'entendre le tonnerre.
+I: On voit l'éclair avant d'entendre le tonnerre.
+
+Q: Pourquoi n'entend-on aucun son dans le vide de l'espace ?
+= Le son a besoin de matière pour voyager
+- Le son y va trop vite pour être entendu
+- Le froid gèle les sons
+- La lumière couvre les sons
+E: Le son est une vibration qui se transmet par l'air, l'eau ou un solide. Dans le vide, il n'y a rien pour la porter.
+I: Pas d'air, pas de son.
+
+Q: Que fait un prisme à la lumière blanche ?
+= Il la sépare en plusieurs couleurs
+- Il la rend invisible
+- Il la transforme en électricité
+- Il la rend plus rapide
+E: Comme les gouttes de pluie qui forment l'arc-en-ciel, un prisme sépare la lumière blanche en toutes ses couleurs.
+I: Pense à l'arc-en-ciel.
+
+Q: Quelle force fait tomber les objets vers le sol ?
+= La gravité
+- Le magnétisme
+- Le frottement
+- L'électricité
+E: La gravité attire les objets les uns vers les autres. Celle de la Terre nous retient au sol et garde la Lune en orbite.
+I: Newton et sa pomme.
+
+Q: Quelle unité mesure la puissance d'un appareil électrique ?
+= Le watt
+- Le volt
+- L'ampère
+- L'ohm
+E: Le watt mesure la puissance, le volt la tension, l'ampère l'intensité du courant et l'ohm la résistance.
+I: Elle porte le nom de l'inventeur écossais James Watt.
+
+Q: Lequel de ces métaux est attiré par un aimant ?
+= Le fer
+- L'aluminium
+- Le cuivre
+- L'or
+E: Le fer, le nickel et le cobalt sont attirés par les aimants. L'aluminium, le cuivre et l'or ne le sont pas.
+I: Le métal des clous.
+
+Q: Qu'est-ce qu'un écho ?
+= Un son qui revient après avoir rebondi
+- Un son trop aigu pour l'oreille
+- Un son produit par le vent
+- Un son qui ne s'arrête jamais
+E: Le son rebondit sur une paroi, une falaise ou un mur, et revient jusqu'à nos oreilles un peu plus tard.
+I: Crie face à une falaise.
+
+Q: Pourquoi un vêtement noir chauffe-t-il plus au soleil qu'un vêtement blanc ?
+= Il absorbe davantage la lumière
+- Il est toujours plus épais
+- Il retient la sueur
+- Il bloque le vent
+E: Le noir absorbe presque toute la lumière et la transforme en chaleur ; le blanc en renvoie la plus grande partie.
+I: Le blanc renvoie la lumière.
+
+Q: Que mesure un thermomètre ?
+= La température
+- La pression de l'air
+- L'humidité
+- La vitesse du vent
+E: Le thermomètre mesure la température. La pression se mesure avec un baromètre, l'humidité avec un hygromètre et le vent avec un anémomètre.
+I: Chaud ou froid ?
+
+Q: Pourquoi un énorme bateau en acier flotte-t-il ?
+= Sa coque pleine d'air le rend moins dense que l'eau
+- L'acier est plus léger que l'eau
+- Les moteurs le maintiennent en surface
+- Le sel de la mer le porte, sinon il coulerait
+E: L'acier seul coule. Mais la coque contient beaucoup d'air : l'ensemble est moins dense que l'eau et la poussée d'Archimède le maintient à flot.
+I: Archimède a donné son nom à la poussée qui l'explique.
+
+# Météo et climat | meteo-et-climat | Nuages, vents, saisons et climat de la planète.
+
+Q: Qu'est-ce qui provoque le bruit du tonnerre ?
+= L'air brusquement chauffé par l'éclair
+- Les nuages qui se cognent
+- La pluie qui frappe le sol
+- Le vent qui siffle dans les nuages
+E: L'éclair chauffe l'air à des milliers de degrés en un instant. L'air se dilate d'un coup et produit ce grondement.
+I: Il suit toujours l'éclair.
+
+Q: Quel instrument mesure la pression de l'air ?
+= Le baromètre
+- Le thermomètre
+- L'anémomètre
+- Le pluviomètre
+E: Une pression qui baisse annonce souvent du mauvais temps. Le pluviomètre, lui, mesure la quantité de pluie tombée.
+I: Il annonce le beau temps ou la pluie.
+
+Q: De quoi un nuage est-il fait ?
+= De minuscules gouttes d'eau ou de cristaux de glace
+- De fumée
+- De vapeur d'eau invisible
+- De poussière uniquement
+E: En montant, la vapeur d'eau se refroidit et se condense en gouttelettes si fines qu'elles flottent dans l'air. La vapeur elle-même est invisible.
+I: De l'eau, sous une forme particulière.
+
+Q: Pourquoi y a-t-il des saisons sur Terre ?
+= L'axe de la Terre est penché
+- La Terre s'éloigne beaucoup du Soleil en hiver
+- Le Soleil change de taille
+- La Lune cache le Soleil une partie de l'année
+E: L'axe de la Terre est incliné d'environ 23 degrés. Selon la période de l'année, un hémisphère reçoit les rayons du Soleil plus directement que l'autre.
+I: Tout est une question d'inclinaison.
+
+Q: Comment s'appelle le vent sec et poussiéreux qui souffle du Sahara sur l'Afrique de l'Ouest en saison sèche ?
+= L'harmattan
+- La mousson
+- Le mistral
+- Le blizzard
+E: L'harmattan souffle du nord-est pendant la saison sèche et voile le ciel de poussière. Le mistral souffle dans le sud de la France, le blizzard dans les régions glacées.
+I: Il rend l'air sec et brumeux.
+
+Q: Quel gaz, rejeté quand on brûle du pétrole ou du charbon, est le principal responsable du réchauffement climatique ?
+= Le dioxyde de carbone
+- L'oxygène
+- L'hélium
+- L'azote
+E: Le dioxyde de carbone (CO₂) retient la chaleur dans l'atmosphère : c'est un gaz à effet de serre.
+I: Sa formule est CO₂.
+
+Q: Comment appelle-t-on un ouragan qui se forme dans le Pacifique, près de l'Asie ?
+= Un typhon
+- Une tornade
+- Un blizzard
+- Une mousson
+E: C'est le même phénomène sous trois noms : ouragan dans l'Atlantique, typhon dans le Pacifique nord-ouest, cyclone dans l'océan Indien.
+I: Le même phénomène porte trois noms selon l'océan.
+
+Q: Que mesure un anémomètre ?
+= La vitesse du vent
+- La quantité de pluie
+- La température
+- L'humidité de l'air
+E: Ses petites coupelles tournent d'autant plus vite que le vent souffle fort.
+I: Il tourne avec le vent.
+
+Q: Qu'est-ce que la mousson ?
+= Un vent saisonnier qui apporte de fortes pluies
+- Un tremblement de terre sous la mer
+- Une vague géante
+- Un vent glacé venu du pôle
+E: La mousson change de direction selon la saison. En Inde comme en Afrique de l'Ouest, elle apporte la saison des pluies.
+I: Elle annonce la saison des pluies.
+
+Q: Pourquoi le ciel est-il bleu en journée ?
+= L'air disperse surtout la lumière bleue du Soleil
+- Il reflète la couleur des océans
+- L'air est un gaz bleu
+- Le Soleil émet seulement du bleu
+E: La lumière du Soleil contient toutes les couleurs. Les molécules de l'air dispersent beaucoup plus le bleu, qui nous arrive alors de tout le ciel.
+I: Ce n'est pas le reflet de la mer.
+
+# Santé et alimentation | sante-et-alimentation | Vitamines, microbes et grandes découvertes de la médecine.
+
+Q: Quelle vitamine la peau fabrique-t-elle grâce au soleil ?
+= La vitamine D
+- La vitamine C
+- La vitamine A
+- La vitamine B12
+E: Les rayons du soleil permettent à la peau de produire de la vitamine D, qui aide les os à fixer le calcium.
+I: Elle est bonne pour les os.
+
+Q: Lequel de ces fruits est réputé pour sa richesse en vitamine C ?
+= L'orange
+- La banane
+- L'avocat
+- La noix de coco
+E: Les agrumes comme l'orange, mais aussi la goyave, sont riches en vitamine C.
+I: Un agrume.
+
+Q: Quel insecte transmet le paludisme ?
+= Le moustique anophèle
+- La mouche tsé-tsé
+- Le cafard
+- La puce
+E: Seule la femelle du moustique anophèle transmet le parasite du paludisme en piquant. La mouche tsé-tsé transmet la maladie du sommeil.
+I: Il pique surtout la nuit.
+
+Q: Comment appelle-t-on le médecin spécialiste des enfants ?
+= Un pédiatre
+- Un dermatologue
+- Un cardiologue
+- Un ophtalmologue
+E: « Pédiatre » vient du grec « paidos », l'enfant. Le dermatologue soigne la peau, le cardiologue le cœur, l'ophtalmologue les yeux.
+I: Le mot vient du grec « enfant ».
+
+Q: Contre quoi un antibiotique est-il efficace ?
+= Les bactéries
+- Les virus
+- Les allergies
+- Les fractures
+E: Les antibiotiques tuent les bactéries mais n'ont aucun effet sur les virus, comme ceux du rhume ou de la grippe.
+I: Il ne soigne pas la grippe.
+
+Q: Quelle maladie l'Organisation mondiale de la santé a-t-elle déclarée éradiquée en 1980 ?
+= La variole
+- Le paludisme
+- La rougeole
+- La tuberculose
+E: Grâce à une campagne mondiale de vaccination, la variole est devenue en 1980 la première maladie humaine éradiquée.
+I: Le tout premier vaccin, en 1796, la visait déjà.
+
+Q: Quel minéral, présent dans le lait, rend les os et les dents solides ?
+= Le calcium
+- Le fer
+- Le sodium
+- Le zinc
+E: Le calcium solidifie les os et les dents. Le fer, lui, sert surtout à fabriquer les globules rouges.
+I: Les produits laitiers en contiennent beaucoup.
+
+Q: À quoi servent surtout les protéines de la viande, du poisson, des œufs ou des haricots ?
+= À construire et réparer les muscles
+- À donner de la couleur à la peau
+- À fabriquer du sucre
+- À rien, elles sont éliminées
+E: Les protéines servent à construire les muscles et de nombreux tissus. On en trouve dans la viande, le poisson et les œufs, mais aussi dans les haricots, les lentilles et le soja.
+I: Les sportifs en parlent beaucoup.
+
+Q: Quel organe produit l'insuline ?
+= Le pancréas
+- Le foie
+- Le cœur
+- L'estomac
+E: L'insuline, fabriquée par le pancréas, fait baisser le taux de sucre dans le sang. Le diabète vient d'un manque d'insuline ou d'une mauvaise réponse du corps à celle-ci.
+I: Un organe caché derrière l'estomac.
+
+Q: Combien d'heures de sommeil par nuit recommande-t-on en général à un adulte ?
+= Entre 7 et 9 heures
+- Entre 3 et 4 heures
+- Entre 12 et 14 heures
+- Une heure suffit
+E: Les spécialistes recommandent en général 7 à 9 heures de sommeil à un adulte. Les enfants et les adolescents ont besoin de davantage.
+I: Ni trop, ni trop peu.

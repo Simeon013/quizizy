@@ -1,0 +1,250 @@
+@nom Jeux et loisirs
+@slug jeux-et-loisirs
+@onglet citron
+@description Échecs, jeux de société, jeux du monde et jeux vidéo.
+
+# Échecs et jeux de société | echecs-et-jeux-de-societe | Pions, dés, cartes et plateaux.
+
+Q: Aux échecs, quelle pièce doit-on mettre « échec et mat » pour gagner ?
+= Le roi
+- La reine
+- La tour
+- Le fou
+E: La partie est gagnée quand le roi adverse est attaqué et ne peut plus s'échapper : c'est l'échec et mat.
+I: La pièce la plus importante, mais pas la plus puissante.
+
+Q: Aux échecs, quelle pièce se déplace en forme de « L » ?
+= Le cavalier
+- Le fou
+- La tour
+- Le pion
+E: Le cavalier avance de deux cases dans une direction, puis d'une case sur le côté. C'est la seule pièce qui peut sauter par-dessus les autres.
+I: Il peut sauter par-dessus les autres pièces.
+
+Q: Aux échecs, combien de pions chaque joueur a-t-il au départ ?
+= 8
+- 6
+- 10
+- 16
+E: Chaque joueur commence avec 16 pièces, dont 8 pions alignés sur la deuxième rangée.
+I: La moitié de ses pièces.
+
+Q: Aux échecs, quelle pièce ne se déplace qu'en diagonale ?
+= Le fou
+- La tour
+- Le cavalier
+- Le roi
+E: Le fou se déplace en diagonale, d'autant de cases qu'il veut. Chaque joueur en a deux : l'un sur les cases blanches, l'autre sur les noires.
+I: Il reste toujours sur des cases de la même couleur.
+
+Q: Dans quel pays le jeu d'échecs serait-il né, vers le VIe siècle ?
+= L'Inde
+- La Chine
+- La Grèce
+- L'Égypte
+E: Les échecs descendraient du « chaturanga », un jeu indien, passé ensuite par la Perse puis par le monde arabe avant d'arriver en Europe.
+I: Son ancêtre s'appelait le chaturanga.
+
+Q: Au Monopoly classique, à quoi sert l'argent ?
+= À acheter des terrains et construire
+- À acheter des cartes
+- À payer pour lancer les dés
+- À rien, c'est décoratif
+E: Au Monopoly, on achète des terrains, on y construit des maisons et des hôtels, et on encaisse les loyers des autres joueurs.
+I: On y construit des maisons et des hôtels.
+
+Q: Dans quel jeu forme-t-on des mots avec des lettres qui valent des points ?
+= Le Scrabble
+- Le Monopoly
+- Le Cluedo
+- Le Uno
+E: Au Scrabble, chaque lettre a une valeur : les plus rares rapportent le plus. Les cases colorées doublent ou triplent les points.
+I: Les lettres rares rapportent le plus.
+
+Q: Combien de cases compte une grille de sudoku classique ?
+= 81
+- 64
+- 100
+- 36
+E: Une grille de sudoku compte 9 lignes de 9 cases, soit 81. Chaque ligne, colonne et carré de 3 × 3 doit contenir les chiffres de 1 à 9.
+I: 9 fois 9.
+
+Q: Aux dames, comment s'appelle un pion arrivé au bout du plateau ?
+= Une dame
+- Un roi
+- Une reine
+- Un fou
+E: Le pion qui atteint la dernière rangée devient une dame : il peut alors se déplacer de plusieurs cases en diagonale.
+I: Le jeu porte son nom.
+
+Q: Dans quel jeu de société cherche-t-on qui a commis le crime, avec quelle arme et dans quelle pièce ?
+= Le Cluedo
+- Le Risk
+- La Bonne Paye
+- Le Trivial Pursuit
+E: Au Cluedo, il faut deviner le coupable, l'arme et la pièce du crime, par déduction.
+I: Le colonel Moutarde est un suspect.
+
+# Jeux du monde | jeux-du-monde | Awalé, dominos, osselets : des jeux venus de partout.
+
+Q: Quel jeu africain se joue en déplaçant des graines dans des trous, sur un plateau de bois ?
+= L'awalé
+- Le go
+- Le mah-jong
+- Le backgammon
+E: L'awalé fait partie des jeux de « semailles » : on égrène des graines de trou en trou pour capturer celles de l'adversaire. Il a mille noms selon les pays.
+I: Un jeu de « semailles ».
+
+Q: De quel pays vient le jeu de go, avec ses pierres noires et blanches ?
+= La Chine
+- Le Japon
+- L'Inde
+- La Corée
+E: Le go est né en Chine il y a plus de deux mille ans, puis s'est répandu au Japon et en Corée. Il se joue sur une grille de 19 × 19 lignes.
+I: Il est né il y a plus de deux mille ans.
+
+Q: De quel pays vient le mah-jong, un jeu de tuiles ?
+= La Chine
+- Le Viêt Nam
+- La Thaïlande
+- Le Japon
+E: Le mah-jong se joue à quatre avec des tuiles gravées de caractères, de bambous et de cercles.
+I: Ses tuiles portent des caractères.
+
+Q: Combien de dominos compte un jeu classique, du double blanc au double six ?
+= 28
+- 24
+- 32
+- 36
+E: Un jeu « double six » contient toutes les combinaisons possibles de 0 à 6 : cela fait 28 dominos.
+I: Toutes les paires possibles de 0 à 6.
+
+Q: Quel jeu consiste à faire tomber des quilles avec une boule ?
+= Le bowling
+- La pétanque
+- Le billard
+- Le golf
+E: Au bowling, on lance une boule pour faire tomber dix quilles. Le « strike », c'est les faire toutes tomber d'un coup.
+I: Le « strike » les fait toutes tomber.
+
+Q: De quelle ville française vient la pétanque ?
+= La Ciotat
+- Paris
+- Lyon
+- Bordeaux
+E: La pétanque est née en 1907 à La Ciotat, près de Marseille. Son nom vient du provençal « pès tancats », pieds joints.
+I: Une ville du sud, près de Marseille.
+
+Q: Quel jeu de cartes se joue en se débarrassant de ses cartes de couleur, en criant son nom à la dernière ?
+= Le Uno
+- Le poker
+- La belote
+- Le bridge
+E: Au Uno, il faut crier « Uno ! » quand il ne reste plus qu'une carte en main, sous peine de devoir en piocher.
+I: Son nom veut dire « un » en italien et en espagnol.
+
+Q: Comment s'appelle le jeu où l'on doit trouver un mot en dessinant, pendant que les autres devinent ?
+= Le Pictionary
+- Le Scrabble
+- Le Boggle
+- Le Taboo
+E: Au Pictionary, un joueur dessine un mot sans parler ni écrire, et son équipe doit le deviner.
+I: On dessine sans parler.
+
+Q: Quel jouet monte et descend le long d'une ficelle ?
+= Le yo-yo
+- La toupie
+- Le cerf-volant
+- Le diabolo
+E: Le yo-yo s'enroule et se déroule autour de sa ficelle. On en joue depuis l'Antiquité grecque.
+I: Il remonte tout seul quand on tire la ficelle.
+
+Q: Quel jouet tourne sur sa pointe quand on le lance ?
+= La toupie
+- Le yo-yo
+- La bille
+- Le hochet
+E: La toupie tourne sur sa pointe aussi longtemps que sa vitesse la maintient en équilibre.
+I: Elle tourne sur sa pointe.
+
+# Jeux vidéo | jeux-video | Plombiers, blocs et créatures de poche.
+
+Q: Quel plombier moustachu est le héros le plus célèbre de Nintendo ?
+= Mario
+- Luigi
+- Sonic
+- Link
+E: Mario est apparu en 1981 dans « Donkey Kong ». Luigi est son frère, Sonic le hérisson de Sega.
+I: Son frère s'appelle Luigi.
+
+Q: Dans quel jeu vidéo empile-t-on des blocs qui tombent pour compléter des lignes ?
+= Tetris
+- Pac-Man
+- Minecraft
+- Candy Crush
+E: Tetris a été créé en 1984 par l'informaticien russe Alexeï Pajitnov.
+I: Il a été créé en Union soviétique.
+
+Q: Quel personnage jaune et rond mange des pastilles en fuyant des fantômes ?
+= Pac-Man
+- Pikachu
+- Kirby
+- Bob l'éponge
+E: Pac-Man, sorti en 1980 au Japon, est l'un des jeux d'arcade les plus célèbres. Les fantômes s'appellent Blinky, Pinky, Inky et Clyde.
+I: Il fuit des fantômes.
+
+Q: Quel petit Pokémon jaune lance des éclairs ?
+= Pikachu
+- Salamèche
+- Bulbizarre
+- Rondoudou
+E: Pikachu est la mascotte de la série Pokémon, créée au Japon en 1996.
+I: Il fait « Pika pika ».
+
+Q: Quel hérisson bleu, très rapide, est la mascotte de Sega ?
+= Sonic
+- Mario
+- Crash
+- Spyro
+E: Sonic est apparu en 1991. Sa vitesse devait montrer la puissance de la console de Sega face à Nintendo.
+I: Il ramasse des anneaux dorés.
+
+Q: Dans quel jeu vidéo construit-on un monde fait de cubes ?
+= Minecraft
+- Fortnite
+- Roblox
+- Tetris
+E: Minecraft, sorti en 2011, laisse construire presque tout avec des blocs. C'est l'un des jeux vidéo les plus vendus de l'histoire.
+I: Tout y est fait de cubes.
+
+Q: Quel héros vêtu de vert sauve la princesse Zelda ?
+= Link
+- Zelda
+- Mario
+- Kirby
+E: Le héros de « The Legend of Zelda » s'appelle Link : on le confond souvent avec la princesse qui donne son nom au jeu.
+I: Le jeu porte le nom de la princesse, pas le sien.
+
+Q: Quelle entreprise japonaise a créé la Game Boy et la Switch ?
+= Nintendo
+- Sony
+- Sega
+- Microsoft
+E: Nintendo, fondée en 1889 comme fabricant de cartes à jouer, a lancé la Game Boy en 1989. Sony fabrique la PlayStation, Microsoft la Xbox.
+I: Elle fabriquait des cartes à jouer au XIXe siècle.
+
+Q: Dans quel jeu lance-t-on des oiseaux en colère avec une fronde contre des cochons ?
+= Angry Birds
+- Flappy Bird
+- Les Lapins Crétins
+- Les Lemmings
+E: « Angry Birds », jeu finlandais sorti en 2009, a été l'un des premiers grands succès sur téléphone.
+I: Leur nom veut dire « oiseaux en colère ».
+
+Q: Comment appelle-t-on un jeu vidéo où l'on joue à plusieurs en ligne ?
+= Un jeu multijoueur
+- Un jeu solo
+- Un jeu de rôle
+- Un jeu de plateforme
+E: Un jeu multijoueur réunit plusieurs joueurs, sur la même console ou par internet.
+I: « Multi » veut dire plusieurs.

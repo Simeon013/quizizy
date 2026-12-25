@@ -1,0 +1,250 @@
+@nom Technologie
+@slug technologie
+@onglet lilas
+@description Ordinateurs, internet, transports et grandes inventions.
+
+# Ordinateurs et internet | ordinateurs-et-internet | Octets, souris, courriels et réseaux.
+
+Q: Que veut dire le « www » d'une adresse internet ?
+= World Wide Web
+- World Wireless Web
+- Wide Web World
+- Web World Wire
+E: Le World Wide Web, la « toile d'araignée mondiale », a été inventé en 1989 par Tim Berners-Lee, au CERN, près de Genève.
+I: « Web » veut dire toile.
+
+Q: Quel savant britannique a inventé le Web, en 1989 ?
+= Tim Berners-Lee
+- Bill Gates
+- Steve Jobs
+- Alan Turing
+E: Tim Berners-Lee a imaginé le Web au CERN, en Suisse, pour partager des documents entre chercheurs. Il ne l'a jamais breveté.
+I: Il travaillait au CERN, près de Genève.
+
+Q: Comment s'appelle l'unité de base de l'information en informatique, qui vaut 0 ou 1 ?
+= Le bit
+- L'octet
+- Le pixel
+- Le hertz
+E: Le bit ne peut valoir que 0 ou 1. Huit bits forment un octet.
+I: Huit d'entre eux font un octet.
+
+Q: Combien de bits compte un octet ?
+= 8
+- 2
+- 10
+- 16
+E: Un octet regroupe 8 bits : de quoi écrire 256 valeurs différentes. Le mot « octet » vient d'ailleurs du latin « octo », huit.
+I: Comme les bras d'une pieuvre.
+
+Q: Que signifie le symbole @ dans une adresse électronique ?
+= « Chez »
+- « Envoyer »
+- « Internet »
+- « Adresse »
+E: Prononcé « at » en anglais, l'arobase sépare le nom de la personne du serveur qui reçoit son courrier : marie@exemple.org, c'est « marie, chez exemple.org ».
+I: En anglais, on dit « at ».
+
+Q: Comment appelle-t-on les petits points lumineux qui forment une image sur un écran ?
+= Les pixels
+- Les octets
+- Les bits
+- Les puces
+E: Le mot pixel vient de l'anglais « picture element », élément d'image. Plus un écran en a, plus l'image est fine.
+I: « Picture element ».
+
+Q: Quel mathématicien britannique est considéré comme l'un des pères de l'informatique ?
+= Alan Turing
+- Isaac Newton
+- Charles Darwin
+- Stephen Hawking
+E: Alan Turing a imaginé, en 1936, une machine théorique capable de faire tous les calculs : la base des ordinateurs. Il a aussi contribué à casser les codes secrets allemands pendant la Seconde Guerre mondiale.
+I: Il a aidé à casser les codes de la machine Enigma.
+
+Q: Qui est souvent considérée comme la première programmeuse de l'histoire, au XIXe siècle ?
+= Ada Lovelace
+- Marie Curie
+- Grace Hopper
+- Hedy Lamarr
+E: Ada Lovelace a écrit, vers 1843, ce qui est considéré comme le premier programme, pour la machine analytique de Charles Babbage.
+I: Elle était la fille du poète Byron.
+
+Q: Que fait un logiciel antivirus ?
+= Il détecte et bloque les programmes malveillants
+- Il accélère internet
+- Il soigne les virus de la grippe
+- Il traduit les pages web
+E: Un antivirus cherche les logiciels malveillants qui pourraient voler des données ou abîmer l'ordinateur.
+I: Il protège l'ordinateur.
+
+Q: Que veut dire « Wi-Fi » dans l'usage courant ?
+= Une connexion à internet sans fil
+- Un câble très rapide
+- Une marque d'ordinateur
+- Un réseau de téléphones fixes
+E: Le Wi-Fi relie les appareils à internet par ondes radio, sans câble, sur quelques dizaines de mètres.
+I: Plus besoin de câble.
+
+# Transports | les-transports | Trains, avions, fusées et bateaux.
+
+Q: Quel ingénieur allemand a fait breveter, en 1886, une automobile à moteur à essence ?
+= Carl Benz
+- Henry Ford
+- Louis Renault
+- Enzo Ferrari
+E: La « Motorwagen » de Carl Benz, à trois roues, est considérée comme la première automobile moderne. Sa femme, Bertha Benz, a fait le premier long trajet avec elle, en 1888.
+I: Une grande marque allemande porte encore son nom.
+
+Q: Quel était le premier homme à marcher sur la Lune, en 1969 ?
+= Neil Armstrong
+- Buzz Aldrin
+- Youri Gagarine
+- Michael Collins
+E: Neil Armstrong pose le pied sur la Lune le 21 juillet 1969 (heure de Paris), suivi de Buzz Aldrin. Michael Collins reste en orbite.
+I: « Un petit pas pour l'homme… »
+
+Q: Quelle station tourne autour de la Terre avec des astronautes à bord, sans interruption depuis 2000 ?
+= La Station spatiale internationale
+- La station Mir
+- Skylab
+- Tiangong
+E: La Station spatiale internationale, assemblée par plusieurs pays, est occupée en permanence depuis novembre 2000. Elle fait le tour de la Terre en environ une heure et demie.
+I: Plusieurs pays l'ont construite ensemble.
+
+Q: Quel moyen de transport, suspendu à un câble, emmène des passagers en montagne ?
+= Le téléphérique
+- Le funiculaire
+- Le monorail
+- Le tramway
+E: La cabine du téléphérique est suspendue à un câble. Le funiculaire, lui, roule sur des rails en pente, tiré par un câble.
+I: La cabine se balance dans le vide.
+
+Q: Quel avion de ligne pouvait voler plus vite que le son ?
+= Le Concorde
+- L'Airbus A380
+- Le Boeing 747
+- Le Caravelle
+E: Le Concorde, franco-britannique, reliait Paris à New York en environ 3 h 30. Il a cessé de voler en 2003.
+I: Un avion franco-britannique au nez pointu.
+
+Q: Quelle énergie faisait avancer les premières locomotives ?
+= La vapeur
+- L'électricité
+- Le pétrole
+- Le vent
+E: Les locomotives à vapeur brûlaient du charbon pour chauffer de l'eau ; la vapeur poussait les pistons.
+I: Elles brûlaient du charbon.
+
+Q: Dans quel pays roulent les trains à grande vitesse « Shinkansen » ?
+= Le Japon
+- La Chine
+- La Corée du Sud
+- L'Allemagne
+E: Le Shinkansen, surnommé « train-balle », relie Tokyo à Osaka depuis 1964.
+I: Surnommé le « train-balle ».
+
+Q: Dans quel pays se trouve Al Boraq, le premier train à grande vitesse d'Afrique ?
+= Le Maroc
+- L'Égypte
+- L'Afrique du Sud
+- Le Nigeria
+E: Al Boraq relie Tanger à Casablanca depuis 2018, à plus de 300 km/h sur une partie du trajet.
+I: Il relie Tanger à Casablanca.
+
+Q: Quelle invention, venue de Chine, permet de s'orienter grâce au champ magnétique de la Terre ?
+= La boussole
+- Le sextant
+- Le gouvernail
+- Le télescope
+E: L'aiguille aimantée de la boussole indique le nord magnétique. Elle a été inventée en Chine.
+I: Son aiguille indique le nord.
+
+Q: Quelle partie d'une voiture permet de s'arrêter ?
+= Les freins
+- L'embrayage
+- L'accélérateur
+- La boîte de vitesses
+E: Les freins ralentissent les roues. L'embrayage permet de changer de vitesse, l'accélérateur de prendre de la vitesse.
+I: On appuie dessus au feu rouge.
+
+# Inventeurs et inventions | inventeurs-et-inventions | Qui a inventé quoi ?
+
+Q: Quel inventeur américain a mis au point une ampoule électrique durable, en 1879 ?
+= Thomas Edison
+- Nikola Tesla
+- Benjamin Franklin
+- Alexander Graham Bell
+E: Thomas Edison a perfectionné l'ampoule à filament pour qu'elle brille longtemps. Il a déposé plus de mille brevets.
+I: Il a déposé plus de mille brevets.
+
+Q: Quel ingénieur écossais a montré l'une des premières télévisions, en 1926 ?
+= John Logie Baird
+- Thomas Edison
+- Samuel Morse
+- Louis Lumière
+E: À Londres, en 1926, John Logie Baird fait une démonstration publique d'images animées transmises à distance. D'autres inventeurs ont ensuite mis au point la télévision électronique.
+I: Un Écossais, à Londres.
+
+Q: Quel inventeur a donné son nom à un code fait de points et de traits ?
+= Samuel Morse
+- Louis Braille
+- Thomas Edison
+- Guglielmo Marconi
+E: Le code Morse permettait d'envoyer des messages par télégraphe. SOS s'y écrit : trois points, trois traits, trois points.
+I: SOS : ··· ––– ···
+
+Q: Quel pays a inventé le papier, il y a environ deux mille ans ?
+= La Chine
+- L'Égypte
+- La Grèce
+- L'Inde
+E: La tradition attribue l'invention du papier à Cai Lun, en Chine, vers l'an 105. Les Égyptiens écrivaient, eux, sur du papyrus.
+I: Le même pays que la boussole et la poudre.
+
+Q: Quel chimiste suédois a inventé la dynamite, avant de créer les prix qui portent son nom ?
+= Alfred Nobel
+- Anders Celsius
+- Carl von Linné
+- Niels Bohr
+E: Alfred Nobel invente la dynamite en 1867. Par son testament, il crée les prix Nobel, remis depuis 1901.
+I: Les prix portent son nom.
+
+Q: Quel physicien italien est un pionnier de la radio, à la fin du XIXe siècle ?
+= Guglielmo Marconi
+- Alessandro Volta
+- Galileo Galilei
+- Enrico Fermi
+E: Marconi réussit en 1901 une transmission radio à travers l'Atlantique. Alessandro Volta a inventé la pile électrique.
+I: Il a franchi l'Atlantique par la radio en 1901.
+
+Q: Quel savant italien a inventé la pile électrique, vers 1800 ?
+= Alessandro Volta
+- Guglielmo Marconi
+- Luigi Galvani
+- Leonardo Fibonacci
+E: La pile de Volta empilait des disques de cuivre et de zinc séparés par du carton mouillé. L'unité de tension, le volt, porte son nom.
+I: L'unité de tension porte son nom.
+
+Q: Quels frères ont fait voler la première montgolfière, en 1783 ?
+= Les frères Montgolfier
+- Les frères Wright
+- Les frères Lumière
+- Les frères Grimm
+E: Le ballon à air chaud des frères Montgolfier s'élève en 1783. Les premiers passagers étaient un mouton, un canard et un coq.
+I: Le ballon porte leur nom.
+
+Q: Quel objet, inventé par le Hongrois Ernő Rubik en 1974, est un casse-tête en forme de cube ?
+= Le Rubik's Cube
+- Le Tetris
+- Le Lego
+- Le tangram
+E: Le Rubik's Cube compte des milliards de milliards de combinaisons possibles. Les meilleurs le résolvent en quelques secondes.
+I: Il porte le nom de son inventeur.
+
+Q: Quel ingénieur écossais a tant amélioré la machine à vapeur que l'unité de puissance porte son nom ?
+= James Watt
+- George Stephenson
+- Isaac Newton
+- Alessandro Volta
+E: Au XVIIIe siècle, James Watt rend la machine à vapeur bien plus efficace, ce qui lance la révolution industrielle. Une ampoule de 60 watts porte son nom.
+I: On le lit sur les ampoules.

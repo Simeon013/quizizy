@@ -8,6 +8,7 @@ import Gribouille from '../composants/Gribouille.vue';
 import Tampon from '../composants/Tampon.vue';
 import Ecrit from '../composants/Ecrit.vue';
 import { tampon } from '../lib/sons';
+import ImageCollee from '../composants/ImageCollee.vue';
 
 const props = defineProps({
     partie: { type: Object, required: true },
@@ -132,6 +133,7 @@ const etat = (c) => (c.juste ? 'juste' : 'fausse');
                             {{ q.juste ? (q.indice ? 'Juste, avec l\'indice' : 'Juste') : q.tempsEcoule ? 'Temps écoulé' : 'Faux' }}
                         </span>
                     </div>
+                    <ImageCollee v-if="q.illustration" :src="q.illustration" :alt="q.illustrationAlt" class="corrige-image" />
                     <div class="corrige-choix">
                         <ChoixReponse v-for="(c, j) in q.choix" :key="j" :texte="c.texte" :etat="etat(c)" :choisi="c.choisi" desactive au-visible :son="false" />
                     </div>
@@ -273,6 +275,10 @@ const etat = (c) => (c.juste ? 'juste' : 'fausse');
     display: grid;
     gap: 16px;
     padding: clamp(16px, 3vw, 24px);
+}
+.corrige-item .corrige-image {
+    margin: 4px 0 12px;
+    max-width: 9rem;
 }
 .corrige-tete {
     display: grid;

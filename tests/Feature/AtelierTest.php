@@ -156,11 +156,11 @@ it('met au catalogue public sur décision d\'un administrateur seulement', funct
     $this->post("/atelier/{$quiz->slug}/publier");
 
     $this->post("/atelier/{$quiz->slug}/catalogue")->assertNotFound();
-    $this->get('/matieres/sciences')->assertInertia(fn (Page $p) => $p->has('quiz', 2));
+    $this->get('/matieres/sciences')->assertInertia(fn (Page $p) => $p->has('quiz', 6));
 
     $this->auteur->forceFill(['is_admin' => true])->save();
     $this->post("/atelier/{$quiz->slug}/catalogue")->assertRedirect();
-    $this->get('/matieres/sciences')->assertInertia(fn (Page $p) => $p->has('quiz', 3));
+    $this->get('/matieres/sciences')->assertInertia(fn (Page $p) => $p->has('quiz', 7));
 });
 
 it('compte le quota sur la journée locale, même la nuit en temps universel', function () {

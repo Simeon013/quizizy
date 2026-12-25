@@ -17,7 +17,7 @@ beforeEach(function () {
 function jouerQuiz(string $slug, int $fausses): string
 {
     $id = demarrerPartie($slug);
-    for ($i = 0; $i < 8; $i++) {
+    for ($i = 0; $i < 10; $i++) {
         repondre($id, juste: $i >= $fausses);
     }
 
@@ -57,13 +57,13 @@ it('affiche le cahier avec son étiquette', function () {
 });
 
 it('calcule la moyenne du bulletin par matière', function () {
-    jouerQuiz('le-corps-humain', fausses: 2); // 6/8 = 15/20
+    jouerQuiz('le-corps-humain', fausses: 2); // 8/10 = 16/20
     jouerQuiz('l-espace-et-la-terre', fausses: 0); // 20/20
 
     $this->get('/bulletin')->assertInertia(fn (Page $p) => $p
         ->component('Bulletin')
         ->where('lignes.0.matiere', 'Sciences')
-        ->where('lignes.0.moyenne', 17.5)
+        ->where('lignes.0.moyenne', 18)
         ->where('lignes.0.copies', 2)
         ->where('lignes.1.moyenne', null));
 });

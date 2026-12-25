@@ -19,9 +19,9 @@ it('affiche les pages publiques', function (string $url, string $composant) {
 
 it('liste les cinq matières dans l\'ordre du cahier', function () {
     $this->get('/matieres')->assertInertia(fn (Page $p) => $p
-        ->has('matieres', 5)
+        ->has('matieres', 19)
         ->where('matieres.0.nom', 'Sciences')
-        ->where('matieres.0.quiz', 2));
+        ->where('matieres.0.quiz', 6));
 });
 
 it('dessine une page 404 avec Gribouille', function () {

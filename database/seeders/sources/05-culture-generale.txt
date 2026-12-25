@@ -1,0 +1,620 @@
+@nom Culture générale
+@slug culture-generale
+@onglet lilas
+@description Un peu de tout, et les grandes découvertes.
+
+# Un peu de tout | un-peu-de-tout | Des questions de tous les jours, pour s'échauffer.
+
+Q: Combien de côtés a un hexagone ?
+= 6
+- 5
+- 7
+- 8
+E: « Hexa » veut dire six en grec. Le pentagone en a cinq, l'octogone huit.
+I: Comme les alvéoles d'une ruche.
+
+Q: Quel animal fabrique le miel ?
+= L'abeille
+- La guêpe
+- La fourmi
+- Le papillon
+E: L'abeille butine le nectar des fleurs et le transforme en miel dans la ruche.
+I: Elle vit en ruche.
+
+Q: Qui a peint La Joconde ?
+= Léonard de Vinci
+- Michel-Ange
+- Pablo Picasso
+- Vincent van Gogh
+E: Léonard de Vinci a peint La Joconde au début du XVIe siècle. Elle est exposée au musée du Louvre, à Paris.
+I: Un peintre et inventeur italien.
+
+Q: Combien de joueurs une équipe de football aligne-t-elle sur le terrain ?
+= 11
+- 9
+- 10
+- 12
+E: Une équipe de football joue à onze : dix joueurs de champ et un gardien.
+I: Gardien compris.
+
+Q: À quelle température l'eau bout-elle au niveau de la mer ?
+= 100 °C
+- 90 °C
+- 120 °C
+- 80 °C
+E: Au niveau de la mer, l'eau bout à 100 °C. En haute montagne, elle bout plus tôt, car la pression de l'air est plus faible.
+I: Un nombre rond.
+
+Q: Quel instrument a des touches noires et blanches ?
+= Le piano
+- Le violon
+- La flûte
+- La batterie
+E: Un piano classique compte 88 touches : 52 blanches et 36 noires.
+I: Il a souvent 88 touches.
+
+Q: Combien de minutes y a-t-il dans une heure et demie ?
+= 90
+- 60
+- 120
+- 150
+E: Une heure fait 60 minutes, une demi-heure 30 : 60 + 30 = 90 minutes.
+I: 60 + 30.
+
+Q: Quel est l'animal terrestre le plus rapide ?
+= Le guépard
+- Le lion
+- Le cheval
+- L'antilope
+E: Le guépard dépasse les 100 km/h en pointe, mais seulement sur de courtes distances.
+I: Un félin tacheté.
+
+
+Q: Combien de jours compte une année bissextile ?
+= 366
+- 365
+- 364
+- 360
+E: Tous les quatre ans environ, février gagne un 29e jour : l'année compte alors 366 jours.
+I: Un jour de plus que d'habitude.
+
+Q: Combien de couleurs compte-t-on traditionnellement dans l'arc-en-ciel ?
+= 7
+- 5
+- 6
+- 9
+E: Depuis Newton, on en compte sept : rouge, orange, jaune, vert, bleu, indigo, violet. En réalité, les couleurs passent de l'une à l'autre sans frontière nette.
+I: Autant que de jours dans la semaine.
+# Inventions et découvertes | inventions-et-decouvertes | Les savants et les idées qui ont changé notre vie.
+
+Q: Qui a découvert la pénicilline en 1928 ?
+= Alexander Fleming
+- Louis Pasteur
+- Marie Curie
+- Isaac Newton
+E: Alexander Fleming remarque qu'une moisissure tue les bactéries de ses cultures. La pénicilline devient le premier antibiotique.
+I: Un médecin écossais.
+
+Q: Quelle scientifique a reçu deux prix Nobel, en physique puis en chimie ?
+= Marie Curie
+- Rosalind Franklin
+- Ada Lovelace
+- Lise Meitner
+E: Marie Curie reçoit le Nobel de physique en 1903 et celui de chimie en 1911, pour ses travaux sur la radioactivité.
+I: Elle a étudié la radioactivité.
+
+Q: Qui est l'auteur de la théorie de la relativité ?
+= Albert Einstein
+- Galilée
+- Isaac Newton
+- Charles Darwin
+E: Albert Einstein publie la relativité restreinte en 1905 puis la relativité générale en 1915.
+I: Sa formule la plus célèbre est E = mc².
+
+Q: Quel appareil Alexander Graham Bell a-t-il fait breveter en 1876 ?
+= Le téléphone
+- La radio
+- La télévision
+- L'ampoule électrique
+E: Bell dépose le brevet du téléphone en 1876. L'ampoule est associée à Edison, la radio à Marconi.
+I: On l'utilise pour parler à distance.
+
+Q: Qui a mis au point le vaccin contre la rage en 1885 ?
+= Louis Pasteur
+- Robert Koch
+- Edward Jenner
+- Alexander Fleming
+E: Louis Pasteur vaccine contre la rage le jeune Joseph Meister en 1885. Edward Jenner avait inventé le vaccin contre la variole un siècle plus tôt.
+I: Un savant français.
+
+Q: Qu'a découvert Galilée avec sa lunette en 1610 ?
+= Des satellites de Jupiter
+- Les anneaux d'Uranus
+- La planète Neptune
+- Une galaxie lointaine
+E: Galilée observe quatre lunes autour de Jupiter : la preuve que tout ne tourne pas autour de la Terre.
+I: Quatre petits points autour d'une planète.
+
+Q: Quel langage fait réagir les pages web dans le navigateur depuis 1995 ?
+= JavaScript
+- Python
+- Fortran
+- Cobol
+E: JavaScript a été créé en 1995 pour le navigateur Netscape. Il tourne aujourd'hui dans tous les navigateurs, y compris pour ce quiz.
+I: Il fait tourner ce quiz.
+
+Q: Qui a formulé la théorie de l'évolution par la sélection naturelle ?
+= Charles Darwin
+- Gregor Mendel
+- Jean-Baptiste Lamarck
+- Carl von Linné
+E: Charles Darwin publie « L'Origine des espèces » en 1859. Mendel, lui, a découvert les lois de l'hérédité.
+I: Il a voyagé aux îles Galápagos.
+
+Q: Quel savant a énoncé la loi de la gravitation universelle, en 1687 ?
+= Isaac Newton
+- Galilée
+- Nicolas Copernic
+- Johannes Kepler
+E: Dans ses « Principia », publiés en 1687, Newton explique que la même force fait tomber une pomme et tient la Lune en orbite.
+I: La légende parle d'une pomme.
+
+Q: Quels frères ont réalisé le premier vol en avion à moteur, en 1903 ?
+= Les frères Wright
+- Les frères Lumière
+- Les frères Montgolfier
+- Les frères Grimm
+E: Le 17 décembre 1903, aux États-Unis, Orville Wright vole 12 secondes. Les Montgolfier avaient fait voler les premiers ballons en 1783, et les Lumière ont inventé le cinématographe.
+I: Des Américains, Orville et Wilbur.
+
+# Symboles et devises | symboles-et-devises | Devises, emblèmes et symboles du monde entier.
+
+Q: Quelle est la devise de la République française ?
+= Liberté, Égalité, Fraternité
+- Travail, Famille, Patrie
+- Unité, Travail, Progrès
+- Paix, Travail, Patrie
+E: « Liberté, Égalité, Fraternité » est héritée de la Révolution et inscrite dans la Constitution. « Travail, Famille, Patrie » était la devise du régime de Vichy pendant la Seconde Guerre mondiale.
+I: Elle est héritée de la Révolution française.
+
+Q: Quelle est la devise du Bénin ?
+= Fraternité, Justice, Travail
+- Union, Discipline, Travail
+- Un Peuple, Un But, Une Foi
+- Travail, Liberté, Patrie
+E: La devise du Bénin est « Fraternité, Justice, Travail ». « Union, Discipline, Travail » est celle de la Côte d'Ivoire, « Un Peuple, Un But, Une Foi » celle du Sénégal et « Travail, Liberté, Patrie » celle du Togo.
+I: La justice y figure.
+
+Q: Quel animal est l'emblème du WWF, l'organisation de protection de la nature ?
+= Le panda géant
+- Le tigre
+- L'éléphant
+- L'ours polaire
+E: Le panda géant est l'emblème du WWF depuis sa création, en 1961.
+I: Il mange du bambou.
+
+Q: Combien d'anneaux figurent sur le drapeau olympique ?
+= 5
+- 4
+- 6
+- 7
+E: Cinq anneaux entrelacés, bleu, jaune, noir, vert et rouge, dessinés par Pierre de Coubertin pour représenter l'union des continents.
+I: Pense à l'union des continents.
+
+Q: Que symbolise une colombe portant un rameau d'olivier ?
+= La paix
+- La guerre
+- La richesse
+- La victoire
+E: Dans le récit de l'arche de Noé, la colombe revient avec un rameau d'olivier : le déluge est fini. Elle est devenue le symbole de la paix.
+I: Picasso en a dessiné une célèbre pour un congrès de 1949.
+
+Q: Que veut dire la devise olympique « Citius, Altius, Fortius » ?
+= Plus vite, plus haut, plus fort
+- Toujours plus loin
+- Ensemble pour gagner
+- Le sport pour tous
+E: Ces trois mots latins signifient « plus vite, plus haut, plus fort ». En 2021, le Comité international olympique y a ajouté « Communiter », « ensemble ».
+I: Trois comparatifs en latin.
+
+Q: Quelle statue, offerte par la France, accueille les bateaux à l'entrée de New York ?
+= La statue de la Liberté
+- Le Christ Rédempteur
+- Le Penseur
+- Le colosse de Rhodes
+E: Conçue par le sculpteur Bartholdi, avec une structure de Gustave Eiffel, elle est inaugurée en 1886. Le Christ Rédempteur domine Rio de Janeiro.
+I: Elle brandit une torche.
+
+Q: Quel objet symbolise la justice ?
+= Une balance
+- Une clé
+- Une ancre
+- Un sablier
+E: La balance évoque l'équilibre et l'impartialité : la justice pèse les arguments de chacun. On la voit souvent dans la main d'une femme aux yeux bandés.
+I: Elle sert à peser.
+
+Q: Quel est l'emblème de l'organisation de secours fondée par le Suisse Henry Dunant ?
+= Une croix rouge sur fond blanc
+- Une croix blanche sur fond rouge
+- Une étoile bleue sur fond blanc
+- Un cercle vert sur fond blanc
+E: La Croix-Rouge, née en 1863, a pris pour emblème le drapeau suisse aux couleurs inversées. Le croissant rouge est aussi utilisé.
+I: L'inverse du drapeau suisse.
+
+Q: Quel oiseau est l'emblème national des États-Unis ?
+= Le pygargue à tête blanche
+- Le condor des Andes
+- Le dindon sauvage
+- Le colibri
+E: Ce grand aigle d'Amérique du Nord, à la tête blanche, figure sur le sceau des États-Unis depuis 1782. Le condor des Andes est l'emblème de plusieurs pays d'Amérique du Sud.
+I: Un aigle à la tête blanche.
+
+# Vrai ou faux ? | vrai-ou-faux | Idées reçues et faits étonnants : à toi de trancher.
+
+Q: La Grande Muraille de Chine est visible à l'œil nu depuis la Lune.
+= Faux
+- Vrai
+E: C'est une idée reçue. La muraille est très longue mais étroite : depuis la Lune, elle est invisible, et même depuis la Station spatiale, elle est presque impossible à distinguer à l'œil nu.
+I: Elle est longue, mais étroite.
+
+Q: Les chauves-souris sont des mammifères.
+= Vrai
+- Faux
+E: Elles allaitent leurs petits : ce sont des mammifères, et même les seuls capables de vraiment voler.
+I: Elles allaitent leurs petits.
+
+Q: Le poisson rouge n'a que quelques secondes de mémoire.
+= Faux
+- Vrai
+E: Des expériences ont montré qu'un poisson rouge peut retenir un apprentissage pendant des semaines, voire des mois.
+I: Il apprend plus qu'on ne le croit.
+
+Q: La foudre ne tombe jamais deux fois au même endroit.
+= Faux
+- Vrai
+E: Elle frappe souvent les mêmes points élevés. L'Empire State Building, à New York, est touché plus d'une vingtaine de fois par an.
+I: Les paratonnerres existent pour une raison.
+
+Q: Pour un botaniste, la tomate est un fruit.
+= Vrai
+- Faux
+E: En botanique, le fruit est la partie de la plante qui contient les graines : tomate, aubergine et concombre sont des fruits. En cuisine, on les traite comme des légumes.
+I: Elle contient des graines.
+
+Q: Quand elle a peur, l'autruche cache sa tête dans le sable.
+= Faux
+- Vrai
+E: C'est une légende. L'autruche baisse souvent la tête pour retourner ses œufs dans son nid creusé au sol, ce qui a pu tromper les observateurs. Face au danger, elle s'enfuit en courant.
+I: Elle préfère courir.
+
+Q: L'eau de mer gèle à 0 °C, comme l'eau douce.
+= Faux
+- Vrai
+E: Le sel abaisse la température de congélation : l'eau de mer gèle vers −2 °C.
+I: Le sel change tout.
+
+Q: La pieuvre a trois cœurs.
+= Vrai
+- Faux
+E: Deux cœurs envoient le sang vers les branchies, le troisième vers le reste du corps. Et son sang est bleu.
+I: Et son sang est bleu.
+
+Q: Le Sahara est le plus grand désert du monde.
+= Faux
+- Vrai
+E: Un désert se définit par le manque de précipitations, pas par la chaleur. Le plus grand désert est l'Antarctique. Le Sahara est le plus grand désert chaud.
+I: Un désert n'est pas forcément chaud.
+
+Q: Napoléon était beaucoup plus petit que les hommes de son époque.
+= Faux
+- Vrai
+E: Il mesurait environ 1,69 m, une taille plutôt moyenne pour l'époque. Sa réputation vient en partie des caricatures anglaises.
+I: Les caricaturistes anglais y sont pour beaucoup.
+
+# Vrai ou faux ? La suite | vrai-ou-faux-la-suite | Encore des idées reçues à démêler.
+
+Q: Le dromadaire garde une réserve d'eau dans sa bosse.
+= Faux
+- Vrai
+E: Sa bosse est une réserve de graisse, qui lui fournit de l'énergie. Il peut en revanche boire énormément d'eau en une seule fois.
+I: C'est bien une réserve, mais pas d'eau.
+
+Q: Le diamant est fait de carbone, comme la mine d'un crayon.
+= Vrai
+- Faux
+E: Le diamant et le graphite de la mine de crayon sont tous deux faits de carbone pur. Seule change la façon dont les atomes sont rangés.
+I: Tout dépend de la façon dont les atomes s'organisent.
+
+Q: Nous n'utilisons que 10 % de notre cerveau.
+= Faux
+- Vrai
+E: C'est un mythe. L'imagerie médicale montre que toutes les régions du cerveau servent, même si elles ne travaillent pas toutes en même temps.
+I: C'est un mythe très répandu.
+
+Q: Les araignées sont des insectes.
+= Faux
+- Vrai
+E: Les araignées sont des arachnides : elles ont huit pattes. Les insectes, comme les fourmis ou les mouches, en ont six.
+I: Compte leurs pattes.
+
+Q: La Lune ne produit pas sa propre lumière.
+= Vrai
+- Faux
+E: La Lune renvoie la lumière du Soleil. Selon sa position, on en voit une partie plus ou moins grande éclairée : ce sont ses phases.
+I: Elle ne fait que renvoyer une lumière.
+
+Q: Le caméléon change de couleur uniquement pour se camoufler.
+= Faux
+- Vrai
+E: Le caméléon change surtout de couleur pour communiquer avec ses congénères et pour régler sa température, bien plus que pour se cacher.
+I: Il s'en sert aussi pour « parler ».
+
+Q: L'Everest gagne encore un peu d'altitude chaque année.
+= Vrai
+- Faux
+E: La plaque indienne continue de pousser contre la plaque eurasienne et soulève l'Himalaya de quelques millimètres par an.
+I: Les continents bougent toujours.
+
+Q: Un éclair est plus chaud que la surface du Soleil.
+= Vrai
+- Faux
+E: Un éclair peut chauffer l'air à près de 30 000 °C, environ cinq fois plus que la surface du Soleil, qui avoisine 5 500 °C.
+I: Il est même plusieurs fois plus chaud.
+
+Q: Le koala est une sorte d'ours.
+= Faux
+- Vrai
+E: Le koala est un marsupial : la femelle porte son petit dans une poche, comme le kangourou. Il n'a rien d'un ours.
+I: Comme le kangourou, il a une poche.
+
+Q: Les vieux vitraux sont plus épais en bas parce que le verre coule lentement avec les siècles.
+= Faux
+- Vrai
+E: Le verre ne coule pas à température ambiante. Les vitres anciennes étaient fabriquées d'épaisseur inégale, et les vitriers posaient souvent le côté épais en bas.
+I: Tout vient de leur fabrication.
+
+# Les chiffres du quotidien | les-chiffres-du-quotidien | Combien de… ? Des nombres qu'on croise tous les jours.
+
+Q: Combien de cases compte un échiquier ?
+= 64
+- 36
+- 100
+- 81
+E: Un échiquier compte 8 rangées de 8 cases, soit 64 cases, alternativement claires et foncées.
+I: 8 fois 8.
+
+Q: Combien de cartes compte un jeu classique, sans les jokers ?
+= 52
+- 32
+- 54
+- 48
+E: Un jeu classique compte 52 cartes : 4 couleurs de 13 cartes. Avec les deux jokers, on arrive à 54 ; le jeu de belote n'en garde que 32.
+I: 4 couleurs de 13 cartes.
+
+Q: Combien de secondes y a-t-il dans une heure ?
+= 3 600
+- 360
+- 6 000
+- 1 000
+E: Une heure compte 60 minutes de 60 secondes : 60 × 60 = 3 600 secondes.
+I: 60 fois 60.
+
+Q: Combien de touches compte un piano classique ?
+= 88
+- 72
+- 100
+- 64
+E: Un piano classique compte 88 touches : 52 blanches et 36 noires.
+I: 52 blanches et 36 noires.
+
+Q: Sur un dé classique à six faces, combien font les deux faces opposées additionnées ?
+= 7
+- 6
+- 8
+- 12
+E: Sur un dé classique, 1 est face au 6, 2 face au 5 et 3 face au 4 : la somme fait toujours 7.
+I: 1 + 6, 2 + 5…
+
+Q: Combien de semaines compte une année ?
+= 52
+- 48
+- 50
+- 56
+E: Une année compte 52 semaines et un jour, ou deux jours les années bissextiles.
+I: Un peu plus de 50.
+
+Q: Combien d'heures y a-t-il dans une semaine ?
+= 168
+- 144
+- 120
+- 192
+E: 7 jours de 24 heures font 168 heures.
+I: 7 fois 24.
+
+Q: Combien de zéros faut-il pour écrire un million ?
+= 6
+- 5
+- 7
+- 9
+E: Un million s'écrit 1 000 000 : six zéros. Un milliard en a neuf.
+I: Mille fois mille.
+
+Q: Combien de lettres compte l'alphabet français ?
+= 26
+- 24
+- 28
+- 30
+E: Comme l'alphabet anglais, il compte 26 lettres, de A à Z. S'y ajoutent les lettres accentuées et les ligatures œ et æ.
+I: De A à Z, comme en anglais.
+
+Q: Combien d'années compte un millénaire ?
+= 1 000
+- 100
+- 10
+- 10 000
+E: Un millénaire dure 1 000 ans, un siècle 100 ans et une décennie 10 ans.
+I: « Mille » est dans le mot.
+
+# Fêtes du monde | fetes-du-monde | Lanternes, couleurs, lumières : on fait la fête partout.
+
+Q: Quelle fête hindoue des lumières se célèbre avec des lampes et des feux d'artifice ?
+= Diwali
+- Holi
+- Hanoucca
+- Thanksgiving
+E: Diwali célèbre la victoire de la lumière sur les ténèbres. Les familles allument de petites lampes à huile, les diyas.
+I: On allume de petites lampes à huile.
+
+Q: Quelle fête indienne se célèbre en se lançant des poudres de couleur ?
+= Holi
+- Diwali
+- Le Têt
+- Le carnaval
+E: Holi célèbre l'arrivée du printemps. Les rues se remplissent de poudres et d'eau colorées.
+I: L'arrivée du printemps.
+
+Q: Comment s'appelle le Nouvel An vietnamien ?
+= Le Têt
+- Le Diwali
+- Le Nowruz
+- Le Songkran
+E: Le Têt, Nouvel An lunaire vietnamien, tombe entre fin janvier et mi-février. Le Nowruz est le Nouvel An persan, le Songkran le Nouvel An thaïlandais.
+I: Un Nouvel An lunaire.
+
+Q: Dans quelle ville se tient l'un des carnavals les plus célèbres du monde, avec ses écoles de samba ?
+= Rio de Janeiro
+- Venise
+- Nice
+- La Nouvelle-Orléans
+E: À Rio, les écoles de samba défilent au Sambadrome, avec des milliers de danseurs costumés. Le carnaval de Venise est célèbre pour ses masques.
+I: Au Brésil.
+
+Q: Quel pays célèbre le « Jour des morts », avec des crânes en sucre et des autels fleuris ?
+= Le Mexique
+- L'Espagne
+- Le Pérou
+- Les Philippines
+E: Le Día de Muertos, début novembre, est une fête joyeuse où l'on honore les défunts. Il est inscrit au patrimoine de l'Unesco.
+I: Le pays des tacos.
+
+Q: Quelle fête juive se célèbre pendant huit jours, en allumant chaque soir une bougie de plus ?
+= Hanoucca
+- Pessah
+- Yom Kippour
+- Pourim
+E: Pendant Hanoucca, on allume les bougies d'un chandelier à neuf branches, une de plus chaque soir.
+I: Un chandelier à neuf branches.
+
+Q: Dans quel pays fête-t-on Thanksgiving, en novembre, autour d'une dinde ?
+= Les États-Unis
+- Le Royaume-Uni
+- L'Australie
+- L'Irlande
+E: Thanksgiving, aux États-Unis, se fête le quatrième jeudi de novembre. Le Canada a aussi son Thanksgiving, en octobre.
+I: Le quatrième jeudi de novembre.
+
+Q: Quelle fête irlandaise, le 17 mars, se célèbre en vert ?
+= La Saint-Patrick
+- La Saint-Valentin
+- La Saint-Sylvestre
+- La Saint-Jean
+E: La Saint-Patrick honore le saint patron de l'Irlande. Le trèfle est son symbole.
+I: Son symbole est le trèfle.
+
+Q: Quel animal symbolise l'année 2024 dans le calendrier chinois ?
+= Le dragon
+- Le tigre
+- Le cheval
+- Le rat
+E: Le calendrier chinois associe chaque année à l'un des douze animaux. 2024 était l'année du dragon, 2025 celle du serpent, 2026 celle du cheval.
+I: Le seul animal imaginaire des douze.
+
+Q: Quelle fête marque le passage à la nouvelle année, la nuit du 31 décembre ?
+= La Saint-Sylvestre
+- L'Épiphanie
+- La Toussaint
+- La Chandeleur
+E: La nuit de la Saint-Sylvestre, on attend minuit pour se souhaiter une bonne année. L'Épiphanie, début janvier, est la fête de la galette des rois.
+I: On attend minuit.
+
+# Qui fait quoi ? | qui-fait-quoi | Les métiers et ce qu'ils font.
+
+Q: Quel professionnel soigne les animaux ?
+= Le vétérinaire
+- Le pédiatre
+- Le dentiste
+- Le pharmacien
+E: Le vétérinaire soigne les animaux domestiques, ceux de la ferme et parfois ceux des zoos.
+I: Il soigne chiens, chats et vaches.
+
+Q: Quel artisan répare les chaussures ?
+= Le cordonnier
+- Le tailleur
+- Le menuisier
+- Le forgeron
+E: Le cordonnier répare et parfois fabrique les chaussures. Le dicton dit que « les cordonniers sont les plus mal chaussés ».
+I: « Les … sont les plus mal chaussés. »
+
+Q: Quel artisan répare et fabrique les montres ?
+= L'horloger
+- Le bijoutier
+- L'orfèvre
+- Le serrurier
+E: L'horloger fabrique et répare montres, pendules et horloges. La Suisse est célèbre pour son horlogerie.
+I: Son métier tourne autour des aiguilles.
+
+Q: Quel médecin soigne les yeux ?
+= L'ophtalmologue
+- Le cardiologue
+- Le dermatologue
+- L'orthopédiste
+E: L'ophtalmologue soigne les yeux. Le cardiologue s'occupe du cœur, le dermatologue de la peau.
+I: « Ophtalmos » veut dire œil en grec.
+
+Q: Quel médecin s'occupe du cœur ?
+= Le cardiologue
+- Le neurologue
+- Le pneumologue
+- Le radiologue
+E: « Kardia » veut dire cœur en grec. Le neurologue s'occupe des nerfs et du cerveau, le pneumologue des poumons.
+I: « Kardia » veut dire cœur en grec.
+
+Q: Quel professionnel dessine les plans des bâtiments ?
+= L'architecte
+- Le maçon
+- Le géomètre
+- Le plombier
+E: L'architecte conçoit les bâtiments et dessine leurs plans ; le maçon les construit.
+I: Le maçon construit ce qu'il a dessiné.
+
+Q: Quel professionnel installe et répare les tuyaux d'eau ?
+= Le plombier
+- L'électricien
+- Le peintre
+- Le couvreur
+E: Le plombier installe les canalisations, les robinets et les chauffe-eau. Son nom vient du plomb, dont on faisait autrefois les tuyaux.
+I: Son nom vient d'un métal.
+
+Q: Comment appelle-t-on la personne qui pilote un avion ?
+= Le pilote
+- Le steward
+- L'aiguilleur du ciel
+- Le mécanicien
+E: Le pilote et le copilote conduisent l'avion. Les aiguilleurs du ciel, au sol, guident les avions par radio.
+I: Il est dans le cockpit.
+
+Q: Quel scientifique étudie les étoiles et les planètes ?
+= L'astronome
+- L'astrologue
+- Le géologue
+- Le météorologue
+E: L'astronome étudie le ciel avec des méthodes scientifiques. L'astrologue, lui, prétend prédire l'avenir d'après les astres, sans preuve.
+I: Ne pas confondre avec l'astrologue.
+
+Q: Quel professionnel traduit à l'oral, en direct, d'une langue à une autre ?
+= L'interprète
+- Le traducteur
+- Le journaliste
+- Le linguiste
+E: L'interprète traduit à l'oral, souvent en direct. Le traducteur, lui, travaille sur des textes écrits.
+I: Le traducteur travaille à l'écrit.

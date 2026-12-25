@@ -8,6 +8,7 @@ use App\Models\Participant;
 use App\Models\Question;
 use App\Models\ReponseDirect;
 use App\Models\Salle;
+use App\Support\Illustrations;
 
 /**
  * Ce que voit chaque écran d'une salle. Le grand écran et le téléphone ne
@@ -97,6 +98,8 @@ class Vues
             'id' => $question->id,
             'numero' => $salle->position + 1,
             'enonce' => $question->enonce,
+            'illustration' => Illustrations::url($question->illustration),
+            'illustrationAlt' => $question->illustration_alt,
             'choix' => Melange::stable($question->choix, $salle->id.$question->id)->take(count(self::SYMBOLES))
                 ->values()->map(fn (Choix $c, int $i) => ['id' => $c->id, 'texte' => $c->texte, 'symbole' => self::SYMBOLES[$i]])->all(),
             'secondes' => $salle->secondes_par_question,

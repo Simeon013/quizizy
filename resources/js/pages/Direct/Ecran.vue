@@ -14,6 +14,7 @@ import Regle from '../../composants/Regle.vue';
 import Tuile from '../../composants/Tuile.vue';
 import { compteARebours, suivreEtat } from '../../lib/direct';
 import { envoyer } from '../../lib/http';
+import ImageCollee from '../../composants/ImageCollee.vue';
 
 defineOptions({ layout: null });
 
@@ -188,6 +189,7 @@ watch(
             </div>
             <div class="jeu-corps" :class="{ 'avec-palmares': c }">
                 <section class="jeu-question">
+                    <ImageCollee v-if="q.illustration" :src="q.illustration" :alt="q.illustrationAlt" class="ecran-image" />
                     <h1 class="t-page enonce">{{ q.enonce }}</h1>
                     <div class="tuiles">
                         <Tuile
@@ -452,6 +454,13 @@ watch(
 }
 .enonce {
     font-size: clamp(30px, 3.6vw, 64px);
+}
+.jeu-question .ecran-image {
+    max-width: min(100%, 34rem);
+    margin-inline: 0;
+}
+.jeu-question :deep(.ecran-image img) {
+    max-height: 28vh;
 }
 .tuiles {
     display: grid;

@@ -16,6 +16,8 @@ class Onglets
         'citron' => '#FFE27A',
         'lilas' => '#E4C8FF',
         'peche' => '#FFCF9E',
+        'rose' => '#FFC4E1',
+        'sable' => '#E9DCB8',
     ];
 
     public static function couleur(string $cle): string

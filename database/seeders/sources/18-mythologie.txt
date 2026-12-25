@@ -1,0 +1,250 @@
+@nom Mythologie
+@slug mythologie
+@onglet lilas
+@description Dieux grecs, héros, créatures et mythes du monde entier.
+
+# Dieux de l'Olympe | dieux-de-l-olympe | Zeus, Athéna, Poséidon et leur famille.
+
+Q: Qui est le roi des dieux, dans la mythologie grecque ?
+= Zeus
+- Poséidon
+- Hadès
+- Apollon
+E: Zeus règne sur l'Olympe et lance la foudre. Ses frères Poséidon et Hadès règnent sur les mers et sur le monde des morts.
+I: Il lance la foudre.
+
+Q: Quel dieu grec règne sur les mers, un trident à la main ?
+= Poséidon
+- Zeus
+- Arès
+- Héphaïstos
+E: Poséidon, frère de Zeus, commande aux mers, aux tempêtes et aux tremblements de terre. Les Romains l'appelaient Neptune.
+I: Les Romains l'appelaient Neptune.
+
+Q: Quel dieu grec règne sur le monde des morts ?
+= Hadès
+- Hermès
+- Dionysos
+- Apollon
+E: Hadès règne sur les Enfers, gardés par Cerbère, un chien à trois têtes.
+I: Son chien a trois têtes.
+
+Q: Quelle déesse grecque est née tout armée de la tête de Zeus ?
+= Athéna
+- Aphrodite
+- Héra
+- Artémis
+E: Déesse de la sagesse et de la guerre, Athéna a donné son nom à la ville d'Athènes. Son animal est la chouette.
+I: La ville d'Athènes porte son nom.
+
+Q: Quel dieu, messager des dieux, porte des sandales ailées ?
+= Hermès
+- Apollon
+- Arès
+- Éros
+E: Hermès, rapide comme le vent, porte les messages des dieux. Les Romains l'appelaient Mercure, comme la planète la plus rapide.
+I: Les Romains l'appelaient Mercure.
+
+Q: Quelle déesse grecque est celle de l'amour et de la beauté ?
+= Aphrodite
+- Athéna
+- Déméter
+- Hestia
+E: Aphrodite, Vénus chez les Romains, serait née de l'écume de la mer.
+I: Les Romains l'appelaient Vénus.
+
+Q: Quel dieu forgeron fabriquait les armes des dieux sous un volcan ?
+= Héphaïstos
+- Arès
+- Hermès
+- Apollon
+E: Héphaïstos, Vulcain chez les Romains, a donné son nom aux volcans. C'était le seul dieu boiteux de l'Olympe.
+I: Les volcans tirent leur nom de son nom romain.
+
+Q: Quel est le nom romain de Zeus ?
+= Jupiter
+- Mars
+- Saturne
+- Neptune
+E: Les Romains ont repris les dieux grecs sous d'autres noms : Zeus devient Jupiter, Arès Mars, Poséidon Neptune. Jupiter a aussi donné son nom à la plus grande planète.
+I: La plus grande planète porte ce nom.
+
+Q: Sur quelle montagne vivaient les dieux grecs ?
+= L'Olympe
+- Le Parnasse
+- L'Etna
+- Le Vésuve
+E: Le mont Olympe, plus haut sommet de Grèce, était la demeure des douze grands dieux.
+I: Le plus haut sommet de Grèce.
+
+Q: Quel dieu grec est celui de la guerre ?
+= Arès
+- Apollon
+- Hermès
+- Hadès
+E: Arès, Mars chez les Romains, est le dieu de la guerre brutale. Athéna, elle, représente la guerre réfléchie.
+I: Les Romains l'appelaient Mars.
+
+# Héros et créatures | heros-et-creatures | Méduse, le Minotaure, Hercule et Ulysse.
+
+Q: Quel monstre, mi-homme mi-taureau, vivait dans le labyrinthe de Crète ?
+= Le Minotaure
+- Le Centaure
+- Le Cyclope
+- La Chimère
+E: Le héros Thésée a tué le Minotaure, puis retrouvé la sortie grâce au fil d'Ariane.
+I: Thésée l'a vaincu grâce au fil d'Ariane.
+
+Q: Que devenaient ceux qui croisaient le regard de Méduse ?
+= Ils étaient changés en pierre
+- Ils devenaient fous
+- Ils oubliaient tout
+- Ils s'endormaient pour toujours
+E: Pour la vaincre, Persée l'a regardée dans le reflet de son bouclier. Sa chevelure était faite de serpents.
+I: Persée a utilisé un bouclier comme miroir.
+
+Q: Combien de travaux Héraclès, Hercule chez les Romains, a-t-il dû accomplir ?
+= 12
+- 7
+- 10
+- 3
+E: Parmi les douze travaux d'Héraclès : tuer le lion de Némée, vaincre l'hydre de Lerne, nettoyer les écuries d'Augias.
+I: Une douzaine.
+
+Q: Quelle partie du corps était la seule faiblesse d'Achille ?
+= Le talon
+- Le cou
+- Le cœur
+- L'œil
+E: Sa mère l'avait plongé dans le Styx en le tenant par le talon, seul endroit resté vulnérable. Une flèche l'y a frappé. On parle encore d'un « talon d'Achille ».
+I: On parle d'un « … d'Achille ».
+
+Q: Quel cheval ailé est né du sang de Méduse ?
+= Pégase
+- Bucéphale
+- Sleipnir
+- Le Centaure
+E: Pégase, cheval ailé, a été monté par le héros Bellérophon. Bucéphale était le cheval, bien réel, d'Alexandre le Grand.
+I: Il est ailé.
+
+Q: Quelle ruse a permis aux Grecs d'entrer dans Troie ?
+= Un grand cheval de bois
+- Un tunnel creusé sous les murs
+- Un déguisement de marchands
+- Une échelle géante
+E: Les Grecs cachent des soldats dans un énorme cheval de bois que les Troyens font entrer dans la ville. L'idée viendrait d'Ulysse.
+I: Il était creux et plein de soldats.
+
+Q: Quel géant n'a qu'un œil au milieu du front, dans l'« Odyssée » ?
+= Le cyclope Polyphème
+- Le Minotaure
+- Atlas
+- Cerbère
+E: Ulysse se fait appeler « Personne » face au cyclope. Quand Polyphème crie à l'aide, il dit « Personne m'a crevé l'œil ! », et nul ne vient.
+I: Ulysse lui dit s'appeler « Personne ».
+
+Q: Quel titan porte la voûte céleste sur ses épaules ?
+= Atlas
+- Prométhée
+- Cronos
+- Hypérion
+E: Atlas a été condamné par Zeus à porter le ciel. Son nom désigne aussi les recueils de cartes et une chaîne de montagnes d'Afrique du Nord.
+I: Un livre de cartes porte son nom.
+
+Q: Quel titan a volé le feu des dieux pour l'offrir aux humains ?
+= Prométhée
+- Atlas
+- Icare
+- Hermès
+E: Pour le punir, Zeus l'enchaîne à un rocher, où un aigle vient chaque jour lui dévorer le foie.
+I: Un aigle lui dévorait le foie.
+
+Q: Quel jeune homme s'est approché trop près du soleil avec des ailes de cire ?
+= Icare
+- Dédale
+- Phaéton
+- Persée
+E: Dédale avait fabriqué ces ailes pour s'échapper du labyrinthe avec son fils Icare. La cire a fondu, et Icare est tombé dans la mer.
+I: Son père Dédale l'avait prévenu.
+
+# Mythes du monde | mythes-du-monde | Égypte, Scandinavie, Afrique : les dieux des autres peuples.
+
+Q: Quel dieu égyptien a une tête de faucon ?
+= Horus
+- Anubis
+- Râ
+- Thot
+E: Horus est souvent représenté avec une tête de faucon. Anubis, le dieu des morts, a une tête de chacal.
+I: Son œil est un symbole de protection.
+
+Q: Quel dieu égyptien à tête de chacal veillait sur les morts ?
+= Anubis
+- Horus
+- Osiris
+- Seth
+E: Anubis présidait à l'embaumement des morts. Les Égyptiens voyaient souvent des chacals rôder près des tombes.
+I: Il présidait à l'embaumement.
+
+Q: Quel est le dieu du soleil dans l'Égypte ancienne ?
+= Râ
+- Osiris
+- Amon
+- Ptah
+E: Râ traverse le ciel chaque jour dans sa barque. Il a ensuite été associé à Amon, sous le nom d'Amon-Râ.
+I: Il traverse le ciel en barque.
+
+Q: Quel dieu nordique manie le marteau Mjöllnir ?
+= Thor
+- Odin
+- Loki
+- Freyr
+E: Thor, dieu du tonnerre, a donné son nom au jeudi en anglais, « Thursday ». Odin est le père des dieux, Loki le dieu de la ruse.
+I: Il a donné son nom au jeudi en anglais.
+
+Q: Comment s'appelle le paradis des guerriers dans la mythologie nordique ?
+= Le Valhalla
+- L'Olympe
+- Le Styx
+- L'Atlantide
+E: Les guerriers morts au combat sont conduits au Valhalla par les Valkyries, dans la demeure d'Odin.
+I: Les Valkyries y conduisent les guerriers.
+
+Q: Dans la tradition yoruba, quel orisha est le dieu du tonnerre ?
+= Shango
+- Ogun
+- Yemoja
+- Eshu
+E: Shango, ancien roi d'Oyo devenu orisha, lance la foudre. Ogun est le dieu du fer et de la guerre, Yemoja une divinité des eaux.
+I: Un ancien roi d'Oyo.
+
+Q: Dans la tradition yoruba, quel orisha est le dieu du fer et des forgerons ?
+= Ogun
+- Shango
+- Obatala
+- Oshun
+E: Ogun protège les forgerons, les chasseurs et, aujourd'hui, les chauffeurs. Au Bénin, on l'appelle Gou.
+I: Au Bénin, on l'appelle Gou.
+
+Q: Quel vodoun, serpent associé à l'arc-en-ciel, est une grande figure du culte au Bénin ?
+= Dan
+- Legba
+- Sakpata
+- Hêviosso
+E: Dan, souvent représenté comme un serpent qui se mord la queue, est associé à l'arc-en-ciel, à la richesse et à la continuité de la vie. Hêviosso est le vodoun du tonnerre.
+I: Un serpent qui se mord la queue.
+
+Q: Comment les Aztèques appelaient-ils le grand dieu « serpent à plumes » ?
+= Quetzalcóatl
+- Huitzilopochtli
+- Tlaloc
+- Viracocha
+E: Quetzalcóatl, dieu du vent et du savoir, était vénéré dans tout l'ancien Mexique. Tlaloc était le dieu de la pluie, Viracocha un dieu créateur des Incas.
+I: Son nom mêle « quetzal », un oiseau, et « cóatl », le serpent.
+
+Q: Quelle île engloutie, décrite par Platon, est restée une légende ?
+= L'Atlantide
+- Avalon
+- L'Eldorado
+- Ithaque
+E: Platon décrit l'Atlantide comme une île puissante engloutie par la mer. Aucune trace n'en a jamais été trouvée.
+I: Elle aurait sombré sous la mer.

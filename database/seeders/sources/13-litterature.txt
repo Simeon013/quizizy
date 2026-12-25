@@ -1,0 +1,332 @@
+@nom Littérature
+@slug litterature
+@onglet citron
+@description Romans, contes, fables et poètes d'ici et d'ailleurs.
+
+# Les classiques | les-classiques | Hugo, Molière, Saint-Exupéry et leurs héros.
+
+Q: Qui a écrit « Les Misérables » ?
+= Victor Hugo
+- Émile Zola
+- Honoré de Balzac
+- Alexandre Dumas
+E: « Les Misérables », paru en 1862, raconte la vie de Jean Valjean, ancien forçat. Victor Hugo a aussi écrit « Notre-Dame de Paris ».
+I: Il a aussi écrit « Notre-Dame de Paris ».
+
+Q: Qui a écrit « Le Petit Prince » ?
+= Antoine de Saint-Exupéry
+- Jules Verne
+- Albert Camus
+- Jean de La Fontaine
+E: Saint-Exupéry, aviateur, a publié « Le Petit Prince » en 1943. C'est l'un des livres les plus traduits au monde.
+I: L'auteur était aviateur.
+
+Q: Quel auteur a imaginé le capitaine Nemo et son sous-marin, le Nautilus ?
+= Jules Verne
+- H. G. Wells
+- Alexandre Dumas
+- Victor Hugo
+E: Dans « Vingt Mille Lieues sous les mers », paru en 1870, Jules Verne imagine un sous-marin bien avant qu'on sache en construire de pareils.
+I: Il a aussi écrit « Le Tour du monde en quatre-vingts jours ».
+
+Q: Combien de mousquetaires sont réunis dans le roman d'Alexandre Dumas, d'Artagnan compris ?
+= 4
+- 3
+- 5
+- 2
+E: Athos, Porthos et Aramis sont « les trois mousquetaires », et le jeune d'Artagnan les rejoint. Ils sont donc quatre.
+I: Plus qu'annoncé par le titre.
+
+Q: Quel auteur de théâtre a écrit « L'Avare » et « Le Malade imaginaire » ?
+= Molière
+- Jean Racine
+- Pierre Corneille
+- Marivaux
+E: Molière a écrit et joué de nombreuses comédies. On appelle d'ailleurs le français « la langue de Molière ».
+I: On appelle le français « la langue de… ».
+
+Q: Quel dramaturge anglais a écrit « Roméo et Juliette » ?
+= William Shakespeare
+- Charles Dickens
+- Oscar Wilde
+- Christopher Marlowe
+E: Shakespeare a aussi écrit « Hamlet », « Macbeth » et « Le Roi Lear ». On appelle l'anglais « la langue de Shakespeare ».
+I: L'auteur de « Hamlet ».
+
+Q: Quel chevalier espagnol se bat contre des moulins à vent qu'il prend pour des géants ?
+= Don Quichotte
+- Le Cid
+- Zorro
+- Don Juan
+E: Héros du roman de Miguel de Cervantès, Don Quichotte part à l'aventure avec son fidèle écuyer, Sancho Panza.
+I: Son écuyer s'appelle Sancho Panza.
+
+Q: Dans quel roman Robinson vit-il seul sur une île, jusqu'à sa rencontre avec Vendredi ?
+= Robinson Crusoé
+- L'Île au trésor
+- Vingt Mille Lieues sous les mers
+- Les Voyages de Gulliver
+E: « Robinson Crusoé », de Daniel Defoe, paraît en 1719. « L'Île au trésor », de Robert Louis Stevenson, raconte une chasse au trésor de pirates.
+I: Le titre porte son nom.
+
+Q: Quel détective, créé par Arthur Conan Doyle, habite au 221B Baker Street ?
+= Sherlock Holmes
+- Hercule Poirot
+- Arsène Lupin
+- Le commissaire Maigret
+E: Sherlock Holmes enquête avec son ami le docteur Watson. Hercule Poirot est le détective d'Agatha Christie, et Arsène Lupin le gentleman cambrioleur de Maurice Leblanc.
+I: Son ami est le docteur Watson.
+
+Q: Quelle romancière anglaise a écrit plus de soixante romans policiers, avec Hercule Poirot ?
+= Agatha Christie
+- Jane Austen
+- J. K. Rowling
+- Mary Shelley
+E: Agatha Christie est l'une des romancières les plus lues au monde. Mary Shelley a écrit « Frankenstein », Jane Austen « Orgueil et Préjugés ».
+I: La « reine du crime ».
+
+# Littérature africaine | litterature-africaine | Les auteurs et les livres qui racontent le continent.
+
+Q: Quel écrivain nigérian a écrit « Tout s'effondre », en 1958 ?
+= Chinua Achebe
+- Wole Soyinka
+- Ben Okri
+- Chimamanda Ngozi Adichie
+E: « Things Fall Apart » raconte l'arrivée des colons et des missionnaires dans un village igbo. C'est l'un des romans africains les plus lus au monde.
+I: En anglais : « Things Fall Apart ».
+
+Q: Quelle écrivaine sénégalaise a écrit « Une si longue lettre » ?
+= Mariama Bâ
+- Aminata Sow Fall
+- Fatou Diome
+- Ken Bugul
+E: Publié en 1979, ce roman en forme de lettre parle de la condition des femmes et de la polygamie. Il est lu dans de nombreuses écoles d'Afrique.
+I: Un roman en forme de lettre.
+
+Q: Quel écrivain guinéen a raconté son enfance dans « L'Enfant noir » ?
+= Camara Laye
+- Mongo Beti
+- Ahmadou Kourouma
+- Bernard Dadié
+E: « L'Enfant noir », paru en 1953, raconte l'enfance de l'auteur en Haute-Guinée, auprès de son père forgeron.
+I: Son père était forgeron.
+
+Q: Quel écrivain ivoirien a écrit « Les Soleils des indépendances » ?
+= Ahmadou Kourouma
+- Bernard Dadié
+- Véronique Tadjo
+- Amadou Koné
+E: Ahmadou Kourouma y bouscule le français en y glissant les tournures du malinké. Il a aussi écrit « Allah n'est pas obligé ».
+I: Il a aussi écrit « Allah n'est pas obligé ».
+
+Q: Quelle écrivaine nigériane a écrit « L'Autre Moitié du soleil » et « Americanah » ?
+= Chimamanda Ngozi Adichie
+- Buchi Emecheta
+- Ayọ̀bámi Adébáyọ̀
+- Nnedi Okorafor
+E: Chimamanda Ngozi Adichie est aussi connue pour sa conférence « Nous sommes tous des féministes ».
+I: Elle a aussi écrit « Nous sommes tous des féministes ».
+
+Q: Quel écrivain tanzanien a reçu le prix Nobel de littérature en 2021 ?
+= Abdulrazak Gurnah
+- Ngũgĩ wa Thiong'o
+- Nuruddin Farah
+- J. M. Coetzee
+E: Né à Zanzibar, Abdulrazak Gurnah écrit en anglais sur l'exil et la colonisation. J. M. Coetzee, Sud-Africain, l'avait reçu en 2003.
+I: Il est né à Zanzibar.
+
+Q: Quel écrivain béninois est l'auteur de « Doguicimi », l'un des premiers romans du pays ?
+= Paul Hazoumé
+- Olympe Bhêly-Quenum
+- Florent Couao-Zotti
+- Jean Pliya
+E: Paru en 1938, « Doguicimi » se déroule à la cour du roi Ghézo, dans le royaume du Dahomey.
+I: Un roman paru en 1938.
+
+Q: Quel poète martiniquais a écrit « Cahier d'un retour au pays natal » ?
+= Aimé Césaire
+- Léopold Sédar Senghor
+- Léon-Gontran Damas
+- Frantz Fanon
+E: Aimé Césaire, Senghor et Léon-Gontran Damas ont fondé ensemble le mouvement de la négritude, à Paris, dans les années 1930.
+I: Un fondateur de la négritude, venu des Antilles.
+
+Q: Quelle écrivaine guadeloupéenne a écrit « Ségou », une saga sur le royaume bambara ?
+= Maryse Condé
+- Simone Schwarz-Bart
+- Gisèle Pineau
+- Léonora Miano
+E: Maryse Condé a publié « Ségou » en 1984. Elle a reçu en 2018 le « prix Nobel alternatif » de littérature.
+I: Le nom d'une ville du Mali.
+
+Q: Quel écrivain camerounais a écrit « Le Pauvre Christ de Bomba » ?
+= Mongo Beti
+- Ferdinand Oyono
+- Calixthe Beyala
+- Francis Bebey
+E: Mongo Beti, critique de la colonisation et des régimes qui ont suivi, a publié ce roman en 1956. Ferdinand Oyono a écrit « Une vie de boy ».
+I: Ce n'est pas l'auteur d'« Une vie de boy ».
+
+# Contes et fables | contes-et-fables | La cigale, le loup, Anansé et Leuk-le-Lièvre.
+
+Q: Dans la fable de La Fontaine, à qui la cigale va-t-elle crier famine ?
+= La fourmi
+- Le corbeau
+- Le renard
+- L'abeille
+E: Ayant chanté tout l'été, la cigale demande à manger à la fourmi, qui lui répond : « Eh bien ! dansez maintenant. »
+I: Elle a travaillé tout l'été.
+
+Q: Dans la fable « Le Corbeau et le Renard », que tient le corbeau dans son bec ?
+= Un fromage
+- Un morceau de pain
+- Une noix
+- Un ver
+E: Flatté par le renard, le corbeau ouvre le bec pour chanter et laisse tomber son fromage.
+I: Le renard en sent l'odeur.
+
+Q: Qui a gagné la course, dans « Le Lièvre et la Tortue » ?
+= La tortue
+- Le lièvre
+- Personne
+- Les deux en même temps
+E: Trop sûr de lui, le lièvre flâne en chemin ; la tortue avance sans s'arrêter et arrive la première. « Rien ne sert de courir ; il faut partir à point. »
+I: « Rien ne sert de courir ; il faut partir à point. »
+
+Q: Quelle araignée rusée est le héros de nombreux contes ashanti ?
+= Anansé
+- Leuk
+- Zomo
+- Kiboko
+E: Anansé, souvent appelé Kwaku Anansi, est un personnage malin des contes du Ghana, qui a voyagé jusqu'aux Antilles avec les déportés africains.
+I: Ses contes ont traversé l'Atlantique.
+
+Q: Quel animal rusé est le héros de « La Belle Histoire de Leuk-le-Lièvre », de Senghor et Abdoulaye Sadji ?
+= Le lièvre
+- L'hyène
+- La tortue
+- Le lion
+E: Leuk-le-Lièvre, petit et malin, se joue souvent de Bouki l'hyène, gourmande et sotte.
+I: Il se moque de Bouki l'hyène.
+
+Q: Qui a écrit les contes du « Petit Chaperon rouge » et du « Chat botté », en 1697 ?
+= Charles Perrault
+- Les frères Grimm
+- Hans Christian Andersen
+- Jean de La Fontaine
+E: Charles Perrault publie en 1697 ses « Histoires ou contes du temps passé ». Les frères Grimm en ont recueilli d'autres versions en Allemagne au XIXe siècle.
+I: Un Français du temps de Louis XIV.
+
+Q: Quel conteur danois a écrit « La Petite Sirène » et « Le Vilain Petit Canard » ?
+= Hans Christian Andersen
+- Charles Perrault
+- Les frères Grimm
+- Lewis Carroll
+E: La statue de la Petite Sirène, à Copenhague, rend hommage au conte d'Andersen, publié en 1837.
+I: Sa sirène a une statue à Copenhague.
+
+Q: Dans « Les Mille et Une Nuits », qui raconte une histoire chaque nuit pour rester en vie ?
+= Shéhérazade
+- Aladin
+- Sindbad
+- Ali Baba
+E: Shéhérazade s'arrête chaque matin au meilleur moment, et le sultan la laisse vivre pour connaître la suite.
+I: Elle s'arrête toujours au meilleur moment.
+
+Q: Combien de voleurs affronte Ali Baba ?
+= 40
+- 7
+- 12
+- 100
+E: Ali Baba découvre la caverne des quarante voleurs grâce à la formule « Sésame, ouvre-toi ! ».
+I: « Sésame, ouvre-toi ! »
+
+Q: Quelle petite fille tombe dans un terrier et arrive au pays des merveilles ?
+= Alice
+- Dorothée
+- Wendy
+- Heidi
+E: « Les Aventures d'Alice au pays des merveilles », de Lewis Carroll, paraissent en 1865. Dorothée est l'héroïne du « Magicien d'Oz ».
+I: Elle suit un lapin blanc.
+
+# Poésie et grands textes | poesie-et-grands-textes | Vers, rimes et poètes.
+
+Q: Comment appelle-t-on un poème de quatorze vers, en deux quatrains et deux tercets ?
+= Un sonnet
+- Une ballade
+- Un haïku
+- Une ode
+E: Le sonnet compte quatorze vers : deux strophes de quatre vers puis deux strophes de trois.
+I: Quatorze vers.
+
+Q: Combien de syllabes compte un alexandrin ?
+= 12
+- 8
+- 10
+- 14
+E: L'alexandrin, vers de douze syllabes, est celui des grandes tragédies de Racine et de Corneille.
+I: Une douzaine.
+
+Q: De quel pays vient le haïku, poème très court de trois vers ?
+= Le Japon
+- La Chine
+- La Corée
+- L'Inde
+E: Le haïku japonais compte traditionnellement dix-sept syllabes, réparties en trois vers de 5, 7 et 5. Bashō en est le maître le plus célèbre.
+I: Bashō en était le maître.
+
+Q: Quel poète a écrit « Demain, dès l'aube… », en pensant à sa fille Léopoldine ?
+= Victor Hugo
+- Charles Baudelaire
+- Paul Verlaine
+- Arthur Rimbaud
+E: Victor Hugo a écrit ce poème quatre ans après la noyade de sa fille Léopoldine, en 1843. Il figure dans « Les Contemplations ».
+I: L'auteur des « Misérables ».
+
+Q: Quel poète a publié le recueil « Les Fleurs du mal », en 1857 ?
+= Charles Baudelaire
+- Arthur Rimbaud
+- Paul Verlaine
+- Alfred de Musset
+E: À sa sortie, « Les Fleurs du mal » a valu à Baudelaire un procès pour atteinte aux bonnes mœurs.
+I: Un procès a suivi sa publication.
+
+Q: Quel jeune poète a écrit « Le Bateau ivre » avant d'abandonner la poésie, à environ vingt ans ?
+= Arthur Rimbaud
+- Paul Verlaine
+- Guillaume Apollinaire
+- Stéphane Mallarmé
+E: Arthur Rimbaud, né en 1854, cesse d'écrire vers vingt ans et part commercer en Afrique, notamment à Harar, en Éthiopie.
+I: Il a vécu à Harar, en Éthiopie.
+
+Q: Comment appelle-t-on la répétition d'un même son à la fin de deux vers ?
+= La rime
+- La strophe
+- Le refrain
+- Le rythme
+E: Dans « Le Corbeau et le Renard », « perché » rime avec « alléché » : les deux vers se terminent par le même son.
+I: « Cœur » et « bonheur » en sont un exemple.
+
+Q: Quelle grande épopée grecque raconte le long retour d'Ulysse vers Ithaque ?
+= L'Odyssée
+- L'Iliade
+- L'Énéide
+- La Chanson de Roland
+E: L'« Odyssée », attribuée à Homère, raconte les dix ans d'errance d'Ulysse après la guerre de Troie. L'« Iliade » raconte la guerre elle-même.
+I: Attribuée à Homère.
+
+Q: Quelle épopée de l'Afrique de l'Ouest raconte la vie du fondateur de l'empire du Mali ?
+= L'épopée de Soundiata
+- L'épopée de Gilgamesh
+- Le Ramayana
+- La Chanson de Roland
+E: Transmise de génération en génération par les griots, l'épopée de Soundiata raconte comment un enfant infirme devient un grand roi.
+I: Les griots la chantent encore.
+
+Q: Quelle très ancienne épopée de Mésopotamie raconte les aventures d'un roi d'Ourouk ?
+= L'épopée de Gilgamesh
+- Le Mahabharata
+- L'Odyssée
+- Le Kalevala
+E: Écrite sur des tablettes d'argile, l'épopée de Gilgamesh compte parmi les plus anciens récits connus de l'humanité.
+I: Elle était écrite sur des tablettes d'argile.

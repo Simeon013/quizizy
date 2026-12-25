@@ -1,0 +1,578 @@
+@nom Histoire
+@slug histoire
+@onglet corail
+@description Des pyramides à la Lune, les moments qui ont changé le monde.
+
+# Grandes dates | grandes-dates | Ces années que tout le monde a déjà entendues.
+
+Q: En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?
+= 1969
+- 1959
+- 1975
+- 1981
+E: En juillet 1969, Neil Armstrong pose le pied sur la Lune lors de la mission Apollo 11.
+I: À la fin des années 1960.
+
+Q: En quelle année la Révolution française a-t-elle commencé ?
+= 1789
+- 1815
+- 1715
+- 1848
+E: La Révolution française commence en 1789. La prise de la Bastille, le 14 juillet, en est le symbole.
+I: L'année de la prise de la Bastille.
+
+Q: Quel mur est tombé en 1989 ?
+= Le mur de Berlin
+- La Grande Muraille
+- Le mur d'Hadrien
+- Le mur des Lamentations
+E: Le mur de Berlin séparait la ville en deux depuis 1961. Sa chute, en novembre 1989, annonce la réunification de l'Allemagne.
+I: Il coupait une ville allemande en deux.
+
+Q: En quelle année la Seconde Guerre mondiale s'est-elle terminée ?
+= 1945
+- 1918
+- 1939
+- 1950
+E: La Seconde Guerre mondiale se termine en 1945. Elle avait commencé en 1939. 1918 marque la fin de la Première.
+I: Elle avait commencé en 1939.
+
+Q: Qui a été le premier président des États-Unis ?
+= George Washington
+- Abraham Lincoln
+- Thomas Jefferson
+- John Adams
+E: George Washington devient le premier président des États-Unis en 1789. La capitale porte son nom.
+I: La capitale porte son nom.
+
+Q: Quel navigateur atteint l'Amérique en 1492 ?
+= Christophe Colomb
+- Vasco de Gama
+- Fernand de Magellan
+- Marco Polo
+E: Christophe Colomb pensait rejoindre l'Asie par l'ouest. Il atteint les Antilles en 1492.
+I: Il pensait arriver en Inde.
+
+Q: En quelle année Napoléon est-il battu à Waterloo ?
+= 1815
+- 1812
+- 1805
+- 1821
+E: Waterloo, en Belgique actuelle, est la dernière bataille de Napoléon, en juin 1815. 1805 est l'année d'Austerlitz et 1812, celle de la retraite de Russie.
+I: Trois ans après la retraite de Russie.
+
+Q: Quelle invention de Gutenberg, vers 1450, a changé la diffusion des livres ?
+= L'imprimerie à caractères mobiles
+- La machine à vapeur
+- Le télégraphe
+- Le papier
+E: Gutenberg met au point l'imprimerie à caractères mobiles : les livres ne sont plus recopiés à la main. Le papier, lui, avait été inventé bien avant, en Chine.
+I: Il permet de reproduire un texte sans le recopier.
+
+
+Q: En quelle année la Première Guerre mondiale a-t-elle commencé ?
+= 1914
+- 1918
+- 1939
+- 1905
+E: Elle a commencé en 1914 et s'est achevée par l'armistice du 11 novembre 1918.
+I: Elle s'est terminée en 1918.
+
+Q: En quelle année l'ONU a-t-elle adopté la Déclaration universelle des droits de l'homme ?
+= 1948
+- 1789
+- 1918
+- 1968
+E: Elle est adoptée à Paris le 10 décembre 1948. À ne pas confondre avec la Déclaration des droits de l'homme et du citoyen, en France, en 1789.
+I: Trois ans après la fin de la Seconde Guerre mondiale.
+# Civilisations anciennes | civilisations-anciennes | Égypte, Rome, Mali, Dahomey : des empires et leurs traces.
+
+Q: Quel peuple a construit les pyramides de Gizeh ?
+= Les Égyptiens
+- Les Romains
+- Les Grecs
+- Les Mayas
+E: Les pyramides de Gizeh ont été bâties par les anciens Égyptiens, il y a environ 4 500 ans, comme tombeaux de pharaons.
+I: Des tombeaux de pharaons.
+
+Q: Quelle langue les Romains parlaient-ils et écrivaient-ils ?
+= Le latin
+- Le grec
+- L'hébreu
+- Le sanskrit
+E: Les Romains parlaient le latin, d'où viennent le français, l'italien, l'espagnol, le portugais et le roumain.
+I: Le français en descend.
+
+Q: Quel empereur du Mali est célèbre pour son pèlerinage à La Mecque en 1324 ?
+= Mansa Moussa
+- Soundiata Keïta
+- Askia Mohammed
+- Béhanzin
+E: Mansa Moussa traverse le désert avec une caravane chargée d'or. Soundiata Keïta a fondé l'empire du Mali, Askia Mohammed a régné sur l'empire songhaï et Béhanzin sur le Dahomey.
+I: Son nom commence par un titre royal : « Mansa ».
+
+Q: Dans quelle cité grecque la démocratie est-elle née, dans l'Antiquité ?
+= Athènes
+- Sparte
+- Rome
+- Troie
+E: La démocratie naît à Athènes : les citoyens y votent les lois eux-mêmes. Sparte, sa rivale, était gouvernée par des rois et des anciens.
+I: Aujourd'hui capitale de la Grèce.
+
+Q: Quel royaume avait pour capitale Abomey ?
+= Le royaume du Dahomey
+- L'empire du Ghana
+- Le royaume ashanti
+- L'empire songhaï
+E: Abomey, dans l'actuel Bénin, était la capitale du royaume du Dahomey. Ses palais royaux sont inscrits au patrimoine mondial de l'Unesco.
+I: Il se trouvait dans l'actuel Bénin.
+
+Q: Comment appelle-t-on l'écriture des anciens Égyptiens ?
+= Les hiéroglyphes
+- Le cunéiforme
+- L'alphabet latin
+- Les runes
+E: Les Égyptiens écrivaient en hiéroglyphes, de petits dessins. Le cunéiforme vient de Mésopotamie et les runes, du nord de l'Europe.
+I: De petits dessins.
+
+Q: Qui était Jules César ?
+= Un général et homme politique romain
+- Un pharaon
+- Un philosophe grec
+- Un empereur chinois
+E: Jules César, général romain, conquiert la Gaule puis prend le pouvoir à Rome. Il est assassiné en 44 avant J.-C.
+I: Il a conquis la Gaule.
+
+Q: Quel peuple d'Amérique centrale a créé un calendrier très précis et une écriture en glyphes ?
+= Les Mayas
+- Les Vikings
+- Les Celtes
+- Les Mongols
+E: Les Mayas, au Mexique et au Guatemala actuels, étaient d'excellents astronomes et ont laissé de nombreuses inscriptions.
+I: Ils vivaient au Mexique et au Guatemala actuels.
+
+Q: Quelle merveille du monde antique est la seule encore debout ?
+= La grande pyramide de Gizeh
+- Le phare d'Alexandrie
+- Les jardins suspendus de Babylone
+- Le colosse de Rhodes
+E: Des sept merveilles du monde antique, seule la grande pyramide de Gizeh, celle du pharaon Khéops, existe encore.
+I: Elle est en Égypte.
+
+Q: Quelle cité antique, située dans l'actuelle Tunisie, fut la grande rivale de Rome ?
+= Carthage
+- Alexandrie
+- Sparte
+- Troie
+E: Fondée par les Phéniciens, Carthage affronta Rome lors des guerres puniques. Son général Hannibal traversa les Alpes avec des éléphants. Rome la détruisit en 146 av. J.-C.
+I: Hannibal en était le général.
+
+# Le Moyen Âge | le-moyen-age | Châteaux, chevaliers et grands empires, d'environ 500 à 1500.
+
+Q: Qui a été couronné empereur à Rome le jour de Noël de l'an 800 ?
+= Charlemagne
+- Clovis
+- Louis XIV
+- Napoléon Ier
+E: Le roi des Francs Charlemagne est couronné empereur par le pape Léon III le 25 décembre 800.
+I: Un roi des Francs.
+
+Q: Quelle jeune femme a pris la tête de troupes françaises pendant la guerre de Cent Ans ?
+= Jeanne d'Arc
+- Marie-Antoinette
+- Aliénor d'Aquitaine
+- Catherine de Médicis
+E: En 1429, Jeanne d'Arc contribue à libérer Orléans, assiégée par les Anglais. Elle est brûlée à Rouen en 1431.
+I: On l'appelle la Pucelle d'Orléans.
+
+Q: Combien de temps la guerre de Cent Ans a-t-elle réellement duré ?
+= Plus de cent ans
+- Exactement cent ans
+- Une cinquantaine d'années
+- Dix ans
+E: Elle a opposé la France et l'Angleterre de 1337 à 1453, soit 116 ans, avec de longues trêves.
+I: Son nom est trompeur.
+
+Q: Vers quelle année la peste noire commence-t-elle à ravager l'Europe ?
+= 1347
+- 1066
+- 1492
+- 1789
+E: Arrivée par les ports de la Méditerranée en 1347, elle tue entre un tiers et la moitié des Européens en quelques années.
+I: Au milieu du XIVe siècle.
+
+Q: En quelle année Guillaume le Conquérant a-t-il conquis l'Angleterre ?
+= 1066
+- 1215
+- 1453
+- 800
+E: Le duc de Normandie bat le roi Harold à la bataille d'Hastings en 1066 et devient roi d'Angleterre. La tapisserie de Bayeux raconte cette conquête.
+I: La bataille d'Hastings.
+
+Q: Quelle ville, capitale de l'Empire byzantin, est prise par les Ottomans en 1453 ?
+= Constantinople
+- Rome
+- Jérusalem
+- Athènes
+E: La prise de Constantinople, aujourd'hui Istanbul, marque la fin de l'Empire romain d'Orient. On la retient souvent comme la fin du Moyen Âge.
+I: Elle s'appelle aujourd'hui Istanbul.
+
+Q: Quelle ville du Mali était un grand centre de savoir au Moyen Âge, avec ses mosquées et ses manuscrits ?
+= Tombouctou
+- Dakar
+- Lagos
+- Accra
+E: Tombouctou, sur la route des caravanes du Sahara, réunissait savants et bibliothèques. Ses mosquées de terre sont inscrites au patrimoine mondial de l'Unesco.
+I: Une ville aux portes du Sahara.
+
+Q: Au Moyen Âge, comment appelle-t-on le seigneur à qui un vassal jure fidélité ?
+= Le suzerain
+- Le serf
+- Le bourgeois
+- Le moine
+E: Le vassal jurait fidélité à son suzerain, qui lui confiait en échange un fief, une terre. Le serf, lui, était un paysan attaché à la terre.
+I: Il est au-dessus du vassal.
+
+Q: Quelle charte, imposée au roi d'Angleterre en 1215, a limité son pouvoir ?
+= La Magna Carta
+- La Déclaration des droits de l'homme
+- Le Code civil
+- L'édit de Nantes
+E: En 1215, les barons anglais imposent au roi Jean sans Terre la Grande Charte, qui soumet le roi à des règles.
+I: Son nom latin signifie « Grande Charte ».
+
+Q: Qui étaient les Vikings ?
+= Des peuples navigateurs venus de Scandinavie
+- Des chevaliers italiens
+- Des moines irlandais
+- Des marchands chinois
+E: Partis des actuels Norvège, Suède et Danemark, les Vikings ont pillé, commercé et fondé des colonies de l'Islande jusqu'à la Russie.
+I: Ils venaient du nord de l'Europe.
+
+# Explorateurs et grandes découvertes | explorateurs-et-grandes-decouvertes | Les voyages qui ont relié les continents.
+
+Q: Quel navigateur portugais a contourné l'Afrique pour atteindre l'Inde en 1498 ?
+= Vasco de Gama
+- Christophe Colomb
+- Fernand de Magellan
+- Marco Polo
+E: En passant par le cap de Bonne-Espérance, Vasco de Gama ouvre la route maritime des épices entre l'Europe et l'Inde.
+I: Un Portugais.
+
+Q: Quelle expédition a réussi le premier tour du monde en bateau, de 1519 à 1522 ?
+= Celle de Magellan
+- Celle de Christophe Colomb
+- Celle de James Cook
+- Celle de Vasco de Gama
+E: Magellan est mort aux Philippines pendant le voyage. C'est Juan Sebastián Elcano qui a ramené le dernier navire en Espagne.
+I: Un détroit d'Amérique du Sud porte son nom.
+
+Q: Quel marchand vénitien a raconté son voyage jusqu'en Chine au XIIIe siècle ?
+= Marco Polo
+- Ibn Battûta
+- Amerigo Vespucci
+- Jacques Cartier
+E: Marco Polo a séjourné à la cour de l'empereur Kubilaï Khan. Son récit, « Le Devisement du monde », a fait rêver l'Europe.
+I: Il venait de Venise.
+
+Q: Quel voyageur marocain du XIVe siècle a parcouru l'Afrique et l'Asie pendant près de trente ans ?
+= Ibn Battûta
+- Marco Polo
+- Hannon le Navigateur
+- Léon l'Africain
+E: Parti de Tanger en 1325, Ibn Battûta a voyagé jusqu'en Chine et dans l'empire du Mali. Il a raconté ses voyages dans la « Rihla ».
+I: Il est parti de Tanger.
+
+Q: Quel continent doit son nom à un navigateur italien ?
+= L'Amérique
+- L'Australie
+- L'Asie
+- L'Afrique
+E: Le nom vient d'Amerigo Vespucci, qui comprit que les terres atteintes par Colomb formaient un continent inconnu des Européens.
+I: Amerigo Vespucci.
+
+Q: Qui a été le premier à atteindre le pôle Sud, en 1911 ?
+= Roald Amundsen
+- Robert Scott
+- Ernest Shackleton
+- Neil Armstrong
+E: Le Norvégien Roald Amundsen arrive au pôle Sud le 14 décembre 1911, un mois avant l'équipe du Britannique Robert Scott.
+I: Un Norvégien.
+
+Q: Qui sont les deux premiers alpinistes à avoir atteint le sommet de l'Everest, en 1953 ?
+= Edmund Hillary et Tenzing Norgay
+- Roald Amundsen et Robert Scott
+- Neil Armstrong et Buzz Aldrin
+- Lewis et Clark
+E: Le Néo-Zélandais Edmund Hillary et le sherpa Tenzing Norgay atteignent le sommet le 29 mai 1953.
+I: Un Néo-Zélandais et un sherpa.
+
+Q: Qui a été le premier être humain à voyager dans l'espace, en 1961 ?
+= Youri Gagarine
+- Neil Armstrong
+- Buzz Aldrin
+- John Glenn
+E: Le 12 avril 1961, le Soviétique Youri Gagarine fait le tour de la Terre en 108 minutes à bord de Vostok 1.
+I: Un Soviétique.
+
+Q: Quel navigateur britannique a exploré le Pacifique et longé la côte est de l'Australie en 1770 ?
+= James Cook
+- Francis Drake
+- Walter Raleigh
+- Henry Hudson
+E: Lors de son premier grand voyage, James Cook longe la côte est de l'Australie. Il mène trois grandes expéditions dans le Pacifique.
+I: On l'appelle souvent le capitaine Cook.
+
+Q: Quel explorateur français a remonté le fleuve Saint-Laurent, au Canada, en 1535 ?
+= Jacques Cartier
+- Samuel de Champlain
+- Cavelier de La Salle
+- Jean-François de La Pérouse
+E: Lors de son deuxième voyage, Jacques Cartier remonte le Saint-Laurent jusqu'au village d'Hochelaga, à l'emplacement de l'actuelle Montréal.
+I: Il était parti de Saint-Malo.
+
+# Le XXe siècle | le-xxe-siecle | Guerres, révolutions et indépendances d'un siècle agité.
+
+Q: Quel paquebot réputé insubmersible a coulé en 1912, lors de son premier voyage ?
+= Le Titanic
+- Le Lusitania
+- Le Queen Mary
+- Le Mayflower
+E: Le Titanic a heurté un iceberg dans l'Atlantique Nord dans la nuit du 14 au 15 avril 1912.
+I: Il a heurté un iceberg.
+
+Q: En quelle année la Seconde Guerre mondiale a-t-elle commencé ?
+= 1939
+- 1914
+- 1933
+- 1945
+E: Elle commence en septembre 1939, avec l'invasion de la Pologne par l'Allemagne.
+I: Six ans avant sa fin, en 1945.
+
+Q: Quelle organisation internationale a été créée en 1945 pour maintenir la paix dans le monde ?
+= L'Organisation des Nations unies
+- L'Union européenne
+- L'OTAN
+- L'Union africaine
+E: L'ONU est fondée en 1945, à la fin de la Seconde Guerre mondiale, pour remplacer la Société des Nations.
+I: Son siège est à New York.
+
+Q: Qui a mené le combat non violent de l'Inde pour son indépendance ?
+= Gandhi
+- Martin Luther King
+- Nelson Mandela
+- Winston Churchill
+E: Le Mahatma Gandhi a mené la résistance non violente à la domination britannique. L'Inde devient indépendante en 1947.
+I: On le surnommait « Mahatma », la grande âme.
+
+Q: Quel discours célèbre Martin Luther King a-t-il prononcé à Washington en 1963 ?
+= « I have a dream »
+- « Yes we can »
+- « Ich bin ein Berliner »
+- « Je vous ai compris »
+E: Le 28 août 1963, devant plus de 200 000 personnes, il rêve d'une Amérique où ses enfants ne seront plus jugés sur la couleur de leur peau.
+I: « J'ai un rêve ».
+
+Q: Combien d'années Nelson Mandela a-t-il passées en prison ?
+= 27 ans
+- 10 ans
+- 5 ans
+- 40 ans
+E: Arrêté en 1962, Mandela est libéré en 1990 après 27 ans de détention. En 1994, il devient le premier président noir de l'Afrique du Sud.
+I: Plus d'un quart de siècle.
+
+Q: Comment appelle-t-on la longue rivalité entre les États-Unis et l'URSS après 1945 ?
+= La guerre froide
+- La guerre de Cent Ans
+- La guerre des étoiles
+- La Grande Guerre
+E: Sans s'affronter directement, les deux superpuissances se sont opposées de la fin des années 1940 jusqu'à la disparition de l'URSS, en 1991.
+I: Une guerre sans combat direct entre les deux.
+
+Q: En quelle année l'URSS a-t-elle disparu ?
+= 1991
+- 1989
+- 1945
+- 2001
+E: L'Union soviétique est dissoute en décembre 1991. Quinze pays indépendants en naissent, dont la Russie et l'Ukraine.
+I: Deux ans après la chute du mur de Berlin.
+
+Q: Quel événement a éclaté en Russie en 1917 ?
+= La révolution russe
+- La guerre froide
+- La chute du mur de Berlin
+- La guerre de Crimée
+E: En 1917, une première révolution renverse le tsar, puis les bolcheviks de Lénine prennent le pouvoir en octobre.
+I: Lénine en a pris la tête.
+
+Q: Quelle année surnomme-t-on « l'année de l'Afrique », car dix-sept pays du continent y sont devenus indépendants ?
+= 1960
+- 1945
+- 1975
+- 1990
+E: En 1960, dix-sept pays africains accèdent à l'indépendance, dont le Dahomey (l'actuel Bénin), le Sénégal, le Nigeria et Madagascar.
+I: Le Bénin est indépendant depuis cette année-là.
+
+# Grandes figures de l'histoire | grandes-figures-de-l-histoire | Reines, conquérants et combattants de la liberté.
+
+Q: Quelle reine d'Égypte fut l'alliée de Jules César puis de Marc Antoine ?
+= Cléopâtre
+- Néfertiti
+- Hatchepsout
+- Néfertari
+E: Cléopâtre VII fut la dernière reine de l'Égypte antique. Après sa mort, en 30 av. J.-C., l'Égypte devient une province romaine.
+I: La dernière reine de l'Égypte antique.
+
+Q: Quel roi de France était surnommé le Roi-Soleil ?
+= Louis XIV
+- Louis XVI
+- Henri IV
+- François Ier
+E: Louis XIV a régné 72 ans, de 1643 à 1715, et a fait du château de Versailles le siège de la cour.
+I: Il a fait agrandir Versailles.
+
+Q: Quel roi de Macédoine a conquis un empire allant jusqu'à l'Inde, avant de mourir à 32 ans ?
+= Alexandre le Grand
+- Jules César
+- Hannibal
+- Gengis Khan
+E: Élève du philosophe Aristote, Alexandre le Grand conquiert l'Empire perse et fonde de nombreuses villes, dont Alexandrie en Égypte. Il meurt en 323 av. J.-C.
+I: Il a fondé Alexandrie.
+
+Q: Quel chef a unifié les tribus mongoles et fondé l'Empire mongol au début du XIIIe siècle ?
+= Gengis Khan
+- Attila
+- Soliman le Magnifique
+- Kubilaï Khan
+E: Gengis Khan unifie les Mongols en 1206. Sous ses successeurs, l'Empire mongol devient le plus vaste empire d'un seul tenant de l'histoire.
+I: Son petit-fils Kubilaï a régné sur la Chine.
+
+Q: Qui est le principal auteur de la Déclaration d'indépendance des États-Unis, en 1776 ?
+= Thomas Jefferson
+- George Washington
+- Abraham Lincoln
+- John F. Kennedy
+E: Thomas Jefferson rédige l'essentiel de la Déclaration d'indépendance. Il devient le troisième président des États-Unis en 1801.
+I: Le troisième président du pays.
+
+Q: Quel président des États-Unis a proclamé l'abolition de l'esclavage pendant la guerre de Sécession ?
+= Abraham Lincoln
+- George Washington
+- Thomas Jefferson
+- Theodore Roosevelt
+E: Lincoln proclame l'émancipation des esclaves en 1863, et le 13e amendement abolit l'esclavage en 1865. Il est assassiné la même année.
+I: Son visage est sur le billet de 5 dollars.
+
+Q: Quelle Afro-Américaine a refusé de céder sa place à un Blanc dans un bus, en 1955 ?
+= Rosa Parks
+- Harriet Tubman
+- Michelle Obama
+- Angela Davis
+E: À Montgomery, en Alabama, son arrestation lance un boycott des bus qui devient un symbole du mouvement pour les droits civiques.
+I: C'était à Montgomery, en Alabama.
+
+Q: Quel ancien esclave a mené la révolution qui a conduit Haïti vers l'indépendance ?
+= Toussaint Louverture
+- Simón Bolívar
+- Patrice Lumumba
+- Frederick Douglass
+E: Toussaint Louverture dirige la révolution haïtienne. Il meurt prisonnier en France en 1803 ; Haïti proclame son indépendance en 1804, premier État né d'une révolte d'esclaves.
+I: Haïti est indépendant depuis 1804.
+
+Q: Quel général a libéré plusieurs pays d'Amérique du Sud de la domination espagnole, au XIXe siècle ?
+= Simón Bolívar
+- Che Guevara
+- Fidel Castro
+- Pancho Villa
+E: Surnommé « el Libertador », Simón Bolívar a joué un rôle clé dans l'indépendance du Venezuela, de la Colombie, de l'Équateur, du Pérou et de la Bolivie, qui porte son nom.
+I: Un pays porte son nom.
+
+Q: Quelle reine a régné sur le Royaume-Uni de 1952 à 2022 ?
+= Élisabeth II
+- Victoria
+- Marie Stuart
+- Anne
+E: Élisabeth II a régné 70 ans, le plus long règne de l'histoire britannique. Son fils Charles III lui a succédé.
+I: Son fils s'appelle Charles III.
+
+# La préhistoire | la-prehistoire | Des premiers outils aux premiers villages.
+
+Q: Comment s'appelle le célèbre squelette d'australopithèque découvert en Éthiopie, en 1974 ?
+= Lucy
+- Toumaï
+- Ötzi
+- Ardi
+E: Lucy a vécu il y a environ 3,2 millions d'années. Son nom vient de la chanson des Beatles « Lucy in the Sky with Diamonds », que l'équipe écoutait le soir de la découverte.
+I: Son nom vient d'une chanson des Beatles.
+
+Q: Sur quel continent sont apparus les premiers humains ?
+= L'Afrique
+- L'Asie
+- L'Europe
+- L'Amérique
+E: Les plus anciens fossiles d'humains et d'Homo sapiens ont été trouvés en Afrique. C'est de là que les humains ont peuplé le reste du monde.
+I: Le berceau de l'humanité.
+
+Q: Dans quel pays se trouve la grotte de Lascaux, ornée de peintures préhistoriques ?
+= La France
+- L'Espagne
+- L'Italie
+- Le Portugal
+E: Découverte en 1940 par des adolescents, la grotte de Lascaux, en Dordogne, est couverte de peintures de chevaux, d'aurochs et de cerfs. La grotte d'Altamira, elle, est en Espagne.
+I: Elle est en Dordogne.
+
+Q: Comment appelle-t-on la période où les humains ont commencé à cultiver et à élever des animaux ?
+= Le Néolithique
+- Le Paléolithique
+- L'âge du fer
+- L'Antiquité
+E: Le Néolithique, « nouvel âge de la pierre », voit naître l'agriculture, l'élevage et les premiers villages. Le Paléolithique est l'âge de la pierre taillée, avant lui.
+I: « Le nouvel âge de la pierre ».
+
+Q: Il y a combien de temps environ les dinosaures non aviens ont-ils disparu ?
+= 66 millions d'années
+- 6 600 ans
+- 1 million d'années
+- 660 millions d'années
+E: Une météorite géante est tombée il y a environ 66 millions d'années, dans l'actuel Mexique. Les humains ne sont apparus que bien plus tard : ils n'ont jamais croisé de dinosaures.
+I: Bien avant les premiers humains.
+
+Q: Quels animaux descendent directement des dinosaures ?
+= Les oiseaux
+- Les crocodiles
+- Les lézards
+- Les tortues
+E: Les oiseaux sont les descendants de petits dinosaures à plumes. Les crocodiles sont des cousins des dinosaures, pas leurs descendants.
+I: Certains dinosaures avaient déjà des plumes.
+
+Q: Comment s'appelle le scientifique qui étudie les fossiles ?
+= Le paléontologue
+- L'archéologue
+- Le géologue
+- L'astronome
+E: Le paléontologue étudie les fossiles des êtres vivants disparus. L'archéologue étudie les traces laissées par les humains.
+I: Il cherche des fossiles.
+
+Q: Quel animal laineux aux longues défenses vivait pendant la dernière période glaciaire ?
+= Le mammouth
+- Le mastodonte
+- Le rhinocéros
+- Le tigre à dents de sabre
+E: Le mammouth laineux, cousin des éléphants, a disparu il y a environ 4 000 ans, sur une île de l'Arctique. Les humains de la préhistoire le chassaient.
+I: Un cousin poilu de l'éléphant.
+
+Q: Quel était le plus grand dinosaure carnivore parmi ces quatre ?
+= Le spinosaure
+- Le vélociraptor
+- Le stégosaure
+- Le tricératops
+E: Le spinosaure, qui vivait en Afrique du Nord, est l'un des plus grands carnivores connus. Le stégosaure et le tricératops étaient herbivores, et le vélociraptor avait la taille d'une dinde.
+I: Les deux herbivores sont exclus.
+
+Q: De quoi étaient faits les premiers outils des humains ?
+= De pierre
+- De fer
+- De bronze
+- De plastique
+E: Les plus anciens outils connus, en pierre taillée, ont plus de 3 millions d'années. Le bronze et le fer sont arrivés beaucoup plus tard.
+I: On parle de « l'âge de la… ».

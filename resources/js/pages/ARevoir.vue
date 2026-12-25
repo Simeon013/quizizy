@@ -1,6 +1,7 @@
 <script setup>
 import { Head, Link, router } from '@inertiajs/vue3';
 import Gribouille from '../composants/Gribouille.vue';
+import ImageCollee from '../composants/ImageCollee.vue';
 
 defineProps({
     questions: { type: Array, required: true },
@@ -29,7 +30,10 @@ const reviser = () => router.post('/a-revoir/parties');
             <ul class="feuille liste">
                 <li v-for="(q, i) in questions" :key="i">
                     <span class="puce" :style="{ background: q.onglet }" :title="q.matiere"></span>
-                    <span class="enonce">{{ q.enonce }}</span>
+                    <span class="enonce">
+                        <ImageCollee v-if="q.illustration" :src="q.illustration" :alt="q.illustrationAlt" petite />
+                        {{ q.enonce }}
+                    </span>
                     <span class="discret">{{ q.matiere }}</span>
                 </li>
             </ul>
@@ -83,6 +87,9 @@ const reviser = () => router.post('/a-revoir/parties');
     border: 2px solid var(--encre);
 }
 .enonce {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     font-weight: 700;
 }
 @media (max-width: 560px) {

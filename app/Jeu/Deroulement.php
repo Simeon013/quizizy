@@ -7,6 +7,7 @@ use App\Models\Partie;
 use App\Models\Question;
 use App\Models\Quiz;
 use App\Models\Reponse;
+use App\Support\Illustrations;
 use App\Support\Onglets;
 use Illuminate\Support\Facades\DB;
 use Random\Randomizer;
@@ -73,6 +74,8 @@ class Deroulement
             'numero' => $partie->position + 1,
             'total' => $partie->total(),
             'enonce' => $question->enonce,
+            'illustration' => Illustrations::url($question->illustration),
+            'illustrationAlt' => $question->illustration_alt,
             'matiere' => $question->quiz->matiere->nom,
             'onglet' => Onglets::couleur($question->quiz->matiere->onglet),
             // Ordre des choix mélangé, mais stable pour une partie donnée : recharger ne le change pas.

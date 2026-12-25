@@ -1,0 +1,1296 @@
+@nom Géographie
+@slug geographie
+@onglet menthe
+@description Océans, capitales et fleuves, du bout de la rue au bout du monde.
+
+# Le tour du monde | le-tour-du-monde | Les records et les capitales de la planète.
+
+Q: Quel est le plus grand océan du monde ?
+= Le Pacifique
+- L'Atlantique
+- L'océan Indien
+- L'Arctique
+E: Le Pacifique couvre à lui seul près d'un tiers de la surface de la Terre.
+I: Son nom veut dire « paisible ».
+
+Q: Quel est le plus long fleuve d'Afrique ?
+= Le Nil
+- Le Congo
+- Le Niger
+- Le Zambèze
+E: Le Nil parcourt plus de 6 000 km avant de se jeter dans la Méditerranée, en Égypte.
+I: Il traverse l'Égypte.
+
+Q: Quelle est la capitale du Canada ?
+= Ottawa
+- Toronto
+- Montréal
+- Vancouver
+E: La capitale du Canada est Ottawa. Toronto est la plus grande ville du pays.
+I: Ce n'est pas la plus grande ville.
+
+Q: Quel est le plus haut sommet du monde ?
+= L'Everest
+- Le Kilimandjaro
+- Le mont Blanc
+- L'Aconcagua
+E: L'Everest, dans l'Himalaya, culmine à près de 8 850 m. Le Kilimandjaro est le plus haut sommet d'Afrique.
+I: Il est dans l'Himalaya.
+
+Q: Sur quel continent se trouve le Sahara ?
+= L'Afrique
+- L'Asie
+- L'Océanie
+- L'Amérique du Sud
+E: Le Sahara, le plus grand désert chaud du monde, couvre le nord de l'Afrique.
+I: Au nord d'un grand continent.
+
+Q: Quel pays compte le plus d'habitants ?
+= L'Inde
+- La Chine
+- Les États-Unis
+- L'Indonésie
+E: Selon l'ONU, l'Inde est devenue en 2023 le pays le plus peuplé du monde, devant la Chine.
+I: Elle a dépassé la Chine récemment.
+
+Q: Quelle est la capitale de l'Australie ?
+= Canberra
+- Sydney
+- Melbourne
+- Perth
+E: Canberra a été construite pour être la capitale, à mi-chemin entre Sydney et Melbourne, les deux grandes villes rivales.
+I: Une ville construite exprès.
+
+Q: Quel pays a la forme d'une botte ?
+= L'Italie
+- La Grèce
+- Le Portugal
+- La Croatie
+E: L'Italie s'avance dans la Méditerranée en forme de botte. La Sicile est le ballon au bout du pied.
+I: Sa capitale est Rome.
+
+
+Q: Quel est le plus petit pays du monde ?
+= Le Vatican
+- Monaco
+- Saint-Marin
+- Malte
+E: Le Vatican, enclavé dans la ville de Rome, couvre moins d'un demi-kilomètre carré. C'est là que vit le pape.
+I: Le pape y habite.
+
+Q: Quel est le plus grand pays du monde par sa superficie ?
+= La Russie
+- Le Canada
+- La Chine
+- Les États-Unis
+E: La Russie s'étend sur plus de 17 millions de km², de l'Europe jusqu'au Pacifique. Le Canada arrive deuxième.
+I: Il s'étend sur deux continents.
+# L'Afrique de l'Ouest | l-afrique-de-l-ouest | Capitales, fleuves et monnaies de la région.
+
+Q: Quelle est la capitale officielle du Bénin ?
+= Porto-Novo
+- Cotonou
+- Parakou
+- Abomey
+E: Porto-Novo est la capitale officielle du Bénin. Cotonou, la plus grande ville, accueille le siège du gouvernement.
+I: Ce n'est pas la plus grande ville.
+
+Q: Quel fleuve traverse Bamako et Niamey ?
+= Le Niger
+- Le Sénégal
+- La Volta
+- Le Congo
+E: Le Niger traverse le Mali, le Niger et le Nigeria avant de rejoindre l'océan. Il a donné son nom à deux pays.
+I: Il a donné son nom à deux pays.
+
+Q: Quelle est la capitale du Ghana ?
+= Accra
+- Kumasi
+- Lomé
+- Abidjan
+E: Accra est la capitale du Ghana. Kumasi était la capitale du royaume ashanti. Lomé est au Togo, Abidjan en Côte d'Ivoire.
+I: Une ville sur la côte.
+
+Q: Quel est le pays le plus peuplé d'Afrique ?
+= Le Nigeria
+- L'Égypte
+- L'Éthiopie
+- La RD Congo
+E: Le Nigeria compte plus de 200 millions d'habitants, la plus grande population du continent.
+I: Le voisin oriental du Bénin.
+
+Q: Quelle est la capitale du Sénégal ?
+= Dakar
+- Saint-Louis
+- Thiès
+- Bamako
+E: Dakar est la capitale du Sénégal. Saint-Louis l'a été avant elle, à l'époque coloniale.
+I: Elle est tout à l'ouest du continent.
+
+Q: Quel lac, partagé par quatre pays, a beaucoup rétréci depuis les années 1960 ?
+= Le lac Tchad
+- Le lac Victoria
+- Le lac Volta
+- Le lac Kivu
+E: Le lac Tchad est partagé entre le Tchad, le Cameroun, le Niger et le Nigeria. Sécheresses et irrigation l'ont fortement réduit.
+I: Il a donné son nom à un pays.
+
+Q: Quelle monnaie utilise-t-on au Bénin, au Sénégal et en Côte d'Ivoire ?
+= Le franc CFA
+- Le naira
+- Le cedi
+- Le dalasi
+E: Ces pays utilisent le franc CFA d'Afrique de l'Ouest. Le naira est la monnaie du Nigeria, le cedi celle du Ghana, le dalasi celle de la Gambie.
+I: Une monnaie commune à plusieurs pays.
+
+Q: Quelle ville est la capitale économique de la Côte d'Ivoire ?
+= Abidjan
+- Yamoussoukro
+- Bouaké
+- San-Pédro
+E: Abidjan est la capitale économique. Yamoussoukro est la capitale politique depuis 1983.
+I: Ce n'est pas la capitale politique.
+
+Q: Quel pays a pour capitale Ouagadougou ?
+= Le Burkina Faso
+- Le Mali
+- Le Niger
+- Le Togo
+E: Ouagadougou est la capitale du Burkina Faso, l'ancienne Haute-Volta. Elle accueille le Fespaco, grand festival du cinéma africain.
+I: Le pays des « hommes intègres ».
+
+Q: Lequel de ces pays d'Afrique de l'Ouest n'a aucune côte sur la mer ?
+= Le Mali
+- Le Sénégal
+- Le Ghana
+- Le Bénin
+E: Le Mali, comme le Burkina Faso et le Niger, est enclavé : il n'a pas d'accès direct à l'océan.
+I: Sa capitale est Bamako.
+
+# Capitales d'Europe | capitales-d-europe | De Lisbonne à Oslo, les capitales du Vieux Continent.
+
+Q: Quelle est la capitale du Portugal ?
+= Lisbonne
+- Porto
+- Madrid
+- Coimbra
+E: Lisbonne, au bord du Tage, est la capitale du Portugal. Porto, la deuxième ville, a donné son nom au vin de porto.
+I: Elle est au bord du Tage.
+
+Q: Quelle est la capitale de l'Allemagne ?
+= Berlin
+- Munich
+- Francfort
+- Hambourg
+E: Berlin est redevenue la capitale de l'Allemagne réunifiée en 1990. De 1949 à 1990, l'Allemagne de l'Ouest avait pour capitale Bonn.
+I: Une ville autrefois coupée par un mur.
+
+Q: Quelle est la capitale de la Belgique ?
+= Bruxelles
+- Anvers
+- Liège
+- Bruges
+E: Bruxelles est la capitale de la Belgique. Elle accueille aussi les principales institutions de l'Union européenne.
+I: Elle accueille les institutions européennes.
+
+Q: Dans quelle ville siègent le gouvernement et le Parlement de la Suisse ?
+= Berne
+- Genève
+- Zurich
+- Lausanne
+E: La Constitution suisse ne nomme pas de capitale : Berne est la « ville fédérale », où siègent le gouvernement et le Parlement. Zurich est la plus grande ville, Genève la plus internationale.
+I: Ce n'est ni la plus grande ville, ni la plus connue.
+
+Q: Quelle est la capitale des Pays-Bas ?
+= Amsterdam
+- La Haye
+- Rotterdam
+- Utrecht
+E: Amsterdam est la capitale selon la Constitution. Pourtant, le gouvernement et le Parlement siègent à La Haye.
+I: La ville des canaux.
+
+Q: Quelle est la capitale de la Russie ?
+= Moscou
+- Saint-Pétersbourg
+- Kiev
+- Minsk
+E: Moscou est la capitale de la Russie. Saint-Pétersbourg l'a été pendant deux siècles, du temps des tsars. Kiev est la capitale de l'Ukraine, Minsk celle de la Biélorussie.
+I: Le Kremlin s'y trouve.
+
+Q: Quelle est la capitale de la Grèce ?
+= Athènes
+- Thessalonique
+- Sparte
+- Le Pirée
+E: Athènes, dominée par l'Acropole et le Parthénon, est la capitale de la Grèce. Le Pirée est son grand port.
+I: L'Acropole la domine.
+
+Q: Quelle est la capitale de la Pologne ?
+= Varsovie
+- Cracovie
+- Gdańsk
+- Prague
+E: Varsovie est la capitale de la Pologne depuis la fin du XVIe siècle. Cracovie l'était avant elle. Prague est la capitale de la Tchéquie.
+I: Elle est traversée par la Vistule.
+
+Q: Quelle est la capitale de la Norvège ?
+= Oslo
+- Stockholm
+- Copenhague
+- Helsinki
+E: Oslo est la capitale de la Norvège. Stockholm est celle de la Suède, Copenhague celle du Danemark et Helsinki celle de la Finlande.
+I: Le prix Nobel de la paix y est remis.
+
+Q: Quelle est la capitale de la Hongrie ?
+= Budapest
+- Bucarest
+- Vienne
+- Prague
+E: Budapest est née de la réunion de Buda et de Pest, de part et d'autre du Danube. Bucarest est la capitale de la Roumanie, Vienne celle de l'Autriche.
+I: Deux villes réunies de part et d'autre du Danube.
+
+# Capitales d'Asie et d'Océanie | capitales-d-asie-et-d-oceanie | De Tokyo à Wellington, en passant par Riyad.
+
+Q: Quelle est la capitale du Japon ?
+= Tokyo
+- Kyoto
+- Osaka
+- Séoul
+E: Tokyo est la capitale du Japon. Kyoto a été la capitale impériale pendant plus de mille ans, jusqu'au XIXe siècle. Séoul est la capitale de la Corée du Sud.
+I: Son ancien nom était Edo.
+
+Q: Quelle est la capitale de la Chine ?
+= Pékin
+- Shanghai
+- Hong Kong
+- Canton
+E: Pékin, ou Beijing, est la capitale de la Chine. On y trouve la Cité interdite, l'ancien palais des empereurs. Shanghai est la plus grande ville du pays.
+I: La Cité interdite s'y trouve.
+
+Q: Quelle est la capitale de l'Inde ?
+= New Delhi
+- Bombay
+- Calcutta
+- Bangalore
+E: New Delhi est la capitale de l'Inde. Bombay, aujourd'hui Mumbai, en est la capitale économique. Calcutta a été la capitale des Indes britanniques jusqu'en 1911.
+I: Son nom contient le mot « nouvelle ».
+
+Q: Quelle est la capitale de la Corée du Sud ?
+= Séoul
+- Pyongyang
+- Busan
+- Tokyo
+E: Séoul est la capitale de la Corée du Sud. Pyongyang est celle de la Corée du Nord. Busan est le grand port du sud du pays.
+I: Pyongyang est celle du voisin du nord.
+
+Q: Quelle est la capitale de la Turquie ?
+= Ankara
+- Istanbul
+- Izmir
+- Antalya
+E: Ankara est la capitale de la Turquie depuis 1923. Istanbul, l'ancienne Constantinople, reste la plus grande ville du pays.
+I: Ce n'est pas la plus grande ville du pays.
+
+Q: Quelle est la capitale du Vietnam ?
+= Hanoï
+- Hô Chi Minh-Ville
+- Hué
+- Da Nang
+E: Hanoï, dans le nord, est la capitale du Vietnam. Hô Chi Minh-Ville, l'ancienne Saïgon, est la plus grande ville du pays.
+I: Elle est dans le nord du pays.
+
+Q: Quelle est la capitale de la Thaïlande ?
+= Bangkok
+- Phuket
+- Chiang Mai
+- Hanoï
+E: Bangkok est la capitale de la Thaïlande. Les Thaïlandais l'appellent Krung Thep, « la cité des anges ».
+I: « La cité des anges », disent les Thaïlandais.
+
+Q: Quelle est la capitale de la Nouvelle-Zélande ?
+= Wellington
+- Auckland
+- Christchurch
+- Sydney
+E: Wellington est la capitale de la Nouvelle-Zélande. Auckland est la plus grande ville du pays, et Sydney est en Australie.
+I: Ce n'est pas la plus grande ville du pays.
+
+Q: Quelle est la capitale de l'Arabie saoudite ?
+= Riyad
+- Djeddah
+- La Mecque
+- Dubaï
+E: Riyad est la capitale de l'Arabie saoudite. La Mecque est la ville sainte de l'islam, Djeddah le grand port sur la mer Rouge. Dubaï est aux Émirats arabes unis.
+I: Elle est au centre du pays, loin de la mer Rouge.
+
+Q: Quelle est la capitale du Pakistan ?
+= Islamabad
+- Karachi
+- Lahore
+- Kaboul
+E: Islamabad a été construite dans les années 1960 pour devenir la capitale. Karachi, ancienne capitale, est la plus grande ville. Kaboul est la capitale de l'Afghanistan.
+I: Une ville construite pour être capitale.
+
+# Capitales des Amériques | capitales-des-ameriques | De Washington à Santiago, tout le continent américain.
+
+Q: Quelle est la capitale des États-Unis ?
+= Washington
+- New York
+- Los Angeles
+- Chicago
+E: Washington, sur la côte est, est la capitale fédérale. La Maison-Blanche et le Capitole s'y trouvent. New York est la plus grande ville du pays.
+I: La Maison-Blanche s'y trouve.
+
+Q: Quelle est la capitale du Brésil ?
+= Brasília
+- Rio de Janeiro
+- São Paulo
+- Salvador
+E: Brasília, construite au centre du pays et inaugurée en 1960, a remplacé Rio de Janeiro comme capitale. São Paulo est la plus grande ville.
+I: Une ville construite de toutes pièces dans les années 1950.
+
+Q: Quelle est la capitale de l'Argentine ?
+= Buenos Aires
+- Córdoba
+- Rosario
+- Montevideo
+E: Buenos Aires, au bord du Río de la Plata, est la capitale de l'Argentine. Montevideo, en face, est celle de l'Uruguay.
+I: Son nom signifie « bons vents ».
+
+Q: Quelle est la capitale du Mexique ?
+= Mexico
+- Guadalajara
+- Cancún
+- Monterrey
+E: Mexico, l'une des plus grandes villes du monde, est bâtie sur l'ancienne Tenochtitlan, la capitale des Aztèques.
+I: Elle porte presque le même nom que le pays.
+
+Q: Quelle est la capitale du Pérou ?
+= Lima
+- Cuzco
+- Arequipa
+- Quito
+E: Lima, sur la côte du Pacifique, est la capitale du Pérou. Cuzco était la capitale de l'Empire inca. Quito est la capitale de l'Équateur.
+I: Elle est au bord du Pacifique.
+
+Q: Quelle est la capitale de la Colombie ?
+= Bogota
+- Medellín
+- Cali
+- Carthagène
+E: Bogota, perchée à plus de 2 500 mètres d'altitude dans les Andes, est la capitale de la Colombie.
+I: Elle est perchée dans les Andes.
+
+Q: Quelle est la capitale de Cuba ?
+= La Havane
+- Santiago de Cuba
+- Varadero
+- Kingston
+E: La Havane est la capitale de Cuba. Kingston est la capitale de la Jamaïque.
+I: Elle a donné son nom à des cigares célèbres.
+
+Q: Quelle est la capitale du Chili ?
+= Santiago
+- Valparaíso
+- Lima
+- La Paz
+E: Santiago est la capitale du Chili, au pied de la cordillère des Andes. Valparaíso est le grand port du pays et accueille le Parlement.
+I: Elle porte le nom d'un saint, comme Saint-Jacques.
+
+Q: Quelle est la capitale d'Haïti ?
+= Port-au-Prince
+- Cap-Haïtien
+- Saint-Domingue
+- Kingston
+E: Port-au-Prince est la capitale d'Haïti. Saint-Domingue est la capitale de la République dominicaine, qui partage la même île.
+I: Son nom évoque un port.
+
+Q: Quelle ville est la capitale constitutionnelle de la Bolivie ?
+= Sucre
+- La Paz
+- Santa Cruz
+- Cochabamba
+E: Sucre est la capitale inscrite dans la Constitution bolivienne, mais le gouvernement et le Parlement siègent à La Paz.
+I: Son nom évoque quelque chose de doux.
+
+# Capitales d'Afrique | capitales-d-afrique | Du Caire au Cap, les capitales du continent.
+
+Q: Quelle est la capitale du Kenya ?
+= Nairobi
+- Mombasa
+- Kampala
+- Dar es Salaam
+E: Nairobi est la capitale du Kenya. Mombasa est son grand port sur l'océan Indien. Kampala est la capitale de l'Ouganda.
+I: Son nom vient d'une expression massaï qui évoque l'eau fraîche.
+
+Q: Quelle est la capitale de l'Éthiopie ?
+= Addis-Abeba
+- Asmara
+- Djibouti
+- Khartoum
+E: Addis-Abeba, « la nouvelle fleur » en amharique, est la capitale de l'Éthiopie. Elle accueille le siège de l'Union africaine.
+I: Le siège de l'Union africaine s'y trouve.
+
+Q: Quelle est la capitale du Maroc ?
+= Rabat
+- Casablanca
+- Marrakech
+- Fès
+E: Rabat est la capitale du Maroc. Casablanca en est la plus grande ville et la capitale économique.
+I: Ce n'est pas la plus grande ville du pays.
+
+Q: Quelle est la capitale de l'Égypte ?
+= Le Caire
+- Alexandrie
+- Louxor
+- Assouan
+E: Le Caire, au bord du Nil, est la capitale de l'Égypte. Les pyramides de Gizeh se trouvent à sa périphérie.
+I: Les pyramides de Gizeh sont toutes proches.
+
+Q: Combien de capitales l'Afrique du Sud compte-t-elle ?
+= Trois
+- Une
+- Deux
+- Quatre
+E: L'Afrique du Sud a trois capitales : Pretoria pour le gouvernement, Le Cap pour le Parlement et Bloemfontein pour la justice.
+I: Pretoria, Le Cap… et une autre.
+
+Q: Quelle est la capitale de la république démocratique du Congo ?
+= Kinshasa
+- Lubumbashi
+- Brazzaville
+- Goma
+E: Kinshasa est la capitale de la RD Congo. Juste en face, sur l'autre rive du fleuve Congo, se trouve Brazzaville, capitale de la république du Congo.
+I: Elle fait face à Brazzaville, de l'autre côté du fleuve.
+
+Q: Quelle est la capitale du Cameroun ?
+= Yaoundé
+- Douala
+- Garoua
+- Bafoussam
+E: Yaoundé est la capitale politique du Cameroun. Douala, le grand port, est la capitale économique.
+I: Ce n'est pas le grand port du pays.
+
+Q: Quelle est la capitale de Madagascar ?
+= Antananarivo
+- Toamasina
+- Mahajanga
+- Port-Louis
+E: Antananarivo, souvent appelée « Tana », est la capitale de Madagascar. Port-Louis est la capitale de l'île Maurice.
+I: On l'appelle souvent « Tana ».
+
+Q: Quelle est la capitale de l'Algérie ?
+= Alger
+- Oran
+- Constantine
+- Tunis
+E: Alger, surnommée « Alger la Blanche », est la capitale de l'Algérie. Tunis est la capitale de la Tunisie.
+I: Elle porte presque le nom du pays.
+
+Q: Quelle est la capitale du Rwanda ?
+= Kigali
+- Bujumbura
+- Kampala
+- Goma
+E: Kigali est la capitale du Rwanda. Bujumbura est l'ancienne capitale du Burundi voisin, et Kampala celle de l'Ouganda.
+I: Elle est réputée pour sa propreté.
+
+# Fleuves, montagnes et mers | fleuves-montagnes-et-mers | Les reliefs et les grandes étendues d'eau de la planète.
+
+Q: Quel est le plus long fleuve d'Amérique du Sud ?
+= L'Amazone
+- L'Orénoque
+- Le Paraná
+- Le Mississippi
+E: L'Amazone traverse surtout le Brésil. C'est aussi le fleuve qui déverse le plus d'eau au monde dans l'océan.
+I: Il traverse la plus grande forêt tropicale du monde.
+
+Q: Quelle chaîne de montagnes longe toute la côte ouest de l'Amérique du Sud ?
+= La cordillère des Andes
+- L'Himalaya
+- Les Rocheuses
+- L'Atlas
+E: Les Andes s'étirent sur environ 7 000 km, du Venezuela jusqu'à la pointe sud du Chili. Les Rocheuses sont en Amérique du Nord, l'Atlas au Maghreb.
+I: Le condor y vole.
+
+Q: Quel fleuve traverse Londres ?
+= La Tamise
+- Le Rhin
+- Le Danube
+- La Seine
+E: La Tamise traverse Londres avant de rejoindre la mer du Nord. La Seine traverse Paris, le Danube Vienne et Budapest.
+I: Big Ben se dresse sur sa rive.
+
+Q: Quel est le plus haut sommet des Alpes ?
+= Le mont Blanc
+- Le Cervin
+- Le mont Rose
+- La Jungfrau
+E: Le mont Blanc, à la frontière entre la France et l'Italie, dépasse 4 800 mètres. C'est le plus haut sommet des Alpes.
+I: Sa couleur est dans son nom.
+
+Q: Quelle chaîne de montagnes sépare la France de l'Espagne ?
+= Les Pyrénées
+- Les Alpes
+- Les Vosges
+- Les Carpates
+E: Les Pyrénées forment une frontière naturelle entre la France et l'Espagne. Le petit pays d'Andorre est niché dans ces montagnes.
+I: Andorre s'y cache.
+
+Q: Entre quels pays se trouvent les chutes Victoria ?
+= La Zambie et le Zimbabwe
+- Le Kenya et la Tanzanie
+- L'Afrique du Sud et le Botswana
+- L'Angola et la Namibie
+E: Les chutes Victoria, sur le Zambèze, marquent la frontière entre la Zambie et le Zimbabwe. On les appelle aussi Mosi-oa-Tunya, « la fumée qui gronde ».
+I: Elles sont sur le Zambèze.
+
+Q: Quel est le plus grand lac d'Afrique ?
+= Le lac Victoria
+- Le lac Tanganyika
+- Le lac Tchad
+- Le lac Malawi
+E: Le lac Victoria est partagé entre l'Ouganda, le Kenya et la Tanzanie. Le Nil blanc en sort.
+I: Il porte le nom d'une reine britannique.
+
+Q: Quel détroit sépare l'Europe de l'Afrique ?
+= Le détroit de Gibraltar
+- Le Bosphore
+- Le détroit de Béring
+- Le détroit de Magellan
+E: À son point le plus étroit, le détroit de Gibraltar ne mesure qu'environ 14 km entre l'Espagne et le Maroc. Le Bosphore sépare l'Europe de l'Asie, à Istanbul.
+I: Entre l'Espagne et le Maroc.
+
+Q: Quel océan borde les côtes du Bénin ?
+= L'océan Atlantique
+- L'océan Indien
+- L'océan Pacifique
+- L'océan Arctique
+E: Le Bénin donne sur le golfe de Guinée, une partie de l'océan Atlantique.
+I: Le golfe de Guinée en fait partie.
+
+Q: Quelle est la plus grande étendue d'eau fermée du monde, entre l'Europe et l'Asie ?
+= La mer Caspienne
+- La mer Noire
+- La mer Morte
+- La mer d'Aral
+E: La mer Caspienne n'est reliée à aucun océan. Elle borde notamment la Russie, le Kazakhstan, l'Iran et l'Azerbaïdjan.
+I: Elle borde l'Iran et le Kazakhstan.
+
+# Habitants du monde | habitants-du-monde | Comment appelle-t-on les habitants de… ?
+
+Q: Comment appelle-t-on les habitants de Madagascar ?
+= Les Malgaches
+- Les Madagascariens
+- Les Malais
+- Les Malawites
+E: Les habitants de Madagascar sont les Malgaches, et leur langue est le malgache. Les Malais vivent en Malaisie, les Malawites au Malawi.
+I: Leur langue porte le même nom.
+
+Q: Comment appelle-t-on les habitants de Monaco ?
+= Les Monégasques
+- Les Monaciens
+- Les Monacois
+- Les Monéens
+E: Les habitants de Monaco sont les Monégasques.
+I: Le mot se termine comme « basques ».
+
+Q: Comment appelle-t-on les habitants de Chypre ?
+= Les Chypriotes
+- Les Chypréens
+- Les Chypriens
+- Les Chyprois
+E: Les habitants de Chypre sont les Chypriotes ; on écrit aussi « Cypriotes ».
+I: Le mot se termine comme « patriotes ».
+
+Q: Comment appelle-t-on les habitants de la Côte d'Ivoire ?
+= Les Ivoiriens
+- Les Ivoiréens
+- Les Côtiers
+- Les Ivoirois
+E: Les habitants de la Côte d'Ivoire sont les Ivoiriens et les Ivoiriennes.
+I: Le mot vient de « ivoire ».
+
+Q: Comment appelle-t-on les habitants du Burkina Faso ?
+= Les Burkinabè
+- Les Burkinais
+- Les Burkinois
+- Les Fasiens
+E: Les habitants du Burkina Faso sont les Burkinabè. Le mot est invariable : un Burkinabè, des Burkinabè.
+I: Le mot ne prend pas de « s » au pluriel.
+
+Q: Comment appelle-t-on les habitants de Saint-Étienne, en France ?
+= Les Stéphanois
+- Les Saint-Étiennois
+- Les Étienniens
+- Les Stéphaniens
+E: Les habitants de Saint-Étienne sont les Stéphanois, d'après « Stephanus », la forme latine du prénom Étienne.
+I: Étienne se dit « Stephanus » en latin.
+
+Q: Comment appelle-t-on les habitants du Niger ?
+= Les Nigériens
+- Les Nigérians
+- Les Nigérois
+- Les Nigrins
+E: Les habitants du Niger sont les Nigériens. Ceux du Nigeria voisin sont les Nigérians : attention à ne pas les confondre.
+I: Ne pas confondre avec le voisin du sud.
+
+Q: Comment appelle-t-on les habitants du Guatemala ?
+= Les Guatémaltèques
+- Les Guatémaliens
+- Les Guatémalais
+- Les Guatémaltois
+E: Les habitants du Guatemala sont les Guatémaltèques, une terminaison qui rappelle les mots d'origine nahuatl comme « aztèque ».
+I: La fin du mot rappelle « aztèque ».
+
+Q: Comment appelle-t-on les habitants du Yémen ?
+= Les Yéménites
+- Les Yéménois
+- Les Yéménais
+- Les Yéménéens
+E: Les habitants du Yémen sont les Yéménites.
+I: Le mot se termine comme « termite ».
+
+Q: Comment appelle-t-on les habitants de Djibouti ?
+= Les Djiboutiens
+- Les Djiboutois
+- Les Djiboutais
+- Les Djiboutins
+E: Les habitants de Djibouti, le pays comme sa capitale, sont les Djiboutiens.
+I: Le mot se termine comme « Tunisiens ».
+
+# Monnaies du monde | monnaies-du-monde | Yen, real, rand : ce qu'on a dans le porte-monnaie ailleurs.
+
+Q: Quelle est la monnaie du Japon ?
+= Le yen
+- Le yuan
+- Le won
+- Le dong
+E: Le Japon utilise le yen. Le yuan est la monnaie de la Chine, le won celle de la Corée du Sud, le dong celle du Vietnam.
+I: Trois lettres.
+
+Q: Quelle est la monnaie du Royaume-Uni ?
+= La livre sterling
+- L'euro
+- Le dollar
+- Le franc
+E: Le Royaume-Uni a gardé la livre sterling et n'a jamais adopté l'euro.
+I: Son symbole est £.
+
+Q: Quelle est la monnaie de l'Inde ?
+= La roupie
+- Le yuan
+- Le ringgit
+- Le baht
+E: L'Inde utilise la roupie indienne. Le ringgit est la monnaie de la Malaisie, le baht celle de la Thaïlande.
+I: Le Pakistan et le Sri Lanka ont aussi une monnaie de ce nom.
+
+Q: Quelle est la monnaie de la Chine ?
+= Le yuan
+- Le yen
+- Le won
+- Le baht
+E: La monnaie chinoise s'appelle le renminbi, « la monnaie du peuple », et son unité est le yuan.
+I: À ne pas confondre avec la monnaie du Japon.
+
+Q: Quelle est la monnaie du Brésil ?
+= Le real
+- Le peso
+- Le dollar
+- Le bolivar
+E: Le Brésil utilise le real depuis 1994. Le peso est utilisé en Argentine et au Mexique, le bolivar au Venezuela.
+I: Son nom veut dire « royal ».
+
+Q: Quelle monnaie utilise-t-on en Suisse ?
+= Le franc suisse
+- L'euro
+- La couronne
+- Le mark
+E: La Suisse ne fait pas partie de l'Union européenne et a gardé le franc suisse.
+I: Comme l'ancienne monnaie de la France.
+
+Q: Quelle est la monnaie de l'Afrique du Sud ?
+= Le rand
+- Le shilling
+- Le kwacha
+- Le naira
+E: L'Afrique du Sud utilise le rand, du nom du Witwatersrand, la région des mines d'or autour de Johannesburg.
+I: Il doit son nom à une région de mines d'or.
+
+Q: Quelle est la monnaie du Maroc ?
+= Le dirham
+- Le dinar
+- Le riyal
+- La livre
+E: Le Maroc utilise le dirham. L'Algérie et la Tunisie voisines utilisent chacune leur dinar.
+I: Les Émirats arabes unis ont une monnaie du même nom.
+
+Q: Quelle est la monnaie du Kenya ?
+= Le shilling kényan
+- Le rand
+- Le birr
+- Le naira
+E: Le Kenya utilise le shilling kényan. Le birr est la monnaie de l'Éthiopie, le naira celle du Nigeria.
+I: L'Ouganda et la Tanzanie ont aussi un shilling.
+
+Q: Quelle monnaie partagent une vingtaine de pays de l'Union européenne ?
+= L'euro
+- Le franc
+- La livre
+- Le mark
+E: L'euro est né en 1999 et ses pièces et billets circulent depuis le 1er janvier 2002. Il a remplacé le franc français, le mark allemand ou la lire italienne.
+I: Son symbole est €.
+
+# Drapeaux d'Afrique | drapeaux-d-afrique | Étoiles, bandes et couleurs panafricaines : à qui sont ces drapeaux ?
+
+Q: À quel pays appartient ce drapeau ?
+= Le Bénin
+- Le Togo
+- Le Mali
+- La Guinée
+E: Une bande verte côté mât, puis le jaune au-dessus du rouge : c'est le drapeau du Bénin. Le vert, le jaune et le rouge sont des couleurs panafricaines.
+I: Le pays de Porto-Novo et de Cotonou.
+IMG: drapeaux/bj.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Sénégal
+- Le Mali
+- Le Cameroun
+- La Guinée
+E: Vert, jaune et rouge en bandes verticales, avec une étoile verte au centre. Sans l'étoile, ce serait le drapeau du Mali.
+I: Sa capitale est Dakar.
+IMG: drapeaux/sn.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Nigeria
+- Le Niger
+- L'Algérie
+- La Sierra Leone
+E: Deux bandes vertes encadrent une bande blanche. Le drapeau du Niger, lui, est orange, blanc et vert, avec un disque orange.
+I: Le grand voisin à l'est du Bénin.
+IMG: drapeaux/ng.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Ghana
+- Le Cameroun
+- La Guinée-Bissau
+- La Bolivie
+E: Rouge, jaune et vert en bandes horizontales, avec une étoile noire au centre.
+I: Sa capitale est Accra.
+IMG: drapeaux/gh.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Maroc
+- La Tunisie
+- La Turquie
+- Le Vietnam
+E: Un fond rouge et une étoile verte à cinq branches, tracée en entrelacs.
+I: Sa capitale est Rabat.
+IMG: drapeaux/ma.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Afrique du Sud
+- La Namibie
+- Le Zimbabwe
+- Le Kenya
+E: Un Y couché aux six couleurs, adopté en 1994, à la fin de l'apartheid.
+I: Le pays de Nelson Mandela.
+IMG: drapeaux/za.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Kenya
+- L'Ouganda
+- Le Soudan du Sud
+- Le Malawi
+E: Noir, rouge et vert séparés par des liserés blancs, avec un bouclier massaï et deux lances au centre.
+I: Sa capitale est Nairobi.
+IMG: drapeaux/ke.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Éthiopie
+- La Bolivie
+- Le Ghana
+- La Lituanie
+E: Vert, jaune et rouge en bandes horizontales, avec un disque bleu et une étoile. Ces couleurs ont inspiré de nombreux pays d'Afrique : on les appelle les couleurs panafricaines.
+I: Sa capitale est Addis-Abeba.
+IMG: drapeaux/et.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Cameroun
+- Le Sénégal
+- La Guinée
+- Le Mali
+E: Vert, rouge et jaune en bandes verticales, avec une étoile jaune au centre de la bande rouge.
+I: Sa capitale est Yaoundé.
+IMG: drapeaux/cm.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Côte d'Ivoire
+- L'Irlande
+- Le Niger
+- L'Inde
+E: Orange, blanc et vert en bandes verticales, l'orange côté mât. Le drapeau de l'Irlande a les mêmes couleurs dans l'ordre inverse.
+I: Sa capitale économique est Abidjan.
+IMG: drapeaux/ci.svg | Un drapeau à reconnaître
+
+
+# Drapeaux d'Europe | drapeaux-d-europe | Croix, bandes et blasons du Vieux Continent.
+
+Q: À quel pays appartient ce drapeau ?
+= La France
+- Les Pays-Bas
+- La Russie
+- L'Italie
+E: Bleu, blanc et rouge en bandes verticales, le bleu côté mât. Les Pays-Bas et la Russie ont les mêmes couleurs, mais en bandes horizontales.
+I: Ses couleurs datent de la Révolution de 1789.
+IMG: drapeaux/fr.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Italie
+- L'Irlande
+- Le Mexique
+- La Hongrie
+E: Vert, blanc et rouge en bandes verticales. Le Mexique a les mêmes couleurs avec un aigle au centre, et la Hongrie les a en bandes horizontales.
+I: Les couleurs d'une pizza margherita : basilic, mozzarella, tomate.
+IMG: drapeaux/it.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Allemagne
+- La Belgique
+- La Lituanie
+- La Colombie
+E: Noir, rouge et or en bandes horizontales. La Belgique a des couleurs proches, mais en bandes verticales.
+I: Sa capitale est Berlin.
+IMG: drapeaux/de.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Espagne
+- Le Portugal
+- Andorre
+- La Colombie
+E: Rouge, jaune et rouge, la bande jaune deux fois plus large, avec les armoiries du pays côté mât.
+I: Sa capitale est Madrid.
+IMG: drapeaux/es.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Royaume-Uni
+- L'Islande
+- La Norvège
+- La Nouvelle-Zélande
+E: L'Union Jack superpose les croix de saint Georges pour l'Angleterre, de saint André pour l'Écosse et de saint Patrick pour l'Irlande.
+I: Sa capitale est Londres.
+IMG: drapeaux/gb.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Suisse
+- Le Danemark
+- L'Autriche
+- La Turquie
+E: Une croix blanche sur fond rouge. Avec celui du Vatican, c'est l'un des deux seuls drapeaux nationaux carrés.
+I: Le pays de Genève et de Zurich.
+IMG: drapeaux/ch.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Suède
+- La Norvège
+- La Finlande
+- Le Danemark
+E: Une croix jaune sur fond bleu. Comme chez ses voisins nordiques, la croix est décalée vers le mât.
+I: Sa capitale est Stockholm.
+IMG: drapeaux/se.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Grèce
+- L'Uruguay
+- La Finlande
+- Israël
+E: Neuf bandes bleues et blanches, et une croix blanche sur fond bleu dans le coin.
+I: Le pays de l'Acropole.
+IMG: drapeaux/gr.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Portugal
+- L'Espagne
+- Le Brésil
+- Le Maroc
+E: Vert et rouge, avec une sphère armillaire, un instrument des navigateurs, et le blason du pays.
+I: Sa capitale est Lisbonne.
+IMG: drapeaux/pt.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Pologne
+- L'Indonésie
+- Monaco
+- L'Autriche
+E: Blanc en haut, rouge en bas. Monaco et l'Indonésie ont un drapeau rouge et blanc, mais avec le rouge en haut.
+I: Sa capitale est Varsovie.
+IMG: drapeaux/pl.svg | Un drapeau à reconnaître
+
+
+# Drapeaux du monde | drapeaux-du-monde | Du Japon à l'Argentine, les drapeaux des cinq continents.
+
+Q: À quel pays appartient ce drapeau ?
+= Le Japon
+- Le Bangladesh
+- Les Palaos
+- La Corée du Sud
+E: Un disque rouge, le soleil, sur fond blanc. Le Japon est surnommé « le pays du Soleil-Levant ».
+I: Le pays du Soleil-Levant.
+IMG: drapeaux/jp.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Brésil
+- Le Portugal
+- La Colombie
+- La Jamaïque
+E: Un losange jaune sur fond vert, et un globe bleu étoilé qui porte la devise « Ordem e Progresso ».
+I: Le pays de la samba.
+IMG: drapeaux/br.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Canada
+- Le Pérou
+- Le Liban
+- L'Autriche
+E: Une feuille d'érable rouge entre deux bandes rouges. Le Pérou a aussi un drapeau rouge, blanc et rouge, mais sans feuille.
+I: Le pays du sirop d'érable.
+IMG: drapeaux/ca.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Les États-Unis
+- Le Liberia
+- La Malaisie
+- Le Chili
+E: 13 bandes pour les 13 colonies fondatrices, et 50 étoiles pour les 50 États. Le drapeau du Liberia lui ressemble, avec une seule étoile.
+I: Une étoile par État.
+IMG: drapeaux/us.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Chine
+- Le Vietnam
+- La Turquie
+- Le Maroc
+E: Un fond rouge et cinq étoiles jaunes, une grande et quatre petites. Le Vietnam a un fond rouge avec une seule étoile jaune.
+I: Sa capitale est Pékin.
+IMG: drapeaux/cn.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Inde
+- Le Niger
+- L'Irlande
+- La Côte d'Ivoire
+E: Safran, blanc et vert, avec au centre une roue bleue à 24 rayons, la roue d'Ashoka. Le Niger a des couleurs proches, avec un disque orange.
+I: Sa capitale est New Delhi.
+IMG: drapeaux/in.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Corée du Sud
+- Le Japon
+- La Corée du Nord
+- Taïwan
+E: Sur fond blanc, un cercle rouge et bleu, symbole du yin et du yang, entouré de quatre trigrammes noirs.
+I: Sa capitale est Séoul.
+IMG: drapeaux/kr.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Mexique
+- L'Italie
+- La Hongrie
+- L'Irlande
+E: Vert, blanc, rouge, et au centre un aigle sur un cactus qui dévore un serpent : selon la légende, le signe qui montra aux Aztèques où fonder leur ville.
+I: Un aigle et un serpent.
+IMG: drapeaux/mx.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Argentine
+- L'Uruguay
+- Le Honduras
+- Le Nicaragua
+E: Bleu ciel, blanc et bleu ciel, avec au centre le « soleil de Mai ».
+I: Le pays du tango.
+IMG: drapeaux/ar.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Australie
+- La Nouvelle-Zélande
+- Le Royaume-Uni
+- Les Fidji
+E: Le drapeau britannique dans le coin, une grande étoile à sept branches et la Croix du Sud. La Nouvelle-Zélande a un drapeau proche, avec quatre étoiles rouges.
+I: Le pays des kangourous.
+IMG: drapeaux/au.svg | Un drapeau à reconnaître
+
+# Drapeaux d'Afrique, la suite | drapeaux-d-afrique-la-suite | Du Maghreb aux Grands Lacs, dix autres drapeaux du continent.
+
+Q: À quel pays appartient ce drapeau ?
+= L'Algérie
+- La Tunisie
+- La Mauritanie
+- La Libye
+E: Une moitié verte, une moitié blanche, et au centre un croissant et une étoile rouges : c'est le drapeau de l'Algérie.
+I: Le plus grand pays d'Afrique.
+IMG: drapeaux/dz.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Égypte
+- Le Soudan
+- Le Yémen
+- La Syrie
+E: Trois bandes, rouge, blanche et noire, et au centre l'aigle doré de Saladin : c'est le drapeau de l'Égypte.
+I: Le pays des pyramides de Gizeh.
+IMG: drapeaux/eg.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Tunisie
+- La Turquie
+- L'Algérie
+- Le Maroc
+E: Un fond rouge et, au centre, un disque blanc portant un croissant et une étoile rouges : c'est le drapeau de la Tunisie. Celui de la Turquie n'a pas de disque blanc.
+I: Sa capitale est Tunis.
+IMG: drapeaux/tn.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Rwanda
+- Le Gabon
+- Le Burundi
+- L'Ouganda
+E: Une large bande bleue, puis une jaune et une verte, avec un soleil doré dans le coin : c'est le drapeau du Rwanda. Celui du Gabon est vert, jaune et bleu, sans soleil.
+I: Le pays des mille collines.
+IMG: drapeaux/rw.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Tanzanie
+- Le Kenya
+- La Jamaïque
+- Le Mozambique
+E: Une bande noire bordée de jaune traverse le drapeau en diagonale, entre un triangle vert et un triangle bleu : c'est le drapeau de la Tanzanie.
+I: Le pays du Kilimandjaro.
+IMG: drapeaux/tz.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La RD Congo
+- La République du Congo
+- Le Tchad
+- La Centrafrique
+E: Un fond bleu ciel, une bande rouge bordée de jaune en diagonale et une étoile jaune dans le coin : c'est le drapeau de la RD Congo. Celui de la République du Congo est vert, jaune et rouge.
+I: Sa capitale est Kinshasa.
+IMG: drapeaux/cd.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Ouganda
+- Le Rwanda
+- Le Soudan du Sud
+- Le Malawi
+E: Six bandes, noir, jaune et rouge deux fois, et au centre une grue royale dans un disque blanc : c'est le drapeau de l'Ouganda.
+I: Un oiseau à huppe dorée y figure.
+IMG: drapeaux/ug.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Mali
+- Le Sénégal
+- La Guinée
+- Le Cameroun
+E: Trois bandes verticales, vert, jaune et rouge, sans rien d'autre : c'est le drapeau du Mali. La Guinée a les mêmes couleurs dans l'ordre inverse, et le Sénégal ajoute une étoile verte.
+I: Sa capitale est Bamako.
+IMG: drapeaux/ml.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Burkina Faso
+- Le Viêt Nam
+- Le Ghana
+- Le Mozambique
+E: Une bande rouge au-dessus d'une bande verte, et une étoile jaune au centre : c'est le drapeau du Burkina Faso.
+I: Le pays des hommes intègres.
+IMG: drapeaux/bf.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Togo
+- Le Liberia
+- Le Bénin
+- La Gambie
+E: Cinq bandes vertes et jaunes, et un carré rouge à étoile blanche dans le coin : c'est le drapeau du Togo, voisin du Bénin.
+I: Le voisin du Bénin, à l'ouest.
+IMG: drapeaux/tg.svg | Un drapeau à reconnaître
+
+# Drapeaux d'Asie et d'Océanie | drapeaux-d-asie-et-d-oceanie | Croissants, soleils et étoiles, de Bangkok à Wellington.
+
+Q: À quel pays appartient ce drapeau ?
+= La Thaïlande
+- Le Costa Rica
+- Le Cambodge
+- Le Laos
+E: Cinq bandes, rouge, blanche, une large bande bleue au milieu, blanche et rouge : c'est le drapeau de la Thaïlande.
+I: Sa capitale est Bangkok.
+IMG: drapeaux/th.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Viêt Nam
+- La Chine
+- Le Burkina Faso
+- La Corée du Nord
+E: Un fond rouge et une seule grande étoile jaune au centre : c'est le drapeau du Viêt Nam. Celui de la Chine a cinq étoiles, dans le coin.
+I: Sa capitale est Hanoï.
+IMG: drapeaux/vn.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Turquie
+- La Tunisie
+- Le Pakistan
+- L'Algérie
+E: Un croissant et une étoile blancs sur fond rouge : c'est le drapeau de la Turquie.
+I: Sa capitale est Ankara.
+IMG: drapeaux/tr.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Pakistan
+- L'Algérie
+- La Turquie
+- L'Arabie saoudite
+E: Un croissant et une étoile blancs sur fond vert foncé, avec une bande blanche côté mât : c'est le drapeau du Pakistan.
+I: Sa capitale est Islamabad.
+IMG: drapeaux/pk.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau, le seul drapeau national qui n'est pas rectangulaire ?
+= Le Népal
+- Le Bhoutan
+- Le Tibet
+- Le Sri Lanka
+E: Deux triangles empilés, rouges bordés de bleu, avec une lune et un soleil : c'est le drapeau du Népal, pays de l'Everest.
+I: Le pays de l'Everest.
+IMG: drapeaux/np.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Liban
+- L'Autriche
+- Le Canada
+- La Lettonie
+E: Deux bandes rouges encadrent une bande blanche où pousse un cèdre vert : c'est le drapeau du Liban.
+I: Le cèdre est son emblème.
+IMG: drapeaux/lb.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Arabie saoudite
+- Le Pakistan
+- L'Iran
+- L'Algérie
+E: Une inscription blanche en arabe, la profession de foi musulmane, au-dessus d'une épée, sur fond vert : c'est le drapeau de l'Arabie saoudite. Il n'est jamais mis en berne, par respect pour l'inscription.
+I: Sa capitale est Riyad.
+IMG: drapeaux/sa.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Les Philippines
+- La République tchèque
+- Cuba
+- La Malaisie
+E: Une bande bleue au-dessus d'une bande rouge, et un triangle blanc avec un soleil et trois étoiles : c'est le drapeau des Philippines. En temps de guerre, on y met le rouge en haut.
+I: Un archipel de plus de 7 000 îles.
+IMG: drapeaux/ph.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Nouvelle-Zélande
+- L'Australie
+- Les Fidji
+- Le Royaume-Uni
+E: Le drapeau britannique dans le coin et quatre étoiles rouges bordées de blanc : c'est le drapeau de la Nouvelle-Zélande. Celui de l'Australie a des étoiles blanches, plus nombreuses.
+I: Ses étoiles sont rouges.
+IMG: drapeaux/nz.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Cambodge
+- La Thaïlande
+- Le Myanmar
+- Le Népal
+E: Au centre, un temple blanc, Angkor Vat, sur une bande rouge entre deux bandes bleues : c'est le drapeau du Cambodge.
+I: Un temple y figure.
+IMG: drapeaux/kh.svg | Un drapeau à reconnaître
+
+# Drapeaux des Amériques | drapeaux-des-ameriques | Des Caraïbes à la Terre de Feu, dix drapeaux du Nouveau Monde.
+
+Q: À quel pays appartient ce drapeau ?
+= Cuba
+- Porto Rico
+- Le Chili
+- Les Philippines
+E: Cinq bandes bleues et blanches, et un triangle rouge à étoile blanche : c'est le drapeau de Cuba. Celui de Porto Rico a les mêmes formes, avec les couleurs inversées.
+I: Sa capitale est La Havane.
+IMG: drapeaux/cu.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Jamaïque
+- La Tanzanie
+- Le Brésil
+- L'Afrique du Sud
+E: Une croix jaune en diagonale, deux triangles verts et deux noirs : c'est le drapeau de la Jamaïque, l'un des rares drapeaux sans rouge, sans blanc et sans bleu.
+I: Le pays de Bob Marley.
+IMG: drapeaux/jm.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Colombie
+- Le Venezuela
+- L'Équateur
+- La Roumanie
+E: Une large bande jaune, puis une bande bleue et une rouge, sans étoiles : c'est le drapeau de la Colombie. Celui du Venezuela a trois bandes égales et un arc d'étoiles.
+I: Sa capitale est Bogota.
+IMG: drapeaux/co.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Venezuela
+- La Colombie
+- L'Équateur
+- La Bolivie
+E: Trois bandes égales, jaune, bleue et rouge, et un arc de huit étoiles blanches : c'est le drapeau du Venezuela.
+I: Sa capitale est Caracas.
+IMG: drapeaux/ve.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Pérou
+- Le Canada
+- L'Autriche
+- Le Liban
+E: Trois bandes verticales, rouge, blanche et rouge : c'est le drapeau du Pérou.
+I: Le pays du Machu Picchu.
+IMG: drapeaux/pe.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Chili
+- Cuba
+- La Pologne
+- Le Panama
+E: Une bande blanche au-dessus d'une rouge, et un carré bleu à étoile blanche dans le coin : c'est le drapeau du Chili.
+I: Sa capitale est Santiago.
+IMG: drapeaux/cl.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= L'Uruguay
+- L'Argentine
+- La Grèce
+- Le Salvador
+E: Neuf bandes blanches et bleues, et un soleil doré à visage dans le coin : c'est le drapeau de l'Uruguay. Ce « soleil de Mai » figure aussi sur celui de l'Argentine.
+I: Sa capitale est Montevideo.
+IMG: drapeaux/uy.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Haïti
+- Le Liechtenstein
+- La République dominicaine
+- Le Belize
+E: Une bande bleue au-dessus d'une rouge, et un blason au centre : c'est le drapeau d'Haïti, première république noire indépendante, en 1804.
+I: Sa capitale est Port-au-Prince.
+IMG: drapeaux/ht.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= La Bolivie
+- Le Ghana
+- La Lituanie
+- L'Éthiopie
+E: Trois bandes, rouge, jaune et verte, avec un blason au centre : c'est le drapeau de la Bolivie.
+I: Le pays de La Paz et de Sucre.
+IMG: drapeaux/bo.svg | Un drapeau à reconnaître
+
+Q: À quel pays appartient ce drapeau ?
+= Le Panama
+- Le Chili
+- Cuba
+- Le Costa Rica
+E: Quatre rectangles : un blanc à étoile bleue, un rouge, un bleu et un blanc à étoile rouge. C'est le drapeau du Panama, pays du célèbre canal.
+I: Le pays d'un canal entre deux océans.
+IMG: drapeaux/pa.svg | Un drapeau à reconnaître

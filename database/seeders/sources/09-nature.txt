@@ -1,0 +1,558 @@
+@nom Nature et animaux
+@slug nature-et-animaux
+@onglet menthe
+@description Animaux records, savane, océans, plantes et petits de la ferme.
+
+# Les records des animaux | records-des-animaux | Le plus grand, le plus rapide, le plus vieux…
+
+Q: Quel est le plus grand animal ayant jamais vécu sur Terre ?
+= La baleine bleue
+- Le diplodocus
+- L'éléphant d'Afrique
+- Le requin-baleine
+E: La baleine bleue peut dépasser 25 mètres de long et 150 tonnes : elle est plus grande que n'importe quel dinosaure connu.
+I: Elle vit dans les océans.
+
+Q: Quel est le plus lourd des animaux terrestres ?
+= L'éléphant d'Afrique
+- L'hippopotame
+- Le rhinocéros blanc
+- La girafe
+E: Un éléphant d'Afrique mâle peut peser plus de 6 tonnes. L'hippopotame et le rhinocéros blanc viennent ensuite.
+I: Il a une trompe.
+
+Q: Quel est l'animal le plus haut du monde ?
+= La girafe
+- L'éléphant d'Afrique
+- L'autruche
+- Le chameau
+E: Une girafe adulte peut mesurer plus de 5 mètres, grâce à son très long cou. Ce cou ne compte pourtant que sept vertèbres, comme le nôtre.
+I: Son cou a sept vertèbres, comme le nôtre.
+
+Q: Quel oiseau est le plus rapide du monde, en piqué ?
+= Le faucon pèlerin
+- L'aigle royal
+- L'autruche
+- L'hirondelle
+E: En piqué, le faucon pèlerin peut dépasser 300 km/h : c'est l'animal le plus rapide du monde.
+I: Un rapace qui fond sur ses proies.
+
+Q: Quel est le plus grand oiseau du monde ?
+= L'autruche
+- Le condor des Andes
+- L'albatros
+- Le flamant rose
+E: L'autruche peut mesurer plus de 2,5 mètres et pondre des œufs de plus d'un kilo. Elle ne vole pas, mais elle court très vite.
+I: Elle ne vole pas.
+
+Q: Quel est le plus petit oiseau du monde ?
+= Le colibri d'Elena
+- Le moineau
+- La mésange bleue
+- Le roitelet
+E: Le colibri d'Elena, qui vit à Cuba, mesure environ 5 à 6 centimètres et pèse moins de 2 grammes.
+I: Un oiseau-mouche de Cuba.
+
+Q: Quel requin des mers arctiques peut vivre plusieurs siècles ?
+= Le requin du Groenland
+- Le grand requin blanc
+- Le requin-marteau
+- Le requin-tigre
+E: En 2016, des scientifiques ont estimé l'âge d'une femelle à au moins 272 ans : c'est le vertébré connu qui vit le plus longtemps.
+I: Il vit dans les eaux glacées du nord.
+
+Q: Quel mammifère pond des œufs ?
+= L'ornithorynque
+- Le castor
+- La loutre
+- Le kangourou
+E: L'ornithorynque d'Australie pond des œufs, puis allaite ses petits. Avec les échidnés, ce sont les seuls mammifères qui pondent.
+I: Il a un bec de canard.
+
+Q: Quel mammifère terrestre porte son petit le plus longtemps avant sa naissance ?
+= L'éléphant
+- La baleine bleue
+- Le rhinocéros
+- La girafe
+E: La gestation de l'éléphante dure environ 22 mois, presque deux ans.
+I: Presque deux ans de grossesse.
+
+Q: Quel animal cause le plus de morts humaines chaque année ?
+= Le moustique
+- Le requin
+- Le serpent
+- Le lion
+E: En transmettant le paludisme, la dengue ou d'autres maladies, le moustique est de loin l'animal le plus meurtrier pour l'être humain.
+I: Il est tout petit.
+
+# Les animaux d'Afrique | animaux-d-afrique | De la savane à la forêt, les grands animaux du continent.
+
+Q: Quel est le seul félin à vivre en groupes familiaux ?
+= Le lion
+- Le léopard
+- Le guépard
+- Le caracal
+E: Les lions vivent en troupes de plusieurs femelles, de leurs petits et d'un ou plusieurs mâles. Les autres félins vivent surtout seuls.
+I: Le roi des animaux, dit-on.
+
+Q: Quel grand herbivore africain est réputé le plus dangereux pour l'homme ?
+= L'hippopotame
+- La girafe
+- Le zèbre
+- Le gnou
+E: Très territorial, l'hippopotame attaque facilement les pirogues ou les personnes qui s'approchent de lui. Il peut courir vite malgré son poids.
+I: Il passe ses journées dans l'eau.
+
+Q: Dans quels pays vivent les gorilles des montagnes ?
+= Le Rwanda, l'Ouganda et la RD Congo
+- Le Maroc, l'Algérie et la Tunisie
+- Le Kenya, la Somalie et l'Éthiopie
+- Le Sénégal, le Mali et la Guinée
+E: Les gorilles des montagnes vivent dans les forêts des volcans Virunga et dans le parc de Bwindi, entre le Rwanda, l'Ouganda et la RD Congo.
+I: Autour des volcans Virunga.
+
+Q: Pourquoi le flamant rose est-il rose ?
+= À cause de ce qu'il mange
+- Il naît rose
+- À cause du soleil
+- Il se roule dans la boue rouge
+E: Les petits crustacés et les algues qu'il mange contiennent des pigments qui colorent ses plumes. Le poussin naît gris.
+I: Son poussin naît gris.
+
+Q: Combien de cornes a le rhinocéros blanc ?
+= 2
+- 1
+- 3
+- 4
+E: Les rhinocéros d'Afrique, blanc et noir, ont deux cornes. Le rhinocéros indien n'en a qu'une.
+I: Une de plus que le rhinocéros indien.
+
+Q: Quels animaux font chaque année une immense migration entre le Serengeti et le Masaï Mara ?
+= Les gnous
+- Les éléphants
+- Les girafes
+- Les lions
+E: Plus d'un million de gnous, accompagnés de zèbres et de gazelles, suivent les pluies entre la Tanzanie et le Kenya.
+I: Ils traversent des rivières pleines de crocodiles.
+
+Q: Quel primate est le plus proche de l'être humain par ses gènes ?
+= Le chimpanzé
+- Le gorille
+- L'orang-outan
+- Le babouin
+E: Nous partageons environ 98 % de nos gènes avec le chimpanzé et son cousin le bonobo.
+I: Son cousin est le bonobo.
+
+Q: Quel est le plus grand reptile d'Afrique ?
+= Le crocodile du Nil
+- L'alligator
+- Le varan du Nil
+- Le python de Seba
+E: Le crocodile du Nil peut dépasser 5 mètres. L'alligator, lui, vit en Amérique et en Chine.
+I: Il porte le nom d'un grand fleuve.
+
+Q: Quel petit carnivore d'Afrique australe se dresse sur ses pattes arrière pour monter la garde ?
+= Le suricate
+- Le fennec
+- Le chacal
+- La hyène
+E: Pendant que le groupe cherche à manger, un suricate se tient debout pour surveiller les prédateurs et donner l'alerte.
+I: Il surveille les autres.
+
+Q: Quel petit renard du désert est reconnaissable à ses très grandes oreilles ?
+= Le fennec
+- Le chacal
+- Le suricate
+- Le lynx
+E: Les grandes oreilles du fennec l'aident à évacuer la chaleur et à entendre ses proies sous le sable du Sahara.
+I: Il vit dans le Sahara.
+
+# Oiseaux et insectes | oiseaux-et-insectes | Ceux qui volent, rampent et bourdonnent.
+
+Q: Comment s'appelle l'étape où la chenille se transforme en papillon ?
+= La chrysalide
+- La larve
+- La mue
+- La ponte
+E: Enfermée dans sa chrysalide, la chenille se transforme complètement avant d'en sortir papillon : c'est la métamorphose.
+I: Une étape immobile, dans une enveloppe.
+
+Q: Quel oiseau, incapable de voler, vit en Antarctique ?
+= Le manchot empereur
+- Le pingouin
+- Le goéland
+- L'albatros
+E: On confond souvent les deux : les manchots vivent dans l'hémisphère Sud et ne volent pas ; les pingouins vivent dans l'hémisphère Nord et savent voler.
+I: Ce n'est pas le pingouin.
+
+Q: Quel oiseau est capable de voler en arrière ?
+= Le colibri
+- L'aigle
+- Le pigeon
+- Le perroquet
+E: Le colibri bat des ailes si vite qu'il peut faire du surplace devant une fleur et même voler en marche arrière.
+I: Il fait du surplace devant les fleurs.
+
+Q: Quel insecte construit des monticules de terre qui peuvent dépasser la taille d'un homme ?
+= Le termite
+- La fourmi
+- L'abeille
+- La guêpe
+E: Les termitières, bâties en terre et en salive, abritent une colonie autour d'une reine. Leur architecture garde l'intérieur frais.
+I: On voit leurs monticules dans la savane.
+
+Q: Combien d'yeux a une abeille ?
+= 5
+- 2
+- 4
+- 8
+E: L'abeille a deux grands yeux composés, faits de milliers de facettes, et trois petits yeux simples sur le haut de la tête.
+I: Deux grands et trois petits.
+
+Q: Quel oiseau était le symbole de la sagesse dans la Grèce antique ?
+= La chouette
+- Le corbeau
+- L'aigle
+- La colombe
+E: La chouette accompagnait Athéna, déesse de la sagesse. Elle figurait sur les pièces de monnaie d'Athènes.
+I: L'oiseau d'Athéna.
+
+Q: Quel oiseau a la plus grande envergure du monde ?
+= L'albatros hurleur
+- Le condor des Andes
+- L'aigle royal
+- Le pélican
+E: Ses ailes ouvertes peuvent dépasser 3 mètres. Il plane au-dessus des océans pendant des heures presque sans battre des ailes.
+I: Un grand voyageur des mers du Sud.
+
+Q: Comment appelle-t-on la science qui étudie les insectes ?
+= L'entomologie
+- L'ornithologie
+- L'ichtyologie
+- L'herpétologie
+E: L'entomologie étudie les insectes. L'ornithologie s'intéresse aux oiseaux, l'ichtyologie aux poissons, l'herpétologie aux reptiles et aux amphibiens.
+I: Du grec « entomon », l'insecte.
+
+Q: Quel oiseau pond ses œufs dans le nid d'autres oiseaux ?
+= Le coucou
+- Le moineau
+- La pie
+- Le merle
+E: Le coucou laisse ses œufs dans le nid d'autres espèces, qui élèvent son poussin à sa place.
+I: Il chante son propre nom.
+
+Q: Quel insecte fabrique le fil qui sert à tisser la soie ?
+= Le ver à soie
+- La fourmi
+- Le criquet
+- La libellule
+E: Le ver à soie est la chenille d'un papillon, le bombyx du mûrier. Il s'enferme dans un cocon de fil de soie. Son élevage est né en Chine.
+I: Une chenille qui mange des feuilles de mûrier.
+
+# Océans et vie marine | oceans-et-vie-marine | Requins, coraux et baleines : la vie sous la mer.
+
+Q: Quel est le plus grand poisson du monde ?
+= Le requin-baleine
+- Le grand requin blanc
+- La baleine bleue
+- Le thon rouge
+E: Le requin-baleine peut dépasser 12 mètres, mais il ne mange que du plancton. La baleine bleue est plus grande, mais c'est un mammifère, pas un poisson.
+I: Il ne mange que du plancton.
+
+Q: Combien de bras a le plus souvent une étoile de mer ?
+= 5
+- 4
+- 6
+- 8
+E: La plupart des étoiles de mer ont cinq bras, mais certaines espèces en ont bien davantage. Un bras perdu peut repousser.
+I: Autant que de doigts sur une main.
+
+Q: Comment respirent les dauphins ?
+= Avec des poumons, en remontant à la surface
+- Avec des branchies
+- Par la peau
+- Ils ne respirent pas
+E: Le dauphin est un mammifère : il respire de l'air par l'évent placé sur le haut de sa tête.
+I: C'est un mammifère.
+
+Q: Comment s'appelle l'endroit le plus profond des océans ?
+= La fosse des Mariannes
+- Le triangle des Bermudes
+- La fosse de Porto Rico
+- Le golfe de Guinée
+E: Dans le Pacifique, la fosse des Mariannes descend à près de 11 000 mètres sous la surface.
+I: Elle est dans le Pacifique.
+
+Q: Qu'est-ce que le corail ?
+= Un animal
+- Une plante
+- Une roche
+- Une algue
+E: Le corail est formé de minuscules animaux, les polypes, qui vivent en colonies et fabriquent un squelette calcaire. Des algues vivent dans leurs tissus.
+I: Il est vivant, mais ce n'est pas une plante.
+
+Q: Quel mollusque projette de l'encre pour s'enfuir, et donne son os aux oiseaux en cage ?
+= La seiche
+- L'huître
+- L'escargot
+- La moule
+E: La seiche, cousine de la pieuvre, projette un nuage d'encre pour échapper à ses prédateurs. Son os, l'« os de seiche », sert de complément de calcium aux oiseaux.
+I: L'« os de… » qu'on met dans les cages.
+
+Q: Chez l'hippocampe, qui porte les petits avant leur naissance ?
+= Le mâle
+- La femelle
+- Les deux, à tour de rôle
+- Personne, les œufs flottent
+E: La femelle dépose ses œufs dans la poche ventrale du mâle, qui les porte jusqu'à l'éclosion des petits.
+I: C'est l'inverse de ce qu'on attend.
+
+Q: Quelle baleine est célèbre pour ses chants, qui peuvent durer des heures ?
+= La baleine à bosse
+- Le cachalot
+- La baleine bleue
+- L'orque
+E: Les mâles de baleine à bosse chantent de longues mélodies qui changent au fil des saisons.
+I: Elle a une bosse sur le dos.
+
+Q: Quel poisson peut produire assez d'électricité pour assommer ses proies ?
+= L'anguille électrique
+- Le poisson-clown
+- La raie manta
+- Le saumon
+E: L'anguille électrique, qui vit en Amérique du Sud, peut produire des décharges de plusieurs centaines de volts.
+I: Son nom le dit.
+
+Q: Quelle part de la surface de la Terre est couverte par les océans ?
+= Environ 70 %
+- Environ 50 %
+- Environ 30 %
+- Environ 90 %
+E: Les océans couvrent environ 71 % de la surface de la Terre, d'où son surnom de « planète bleue ».
+I: Plus des deux tiers.
+
+# Plantes et arbres | plantes-et-arbres | Des racines aux fleurs, le monde végétal.
+
+Q: Quel gaz les plantes absorbent-elles pour fabriquer leur nourriture à la lumière ?
+= Le dioxyde de carbone
+- L'oxygène
+- L'azote
+- L'hélium
+E: Pendant la photosynthèse, les plantes absorbent du dioxyde de carbone et rejettent de l'oxygène, grâce à la lumière du soleil.
+I: Elles rejettent l'oxygène.
+
+Q: Comment s'appelle le pigment qui donne aux feuilles leur couleur verte ?
+= La chlorophylle
+- La mélanine
+- L'hémoglobine
+- La kératine
+E: La chlorophylle capte la lumière du soleil pour la photosynthèse. La mélanine colore notre peau, l'hémoglobine notre sang.
+I: Du grec « chlôros », vert.
+
+Q: Quel arbre africain au tronc énorme peut stocker des milliers de litres d'eau ?
+= Le baobab
+- Le palmier
+- Le flamboyant
+- Le manguier
+E: Le baobab stocke l'eau dans son tronc pour traverser la saison sèche. Certains vivent plus de mille ans.
+I: Le Petit Prince le craignait sur sa planète.
+
+Q: Quel arbre donne des glands ?
+= Le chêne
+- Le pin
+- Le sapin
+- Le bouleau
+E: Le gland est le fruit du chêne. Les écureuils et les sangliers en sont friands.
+I: Les écureuils les adorent.
+
+Q: Quel arbre détient le record de hauteur, avec plus de 110 mètres ?
+= Le séquoia
+- Le baobab
+- L'eucalyptus
+- Le cocotier
+E: En Californie, un séquoia surnommé « Hyperion » dépasse 115 mètres. Certains eucalyptus d'Australie approchent les 100 mètres.
+I: Il pousse en Californie.
+
+Q: De quel arbre tire-t-on les fèves qui servent à faire le chocolat ?
+= Le cacaoyer
+- Le caféier
+- Le palmier à huile
+- Le karité
+E: Les fèves de cacao poussent dans de grosses cabosses, directement sur le tronc du cacaoyer. La Côte d'Ivoire en est le premier producteur mondial.
+I: Ses fruits s'appellent des cabosses.
+
+Q: Comment appelle-t-on le transport du pollen d'une fleur à une autre ?
+= La pollinisation
+- La germination
+- La photosynthèse
+- La fermentation
+E: Les abeilles, les papillons, le vent ou les oiseaux transportent le pollen : c'est la pollinisation, qui permet aux fleurs de donner des fruits.
+I: Les abeilles y participent.
+
+Q: Quelle plante stocke de l'eau dans sa tige et a des épines à la place des feuilles ?
+= Le cactus
+- Le bambou
+- La fougère
+- Le nénuphar
+E: Les épines du cactus limitent la perte d'eau et le protègent des animaux. Sa tige charnue sert de réservoir.
+I: Il pousse dans le désert.
+
+Q: De quel arbre tire-t-on le caoutchouc naturel ?
+= L'hévéa
+- Le chêne-liège
+- L'érable
+- Le palmier à huile
+E: On incise l'écorce de l'hévéa pour recueillir le latex, qui devient le caoutchouc. Le chêne-liège donne le liège, l'érable le sirop d'érable.
+I: On récolte son latex.
+
+Q: Quelle plante peut pousser de près d'un mètre en une seule journée ?
+= Le bambou
+- Le chêne
+- Le rosier
+- Le cactus
+E: Certaines espèces de bambou poussent de plusieurs dizaines de centimètres par jour, parfois près d'un mètre : ce sont les plantes à la croissance la plus rapide.
+I: Le panda en mange.
+
+# Petits et cris des animaux | petits-et-cris-des-animaux | Le veau, le levraut, et celui qui barrit.
+
+Q: Comment s'appelle le petit de la vache ?
+= Le veau
+- Le poulain
+- L'agneau
+- Le chevreau
+E: Le petit de la vache est le veau. Celui de la jument est le poulain, celui de la brebis l'agneau.
+I: Il boit le lait de sa mère.
+
+Q: Comment s'appelle le petit de la chèvre ?
+= Le chevreau
+- L'agneau
+- Le poulain
+- L'ourson
+E: Le petit de la chèvre est le chevreau, qu'on appelle aussi cabri. L'agneau est le petit de la brebis.
+I: Le mot commence comme « chèvre ».
+
+Q: Comment s'appelle le petit du cheval ?
+= Le poulain
+- Le veau
+- Le faon
+- Le marcassin
+E: Le petit du cheval est le poulain, ou la pouliche si c'est une femelle.
+I: La femelle s'appelle la pouliche.
+
+Q: Comment s'appelle le petit du lièvre ?
+= Le levraut
+- Le lapereau
+- Le marcassin
+- Le faon
+E: Le petit du lièvre est le levraut. Le lapereau est le petit du lapin, son cousin.
+I: Ce n'est pas le petit du lapin.
+
+Q: Comment s'appelle le petit du sanglier ?
+= Le marcassin
+- Le porcelet
+- Le faon
+- Le louveteau
+E: Le marcassin porte un pelage rayé pendant ses premiers mois. Le porcelet est le petit du cochon.
+I: Son pelage est rayé.
+
+Q: Quel est le cri du cheval ?
+= Il hennit
+- Il brame
+- Il barrit
+- Il rugit
+E: Le cheval hennit. Le cerf brame, l'éléphant barrit et le lion rugit.
+I: Le cerf, lui, brame.
+
+Q: Quel est le cri de l'éléphant ?
+= Il barrit
+- Il hennit
+- Il mugit
+- Il glapit
+E: L'éléphant barrit, en faisant passer l'air par sa trompe. La vache mugit, le renard glapit.
+I: Un son qui passe par la trompe.
+
+Q: Quel est le cri du cerf ?
+= Il brame
+- Il hennit
+- Il bêle
+- Il coasse
+E: En automne, les cerfs brament pour attirer les femelles et impressionner leurs rivaux. Le mouton bêle.
+I: On l'entend en automne, dans les forêts.
+
+Q: Quel est le cri du loup ?
+= Il hurle
+- Il miaule
+- Il coasse
+- Il glousse
+E: Le loup hurle, souvent la nuit, pour communiquer avec sa meute. La poule glousse, le chat miaule.
+I: Il le fait souvent la nuit, avec sa meute.
+
+Q: Quel est le cri de la grenouille ?
+= Elle coasse
+- Elle croasse
+- Elle caquette
+- Elle roucoule
+E: La grenouille coasse. Attention : le corbeau, lui, croasse, avec un r. La poule caquette, le pigeon roucoule.
+I: Le corbeau fait presque la même chose, avec un « r ».
+
+# Vrai ou faux ? Les animaux | vrai-ou-faux-les-animaux | Idées reçues sur les bêtes : à toi de trancher.
+
+Q: Le requin est un mammifère.
+= Faux
+- Vrai
+E: Le requin est un poisson : il respire avec des branchies. Les baleines et les dauphins, eux, sont des mammifères.
+I: Il respire avec des branchies.
+
+Q: Les éléphants ont peur des souris.
+= Faux
+- Vrai
+E: Rien ne montre que les éléphants craignent particulièrement les souris. Ils peuvent sursauter devant un mouvement inattendu, comme beaucoup d'animaux.
+I: C'est une histoire de dessin animé.
+
+Q: Le zèbre a la peau noire sous ses rayures.
+= Vrai
+- Faux
+E: Sous son pelage rayé, la peau du zèbre est sombre. Chaque zèbre a des rayures uniques, comme une empreinte digitale.
+I: Ses rayures sont uniques, comme une empreinte digitale.
+
+Q: Les manchots vivent au pôle Nord.
+= Faux
+- Vrai
+E: Les manchots vivent dans l'hémisphère Sud, surtout autour de l'Antarctique. Au pôle Nord, on trouve plutôt des ours polaires.
+I: On les trouve autour de l'Antarctique.
+
+Q: Le taureau s'énerve à cause de la couleur rouge.
+= Faux
+- Vrai
+E: Les taureaux voient mal le rouge : c'est le mouvement de la cape qui les excite, pas sa couleur.
+I: C'est le mouvement qui compte.
+
+Q: Les escargots ont des dents.
+= Vrai
+- Faux
+E: L'escargot râpe sa nourriture avec une langue couverte de milliers de minuscules dents, la radula.
+I: Sa langue est une sorte de râpe.
+
+Q: Une araignée a huit pattes.
+= Vrai
+- Faux
+E: Les araignées ont huit pattes : ce ne sont pas des insectes, qui en ont six.
+I: Deux de plus que les insectes.
+
+Q: Le hibou peut tourner la tête à 360 degrés.
+= Faux
+- Vrai
+E: Le hibou peut tourner la tête d'environ 270 degrés, ce qui est déjà énorme, mais pas d'un tour complet.
+I: Presque, mais pas tout à fait.
+
+Q: L'ours polaire a la peau noire.
+= Vrai
+- Faux
+E: Sous sa fourrure, l'ours polaire a la peau noire, qui absorbe la chaleur du soleil. Ses poils, eux, sont transparents et paraissent blancs.
+I: Ses poils sont transparents.
+
+Q: L'estomac de la vache est divisé en quatre parties.
+= Vrai
+- Faux
+E: L'estomac de la vache est divisé en quatre poches : la panse, le bonnet, le feuillet et la caillette. Elle rumine l'herbe pour mieux la digérer.
+I: Elle rumine.

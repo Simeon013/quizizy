@@ -1,0 +1,332 @@
+@nom Langues du monde
+@slug langues-du-monde
+@onglet peche
+@description Anglais, faux amis, salutations et écritures du monde.
+
+# Les mots anglais | les-mots-anglais | Les mots du quotidien, en anglais.
+
+Q: Que veut dire « Thank you » ?
+= Merci
+- Bonjour
+- S'il te plaît
+- Au revoir
+E: « Thank you », ou « Thanks », veut dire merci. « Please » veut dire s'il te plaît.
+I: On le dit après avoir reçu quelque chose.
+
+Q: Comment dit-on « chien » en anglais ?
+= Dog
+- Cat
+- Bird
+- Horse
+E: Le chien se dit « dog ». « Cat » est le chat, « bird » l'oiseau, « horse » le cheval.
+I: Il aboie.
+
+Q: Quel jour de la semaine est « Wednesday » ?
+= Mercredi
+- Lundi
+- Jeudi
+- Dimanche
+E: Wednesday est le mercredi. Son nom vient du dieu Woden, comme Thursday, le jeudi, vient de Thor.
+I: Le milieu de la semaine.
+
+Q: Que veut dire « Good morning » ?
+= Bonjour, le matin
+- Bonne nuit
+- Bon appétit
+- Bonne chance
+E: « Good morning » se dit le matin, « good afternoon » l'après-midi, « good evening » le soir, et « good night » au moment de se coucher.
+I: « Morning » veut dire matin.
+
+Q: Quelle couleur est « yellow » ?
+= Jaune
+- Vert
+- Bleu
+- Rouge
+E: « Yellow » veut dire jaune. « Green » est le vert, « blue » le bleu, « red » le rouge.
+I: La couleur du soleil sur un dessin d'enfant.
+
+Q: Que veut dire « I'm hungry » ?
+= J'ai faim
+- J'ai soif
+- J'ai froid
+- J'ai sommeil
+E: « Hungry » veut dire affamé. « Thirsty » veut dire assoiffé.
+I: Il est temps de manger.
+
+Q: Comment dit-on « pomme » en anglais ?
+= Apple
+- Orange
+- Banana
+- Pear
+E: La pomme se dit « apple ». « Pear » est la poire.
+I: Un géant de l'informatique porte ce nom.
+
+Q: Combien font « seven » plus « three » ?
+= Ten
+- Eleven
+- Nine
+- Twelve
+E: Seven (7) plus three (3) font ten (10).
+I: 7 + 3.
+
+Q: Que veut dire « Where are you from? » ?
+= D'où viens-tu ?
+- Où vas-tu ?
+- Comment t'appelles-tu ?
+- Quel âge as-tu ?
+E: « Where » veut dire où, « from » de. On répond par exemple : « I'm from Benin. »
+I: On répond : « I'm from Benin. »
+
+Q: Que veut dire « See you tomorrow » ?
+= À demain
+- À tout à l'heure
+- Bonne journée
+- Bienvenue
+E: « Tomorrow » veut dire demain. « See you later » veut dire à plus tard.
+I: « Tomorrow » veut dire demain.
+
+# Les faux amis | les-faux-amis | Ces mots anglais qui ressemblent au français… mais ne veulent pas dire la même chose.
+
+Q: Que veut dire le mot anglais « library » ?
+= Une bibliothèque
+- Une librairie
+- Une liberté
+- Un livre
+E: « Library » est un faux ami : il désigne la bibliothèque. La librairie, où l'on achète des livres, se dit « bookshop » ou « bookstore ».
+I: On y emprunte des livres sans les acheter.
+
+Q: Que veut dire le mot anglais « actually » ?
+= En fait
+- Actuellement
+- Activement
+- Exactement
+E: « Actually » veut dire en fait, en réalité. « Actuellement » se dit « currently » ou « at the moment ».
+I: Ce n'est pas « actuellement ».
+
+Q: Que veut dire le mot anglais « sensible » ?
+= Raisonnable
+- Sensible
+- Sensationnel
+- Sentimental
+E: « Sensible » veut dire raisonnable, sensé. Une personne sensible, au sens français, se dit « sensitive ».
+I: Une personne « sensible », en anglais, a du bon sens.
+
+Q: Que veut dire le mot anglais « to attend » ?
+= Assister à
+- Attendre
+- Attaquer
+- Atteindre
+E: « To attend a meeting », c'est assister à une réunion. Attendre se dit « to wait ».
+I: Attendre se dit « to wait ».
+
+Q: Que veut dire le mot anglais « deception » ?
+= Une tromperie
+- Une déception
+- Une décision
+- Une exception
+E: « Deception » veut dire tromperie, mensonge. La déception se dit « disappointment ».
+I: La déception se dit « disappointment ».
+
+Q: Que veut dire le mot anglais « coin » ?
+= Une pièce de monnaie
+- Un coin de rue
+- Un coing
+- Une poche
+E: « A coin » est une pièce de monnaie. Le coin d'une rue se dit « corner ».
+I: On le met dans une tirelire.
+
+Q: Que veut dire le mot anglais « journey » ?
+= Un voyage
+- Une journée
+- Un journal
+- Un jour férié
+E: « Journey » désigne un trajet ou un voyage. Une journée se dit « a day ».
+I: On le fait d'un endroit à un autre.
+
+Q: Que veut dire le mot anglais « eventually » ?
+= Finalement
+- Éventuellement
+- Évidemment
+- Également
+E: « Eventually » veut dire finalement, au bout du compte. « Éventuellement » se dit « possibly ».
+I: Ce n'est pas « éventuellement ».
+
+Q: Que veut dire le mot anglais « to pretend » ?
+= Faire semblant
+- Prétendre à un titre
+- Prendre
+- Présenter
+E: « To pretend », c'est faire semblant. Les enfants « pretend to be pirates » : ils jouent à être des pirates.
+I: Les enfants le font en jouant.
+
+Q: En Angleterre, que veut dire le mot « chips » ?
+= Des frites
+- Des chips
+- Des biscuits
+- Des bonbons
+E: En Angleterre, « chips » désigne les frites, comme dans « fish and chips ». Les chips françaises s'y appellent « crisps ».
+I: Pense au « fish and chips ».
+
+# Bonjour dans le monde | bonjour-dans-le-monde | Saluer et remercier dans toutes les langues.
+
+Q: Dans quelle langue dit-on « Hola » pour dire bonjour ?
+= L'espagnol
+- L'italien
+- Le portugais
+- Le grec
+E: « Hola » est l'espagnol. En italien, on dit « ciao » ou « buongiorno » ; en portugais, « olá ».
+I: On le dit à Madrid.
+
+Q: Dans quelle langue dit-on « Jambo » pour dire bonjour ?
+= Le swahili
+- Le zoulou
+- Le wolof
+- Le yoruba
+E: « Jambo » est une salutation swahilie très connue des visiteurs du Kenya et de la Tanzanie. On dit aussi « Habari ».
+I: Une langue d'Afrique de l'Est.
+
+Q: Dans quelle langue dit-on « Arigatō » pour dire merci ?
+= Le japonais
+- Le chinois
+- Le coréen
+- Le thaï
+E: « Arigatō » veut dire merci en japonais. En chinois mandarin, on dit « xièxie ».
+I: La langue de Tokyo.
+
+Q: Dans quelle langue dit-on « Danke » pour dire merci ?
+= L'allemand
+- Le néerlandais
+- Le suédois
+- Le polonais
+E: « Danke » est l'allemand. En néerlandais, on dit « dank je ».
+I: La langue de Berlin.
+
+Q: Dans quelle langue dit-on « Namasté » pour saluer, les mains jointes ?
+= Le hindi
+- L'arabe
+- Le persan
+- Le turc
+E: « Namasté » est une salutation de l'Inde et du Népal, faite les mains jointes devant la poitrine.
+I: Une langue de l'Inde.
+
+Q: Dans quelle langue dit-on « Obrigado » pour dire merci ?
+= Le portugais
+- L'espagnol
+- L'italien
+- Le roumain
+E: « Obrigado » est le portugais, parlé au Portugal, au Brésil, en Angola ou au Mozambique. Une femme dit « obrigada ».
+I: On le dit à Rio et à Luanda.
+
+Q: Que veut dire « As-salâm alaykoum », en arabe ?
+= Que la paix soit sur vous
+- Bon appétit
+- À demain
+- Bonne route
+E: Cette salutation très répandue souhaite la paix. On y répond « Wa alaykoum as-salâm ».
+I: On y répond « Wa alaykoum as-salâm ».
+
+Q: Dans quelle langue dit-on « Nanga def ? » pour demander « Comment vas-tu ? » ?
+= Le wolof
+- Le bambara
+- Le haoussa
+- Le peul
+E: « Nanga def ? » est la salutation la plus courante au Sénégal. On répond « Maa ngi fi », « Je suis là ».
+I: La langue la plus parlée au Sénégal.
+
+Q: Dans quelle langue dit-on « Spasibo » pour dire merci ?
+= Le russe
+- Le polonais
+- Le grec
+- Le tchèque
+E: « Spasibo » est le russe. En polonais, on dit « dziękuję ».
+I: La langue de Moscou.
+
+Q: Dans quelle langue dit-on « Grazie » pour dire merci ?
+= L'italien
+- L'espagnol
+- Le portugais
+- Le roumain
+E: « Grazie » est l'italien. En espagnol, on dit « gracias ».
+I: La langue de Rome.
+
+# Langues et écritures | langues-et-ecritures | Alphabets, idéogrammes et langues les plus parlées.
+
+Q: Quelle langue compte le plus de locuteurs natifs au monde ?
+= Le chinois mandarin
+- L'anglais
+- L'espagnol
+- Le hindi
+E: Le mandarin est la langue maternelle du plus grand nombre de personnes. L'anglais est la langue la plus parlée si l'on compte aussi ceux qui l'ont apprise.
+I: Elle s'écrit avec des caractères.
+
+Q: Dans quel sens s'écrit l'arabe ?
+= De droite à gauche
+- De gauche à droite
+- De haut en bas
+- De bas en haut
+E: L'arabe, comme l'hébreu, s'écrit de droite à gauche. Les chiffres, eux, se lisent de gauche à droite.
+I: Comme l'hébreu.
+
+Q: Quel alphabet utilise-t-on pour écrire le russe ?
+= L'alphabet cyrillique
+- L'alphabet latin
+- L'alphabet grec
+- L'alphabet arabe
+E: L'alphabet cyrillique, inspiré du grec, sert aussi au bulgare, au serbe ou à l'ukrainien.
+I: Il est inspiré de l'alphabet grec.
+
+Q: Quelle est la première lettre de l'alphabet grec ?
+= Alpha
+- Bêta
+- Oméga
+- Gamma
+E: Alpha est la première lettre et oméga la dernière. Le mot « alphabet » vient des deux premières : alpha et bêta.
+I: Le mot « alphabet » commence par elle.
+
+Q: Quelle écriture, créée en 1949 par le Guinéen Solomana Kanté, sert à écrire les langues mandingues ?
+= Le n'ko
+- Le tifinagh
+- Le guèze
+- Le vaï
+E: Le n'ko s'écrit de droite à gauche. « N'ko » veut dire « je dis » dans toutes les langues mandingues. Le tifinagh sert aux langues berbères, le guèze à l'amharique.
+I: Son nom veut dire « je dis ».
+
+Q: Quelle est la langue officielle du Brésil ?
+= Le portugais
+- L'espagnol
+- Le brésilien
+- L'anglais
+E: Le Brésil, ancienne colonie portugaise, est le pays qui compte le plus de lusophones au monde.
+I: Le Brésil a été une colonie de ce pays.
+
+Q: Combien de langues officielles compte la Suisse ?
+= 4
+- 1
+- 2
+- 3
+E: La Suisse a quatre langues nationales : l'allemand, le français, l'italien et le romanche.
+I: L'allemand, le français, l'italien… et le romanche.
+
+Q: Quel système d'écriture permet aux personnes aveugles de lire avec les doigts ?
+= Le braille
+- Le morse
+- La langue des signes
+- La sténographie
+E: Louis Braille, aveugle depuis l'enfance, a inventé ce système de points en relief à 15 ans, vers 1824.
+I: Des points en relief.
+
+Q: Quel est le pays où l'on parle le plus de langues différentes ?
+= La Papouasie-Nouvelle-Guinée
+- La Chine
+- Les États-Unis
+- La Russie
+E: Plus de 800 langues sont parlées en Papouasie-Nouvelle-Guinée, un record mondial. Le Nigeria et l'Inde en comptent aussi des centaines.
+I: Une île du Pacifique, au nord de l'Australie.
+
+Q: Dans quel pays parle-t-on l'amharique ?
+= L'Éthiopie
+- Le Maroc
+- Le Soudan
+- Madagascar
+E: L'amharique est la langue officielle de l'Éthiopie. Il s'écrit avec son propre alphabet, l'écriture guèze.
+I: Le pays d'Addis-Abeba.

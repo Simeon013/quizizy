@@ -10,6 +10,7 @@ use App\Models\Partie;
 use App\Models\Question;
 use App\Models\Quiz;
 use App\Support\Gommettes;
+use App\Support\Illustrations;
 use App\Support\Onglets;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
@@ -93,6 +94,8 @@ class PartieController extends Controller
 
             return [
                 'enonce' => $question->enonce,
+                'illustration' => Illustrations::url($question->illustration),
+                'illustrationAlt' => $question->illustration_alt,
                 'explication' => $question->explication,
                 'juste' => $reponse->juste,
                 'tempsEcoule' => $reponse->choix_id === null,

@@ -1,0 +1,332 @@
+@nom Arts
+@slug arts
+@onglet lilas
+@description Peintres, sculpteurs, monuments et arts d'Afrique.
+
+# Peintres célèbres | peintres-celebres | Les grands noms de la peinture et leurs chefs-d'œuvre.
+
+Q: Quel peintre néerlandais a peint « La Nuit étoilée » ?
+= Vincent van Gogh
+- Rembrandt
+- Johannes Vermeer
+- Piet Mondrian
+E: Van Gogh peint « La Nuit étoilée » en 1889, depuis la maison de santé de Saint-Rémy-de-Provence. De son vivant, il n'a presque rien vendu.
+I: Il s'est coupé une partie de l'oreille.
+
+Q: Quel peintre espagnol a peint « Guernica », en 1937 ?
+= Pablo Picasso
+- Salvador Dalí
+- Francisco de Goya
+- Joan Miró
+E: « Guernica » dénonce le bombardement de la ville basque de Guernica pendant la guerre civile espagnole. Picasso est aussi l'un des inventeurs du cubisme.
+I: L'un des inventeurs du cubisme.
+
+Q: Qui a peint le plafond de la chapelle Sixtine, au Vatican ?
+= Michel-Ange
+- Raphaël
+- Léonard de Vinci
+- Le Caravage
+E: Michel-Ange peint le plafond de la chapelle Sixtine entre 1508 et 1512, dont la célèbre « Création d'Adam ». Il était aussi sculpteur : on lui doit le « David ».
+I: Il a aussi sculpté le « David ».
+
+Q: Quel peintre surréaliste espagnol a peint des montres molles ?
+= Salvador Dalí
+- Pablo Picasso
+- René Magritte
+- Joan Miró
+E: Dans « La Persistance de la mémoire », en 1931, Dalí peint des montres qui fondent comme du fromage. Il était aussi célèbre pour sa moustache.
+I: Il avait une moustache célèbre.
+
+Q: Quel peintre impressionniste a peint une longue série de « Nymphéas », dans son jardin de Giverny ?
+= Claude Monet
+- Auguste Renoir
+- Edgar Degas
+- Paul Cézanne
+E: Claude Monet a peint les nénuphars de son bassin de Giverny pendant près de trente ans. Son tableau « Impression, soleil levant » a donné son nom à l'impressionnisme.
+I: Son tableau a donné son nom à l'impressionnisme.
+
+Q: Quel peintre norvégien a peint « Le Cri » ?
+= Edvard Munch
+- Gustav Klimt
+- Egon Schiele
+- Paul Gauguin
+E: « Le Cri » d'Edvard Munch existe en plusieurs versions. Son personnage, les mains sur le visage, est devenu l'un des plus connus de l'art.
+I: Un peintre de Norvège.
+
+Q: Quelle peintre mexicaine est célèbre pour ses autoportraits aux sourcils qui se rejoignent ?
+= Frida Kahlo
+- Tamara de Lempicka
+- Georgia O'Keeffe
+- Berthe Morisot
+E: Frida Kahlo a peint de nombreux autoportraits, souvent alitée après un grave accident de bus subi dans sa jeunesse. Elle était mariée au peintre Diego Rivera.
+I: Elle était mariée à Diego Rivera.
+
+Q: Quel peintre néerlandais a peint « La Jeune Fille à la perle » ?
+= Johannes Vermeer
+- Rembrandt
+- Vincent van Gogh
+- Jérôme Bosch
+E: Vermeer, peintre de Delft, est célèbre pour sa lumière douce. On sait très peu de choses sur la jeune fille du tableau.
+I: Un peintre de Delft.
+
+Q: Quel peintre français a vécu à Tahiti et peint ses habitants ?
+= Paul Gauguin
+- Henri Matisse
+- Paul Cézanne
+- Georges Seurat
+E: Paul Gauguin s'installe en Polynésie à partir de 1891. Il meurt aux îles Marquises en 1903.
+I: Il est mort aux îles Marquises.
+
+Q: Quelle technique consiste à peindre avec de tout petits points de couleur pure ?
+= Le pointillisme
+- Le cubisme
+- Le fauvisme
+- L'aquarelle
+E: Le pointillisme, inventé par Georges Seurat, juxtapose des points de couleur que l'œil mélange de loin.
+I: Georges Seurat l'a inventé.
+
+# Monuments du monde | monuments-du-monde | Tours, temples, palais et merveilles de pierre.
+
+Q: Dans quelle ville se trouve la Sagrada Família, la basilique de Gaudí ?
+= Barcelone
+- Madrid
+- Séville
+- Lisbonne
+E: La construction de la Sagrada Família a commencé en 1882. L'architecte Antoni Gaudí y a travaillé plus de quarante ans.
+I: La grande ville de Catalogne.
+
+Q: Dans quel pays se trouve le Taj Mahal ?
+= L'Inde
+- Le Pakistan
+- L'Iran
+- Le Bangladesh
+E: L'empereur moghol Shah Jahan a fait bâtir le Taj Mahal, à Agra, en mémoire de son épouse Mumtaz Mahal.
+I: Il se trouve à Agra.
+
+Q: Dans quel pays se trouve la cité antique de Pétra, taillée dans la roche rose ?
+= La Jordanie
+- L'Égypte
+- Le Liban
+- La Syrie
+E: Pétra était la capitale des Nabatéens. Ses façades sont sculptées à même la falaise de grès.
+I: Sa capitale est Amman.
+
+Q: Dans quel pays se trouve le Machu Picchu, la cité inca des Andes ?
+= Le Pérou
+- La Bolivie
+- Le Chili
+- L'Équateur
+E: Le Machu Picchu, bâti au XVe siècle, domine la vallée de l'Urubamba. Les Espagnols ne l'ont jamais trouvé.
+I: Sa capitale est Lima.
+
+Q: Quel monument d'Athènes est un temple dédié à la déesse Athéna ?
+= Le Parthénon
+- Le Colisée
+- Le Panthéon de Rome
+- L'Acropole de Lindos
+E: Le Parthénon, construit au Ve siècle av. J.-C., domine Athènes du haut de l'Acropole.
+I: Il est en haut de l'Acropole.
+
+Q: Dans quelle ville se trouve le Colisée ?
+= Rome
+- Athènes
+- Naples
+- Istanbul
+E: Le Colisée, inauguré en l'an 80, pouvait accueillir des dizaines de milliers de spectateurs venus voir les combats de gladiateurs.
+I: Les gladiateurs y combattaient.
+
+Q: Dans quel pays se trouve le temple d'Angkor Vat ?
+= Le Cambodge
+- La Thaïlande
+- Le Viêt Nam
+- Le Laos
+E: Angkor Vat, bâti au XIIe siècle, est l'un des plus grands monuments religieux du monde. Il figure sur le drapeau du Cambodge.
+I: Il figure sur le drapeau du pays.
+
+Q: Quelle ville abrite la Statue de la Liberté ?
+= New York
+- Washington
+- Boston
+- Philadelphie
+E: La Statue de la Liberté a été offerte par la France aux États-Unis et inaugurée en 1886. Gustave Eiffel en a conçu la structure intérieure.
+I: Un cadeau de la France.
+
+Q: Dans quelle ville se trouve l'opéra aux toits en forme de voiles ?
+= Sydney
+- Melbourne
+- Auckland
+- Le Cap
+E: L'opéra de Sydney, dessiné par le Danois Jørn Utzon, a été inauguré en 1973. Il est inscrit au patrimoine mondial.
+I: En Australie.
+
+Q: Dans quelle ville se trouve la tour penchée la plus célèbre du monde ?
+= Pise
+- Venise
+- Florence
+- Bologne
+E: La tour de Pise, le clocher de la cathédrale, a commencé à pencher dès sa construction, au XIIe siècle, à cause d'un sol trop mou.
+I: Une ville de Toscane.
+
+# Arts d'Afrique | arts-d-afrique | Masques, bronzes, sculptures et artistes du continent.
+
+Q: Quelle célèbre tête sculptée de l'Égypte ancienne représente une reine, épouse d'Akhenaton ?
+= Le buste de Néfertiti
+- Le masque de Toutankhamon
+- Le Sphinx
+- La statue de Ramsès II
+E: Le buste de Néfertiti, sculpté vers 1345 av. J.-C., est conservé à Berlin. L'Égypte en réclame le retour.
+I: Il est conservé à Berlin.
+
+Q: De quel métal est fait le masque funéraire de Toutankhamon ?
+= L'or
+- L'argent
+- Le bronze
+- Le fer
+E: Le masque de Toutankhamon pèse plus de 10 kilos d'or. Le tombeau a été découvert presque intact en 1922 par Howard Carter.
+I: Le plus précieux des métaux.
+
+Q: Quelle ville nigériane a donné son nom à de célèbres têtes en terre cuite et en bronze, sculptées au Moyen Âge ?
+= Ifé
+- Lagos
+- Abuja
+- Kano
+E: Les têtes d'Ifé, ville sacrée des Yoruba, ont été réalisées entre le XIIe et le XVe siècle. Leur réalisme a stupéfié les Européens qui les ont découvertes.
+I: La ville sacrée des Yoruba.
+
+Q: Quelle culture ancienne du Nigeria a laissé des sculptures en terre cuite parmi les plus anciennes d'Afrique de l'Ouest ?
+= La culture Nok
+- La culture d'Ifé
+- La culture Sao
+- La culture Dogon
+E: Les terres cuites Nok ont plus de 2 000 ans. On les reconnaît à leurs yeux en amande, percés au centre.
+I: Un mot de trois lettres.
+
+Q: Dans quel pays se trouve le musée des Civilisations noires, ouvert en 2018 ?
+= Le Sénégal
+- La Côte d'Ivoire
+- Le Ghana
+- Le Bénin
+E: Le musée des Civilisations noires de Dakar a été inauguré en décembre 2018. Son projet remonte au premier Festival mondial des arts nègres, en 1966.
+I: À Dakar.
+
+Q: Quel artiste ghanéen est célèbre pour ses tentures faites de capsules de bouteilles aplaties ?
+= El Anatsui
+- Ousmane Sow
+- Romuald Hazoumè
+- Chéri Samba
+E: El Anatsui assemble des milliers de capsules en aluminium cousues avec du fil de cuivre, qui forment d'immenses tentures scintillantes.
+I: Il récupère des capsules de bouteilles.
+
+Q: Quel sculpteur sénégalais est célèbre pour ses géants, Massaï, Zoulous ou Peuls ?
+= Ousmane Sow
+- El Anatsui
+- Ousmane Sembène
+- Youssou N'Dour
+E: Ousmane Sow a exposé ses grandes sculptures sur le pont des Arts, à Paris, en 1999. Il est le premier Africain élu à l'Académie des beaux-arts, en 2013.
+I: Il a exposé sur le pont des Arts, à Paris.
+
+Q: Quel artiste béninois crée des masques à partir de bidons d'essence en plastique ?
+= Romuald Hazoumè
+- Dominique Zinkpè
+- Georges Adéagbo
+- Cyprien Tokoudagba
+E: Romuald Hazoumè transforme les bidons qui servent au trafic d'essence entre le Nigeria et le Bénin en visages expressifs.
+I: Ses masques sont faits de bidons.
+
+Q: Dans quel pays la peinture sur verre « souwère » est-elle une tradition populaire ?
+= Le Sénégal
+- Le Maroc
+- Le Kenya
+- L'Afrique du Sud
+E: Le souwère, du mot français « sous-verre », est peint à l'envers sur la vitre. Il est né au Sénégal au XIXe siècle.
+I: Son nom vient de « sous-verre ».
+
+Q: Quel peintre congolais est célèbre pour ses tableaux colorés remplis de phrases, comme des bandes dessinées ?
+= Chéri Samba
+- Ousmane Sow
+- Romuald Hazoumè
+- Ibrahim Mahama
+E: Chéri Samba, né en 1956, a commencé comme peintre d'enseignes à Kinshasa. Ses tableaux commentent la vie quotidienne avec humour, en mots et en images.
+I: Il a commencé par peindre des enseignes à Kinshasa.
+
+# Couleurs et techniques | couleurs-et-techniques | Mélanger, dessiner, sculpter : les secrets de l'atelier.
+
+Q: Quelle couleur obtient-on en mélangeant du bleu et du jaune ?
+= Le vert
+- Le violet
+- L'orange
+- Le marron
+E: En peinture, le bleu et le jaune donnent du vert. Le rouge et le bleu donnent du violet, le rouge et le jaune de l'orange.
+I: La couleur des feuilles.
+
+Q: Quelles sont les trois couleurs primaires du peintre ?
+= Le rouge, le jaune et le bleu
+- Le rouge, le vert et le bleu
+- Le noir, le blanc et le gris
+- L'orange, le vert et le violet
+E: En peinture traditionnelle, on part du rouge, du jaune et du bleu. Le rouge, le vert et le bleu sont les couleurs primaires de la lumière, celles des écrans.
+I: Le vert n'en fait pas partie.
+
+Q: Comment appelle-t-on une peinture faite sur un enduit frais, au mur ?
+= Une fresque
+- Une mosaïque
+- Une gravure
+- Une tapisserie
+E: La fresque se peint sur un enduit encore humide : en séchant, il emprisonne les pigments. Le plafond de la chapelle Sixtine en est une.
+I: Le plafond de la chapelle Sixtine en est une.
+
+Q: Comment appelle-t-on une image faite de petits morceaux de pierre ou de verre ?
+= Une mosaïque
+- Une fresque
+- Un vitrail
+- Une estampe
+E: La mosaïque assemble de petits fragments appelés tesselles. Les Romains en décoraient le sol de leurs maisons.
+I: Les petits morceaux s'appellent des tesselles.
+
+Q: Comment appelle-t-on un tableau qui représente des objets, des fruits ou des fleurs ?
+= Une nature morte
+- Un paysage
+- Un portrait
+- Une marine
+E: La nature morte met en scène des objets immobiles : fruits, vases, fleurs. Une marine représente la mer.
+I: Rien ne bouge sur ce tableau.
+
+Q: Quelle peinture se dilue avec de l'eau et donne des couleurs transparentes ?
+= L'aquarelle
+- La peinture à l'huile
+- L'acrylique
+- Le pastel
+E: L'aquarelle se pose en couches transparentes sur un papier épais. Le pastel est un bâton de couleur qu'on utilise à sec.
+I: Son nom vient du mot « eau » en italien.
+
+Q: Comment appelle-t-on un portrait que l'artiste fait de lui-même ?
+= Un autoportrait
+- Une caricature
+- Une silhouette
+- Un profil
+E: Rembrandt, Van Gogh ou Frida Kahlo ont réalisé des dizaines d'autoportraits.
+I: « Auto » veut dire « soi-même ».
+
+Q: Comment appelle-t-on les dessins ou peintures faits sur les murs de la ville, souvent à la bombe ?
+= Le graffiti
+- La fresque
+- Le pochoir
+- L'enluminure
+E: Le graffiti, ou street art, est né dans les rues de New York dans les années 1970. Le mot vient de l'italien « graffiare », griffer.
+I: Le mot vient de l'italien « griffer ».
+
+Q: Quel instrument de dessin est fait de bois brûlé ?
+= Le fusain
+- La sanguine
+- Le pastel
+- La gouache
+E: Le fusain est un bâton de bois carbonisé qui laisse un trait noir et charbonneux. La sanguine, elle, est une craie rouge.
+I: Il laisse un trait noir.
+
+Q: Quelle est la couleur complémentaire du bleu ?
+= L'orange
+- Le vert
+- Le violet
+- Le jaune
+E: La complémentaire d'une couleur primaire est le mélange des deux autres : pour le bleu, le rouge et le jaune donnent l'orange. Côte à côte, elles se font ressortir.
+I: Le mélange du rouge et du jaune.

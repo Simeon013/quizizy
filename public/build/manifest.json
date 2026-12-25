@@ -1,6 +1,6 @@
 {
-  "_AttenteRedaction-93MGVUCH.js": {
-    "file": "assets/AttenteRedaction-93MGVUCH.js",
+  "_AttenteRedaction-Bp1EFxJE.js": {
+    "file": "assets/AttenteRedaction-Bp1EFxJE.js",
     "name": "AttenteRedaction",
     "imports": [
       "__plugin-vue_export-helper-CS6j5NdQ.js",
@@ -71,6 +71,20 @@
   "_Gommette-DKxlh-9v.css": {
     "file": "assets/Gommette-DKxlh-9v.css",
     "src": "_Gommette-DKxlh-9v.css"
+  },
+  "_ImageCollee-BrtjYEeY.css": {
+    "file": "assets/ImageCollee-BrtjYEeY.css",
+    "src": "_ImageCollee-BrtjYEeY.css"
+  },
+  "_ImageCollee-C-g12HZ9.js": {
+    "file": "assets/ImageCollee-C-g12HZ9.js",
+    "name": "ImageCollee",
+    "imports": [
+      "__plugin-vue_export-helper-CS6j5NdQ.js"
+    ],
+    "css": [
+      "assets/ImageCollee-BrtjYEeY.css"
+    ]
   },
   "_Regle-CZnsz8_W.js": {
     "file": "assets/Regle-CZnsz8_W.js",
@@ -198,7 +212,7 @@
     "isDynamicEntry": true
   },
   "resources/js/app.js": {
-    "file": "assets/app-CCb74gQm.js",
+    "file": "assets/app-kkHG1Bos.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
@@ -233,7 +247,7 @@
       "resources/js/pages/Quiz.vue"
     ],
     "css": [
-      "assets/app-yMTLrCQb.css"
+      "assets/app-B6fCxzvY.css"
     ],
     "assets": [
       "assets/permanent-marker-latin-400-normal-BF23djCy.woff2",
@@ -247,20 +261,21 @@
     ]
   },
   "resources/js/pages/ARevoir.vue": {
-    "file": "assets/ARevoir-XTKJ3M4s.js",
+    "file": "assets/ARevoir-B187HTG4.js",
     "name": "ARevoir",
     "src": "resources/js/pages/ARevoir.vue",
     "isDynamicEntry": true,
     "imports": [
       "__plugin-vue_export-helper-CS6j5NdQ.js",
-      "resources/js/app.js"
+      "resources/js/app.js",
+      "_ImageCollee-C-g12HZ9.js"
     ],
     "css": [
-      "assets/ARevoir-CQzwKiqx.css"
+      "assets/ARevoir-B24W0rwe.css"
     ]
   },
   "resources/js/pages/Accueil.vue": {
-    "file": "assets/Accueil-1YhadluE.js",
+    "file": "assets/Accueil-BtkMnW3V.js",
     "name": "Accueil",
     "src": "resources/js/pages/Accueil.vue",
     "isDynamicEntry": true,
@@ -332,7 +347,7 @@
     ]
   },
   "resources/js/pages/Atelier/Index.vue": {
-    "file": "assets/Index-D0yqQZuH.js",
+    "file": "assets/Index-Dpn-Y9M0.js",
     "name": "Index",
     "src": "resources/js/pages/Atelier/Index.vue",
     "isDynamicEntry": true,
@@ -345,33 +360,33 @@
     ]
   },
   "resources/js/pages/Atelier/Nouveau.vue": {
-    "file": "assets/Nouveau-Cb1R_NEE.js",
+    "file": "assets/Nouveau-D1wOyAqk.js",
     "name": "Nouveau",
     "src": "resources/js/pages/Atelier/Nouveau.vue",
     "isDynamicEntry": true,
     "imports": [
       "__plugin-vue_export-helper-CS6j5NdQ.js",
-      "_AttenteRedaction-93MGVUCH.js"
+      "_AttenteRedaction-Bp1EFxJE.js"
     ],
     "css": [
       "assets/Nouveau-CgmPQkA8.css"
     ]
   },
   "resources/js/pages/Atelier/Quiz.vue": {
-    "file": "assets/Quiz-De3NBqMR.js",
+    "file": "assets/Quiz-BuzcosTb.js",
     "name": "Quiz",
     "src": "resources/js/pages/Atelier/Quiz.vue",
     "isDynamicEntry": true,
     "imports": [
       "__plugin-vue_export-helper-CS6j5NdQ.js",
-      "_AttenteRedaction-93MGVUCH.js"
+      "_AttenteRedaction-Bp1EFxJE.js"
     ],
     "css": [
       "assets/Quiz-BMcvzp5V.css"
     ]
   },
   "resources/js/pages/Auth/Connexion.vue": {
-    "file": "assets/Connexion-CzmYGl0a.js",
+    "file": "assets/Connexion-DQDcL293.js",
     "name": "Connexion",
     "src": "resources/js/pages/Auth/Connexion.vue",
     "isDynamicEntry": true,
@@ -384,7 +399,7 @@
     ]
   },
   "resources/js/pages/Auth/Inscription.vue": {
-    "file": "assets/Inscription-CXqubWmn.js",
+    "file": "assets/Inscription-CcGGO_hl.js",
     "name": "Inscription",
     "src": "resources/js/pages/Auth/Inscription.vue",
     "isDynamicEntry": true,
@@ -397,7 +412,7 @@
     ]
   },
   "resources/js/pages/Auth/NouveauMotDePasse.vue": {
-    "file": "assets/NouveauMotDePasse-DYfn7Yte.js",
+    "file": "assets/NouveauMotDePasse-C95KnkUt.js",
     "name": "NouveauMotDePasse",
     "src": "resources/js/pages/Auth/NouveauMotDePasse.vue",
     "isDynamicEntry": true,
@@ -410,7 +425,7 @@
     ]
   },
   "resources/js/pages/Auth/Oubli.vue": {
-    "file": "assets/Oubli-DCuWcjU9.js",
+    "file": "assets/Oubli-DbzwK3uw.js",
     "name": "Oubli",
     "src": "resources/js/pages/Auth/Oubli.vue",
     "isDynamicEntry": true,
@@ -436,7 +451,7 @@
     ]
   },
   "resources/js/pages/Cahier.vue": {
-    "file": "assets/Cahier-CAWf5Hvb.js",
+    "file": "assets/Cahier-IH7RhDDf.js",
     "name": "Cahier",
     "src": "resources/js/pages/Cahier.vue",
     "isDynamicEntry": true,
@@ -450,7 +465,7 @@
     ]
   },
   "resources/js/pages/Copie.vue": {
-    "file": "assets/Copie-Cy80kgZ8.js",
+    "file": "assets/Copie-BtjohKTb.js",
     "name": "Copie",
     "src": "resources/js/pages/Copie.vue",
     "isDynamicEntry": true,
@@ -458,6 +473,7 @@
       "__plugin-vue_export-helper-CS6j5NdQ.js",
       "_sons-CcegIDmd.js",
       "resources/js/app.js",
+      "_ImageCollee-C-g12HZ9.js",
       "_Ecrit-246Ezx6J.js",
       "_Gommette-C8gE2fwC.js"
     ],
@@ -465,17 +481,18 @@
       "node_modules/canvas-confetti/dist/confetti.module.mjs"
     ],
     "css": [
-      "assets/Copie-D-DkK6xB.css"
+      "assets/Copie-DRscWYj_.css"
     ]
   },
   "resources/js/pages/Direct/Ecran.vue": {
-    "file": "assets/Ecran-CXigCGUQ.js",
+    "file": "assets/Ecran-BuOXQj0d.js",
     "name": "Ecran",
     "src": "resources/js/pages/Direct/Ecran.vue",
     "isDynamicEntry": true,
     "imports": [
       "__plugin-vue_export-helper-CS6j5NdQ.js",
       "resources/js/app.js",
+      "_ImageCollee-C-g12HZ9.js",
       "_Regle-CZnsz8_W.js",
       "_http-CKiGomCL.js",
       "_direct-DD4vZ1Nb.js"
@@ -485,11 +502,11 @@
       "node_modules/canvas-confetti/dist/confetti.module.mjs"
     ],
     "css": [
-      "assets/Ecran-kQXrB8aJ.css"
+      "assets/Ecran-B2dSypYp.css"
     ]
   },
   "resources/js/pages/Direct/Manette.vue": {
-    "file": "assets/Manette-CGy4vIfx.js",
+    "file": "assets/Manette-BqeExzh3.js",
     "name": "Manette",
     "src": "resources/js/pages/Direct/Manette.vue",
     "isDynamicEntry": true,
@@ -504,7 +521,7 @@
     ]
   },
   "resources/js/pages/Direct/Rejoindre.vue": {
-    "file": "assets/Rejoindre-CFJn7c0R.js",
+    "file": "assets/Rejoindre-CmLPPrAP.js",
     "name": "Rejoindre",
     "src": "resources/js/pages/Direct/Rejoindre.vue",
     "isDynamicEntry": true,
@@ -517,7 +534,7 @@
     ]
   },
   "resources/js/pages/Erreur.vue": {
-    "file": "assets/Erreur-DjiQtqtG.js",
+    "file": "assets/Erreur-PNkdrt6p.js",
     "name": "Erreur",
     "src": "resources/js/pages/Erreur.vue",
     "isDynamicEntry": true,
@@ -554,7 +571,7 @@
     ]
   },
   "resources/js/pages/Partie.vue": {
-    "file": "assets/Partie-DtizSn7r.js",
+    "file": "assets/Partie-B-wCUP6b.js",
     "name": "Partie",
     "src": "resources/js/pages/Partie.vue",
     "isDynamicEntry": true,
@@ -562,16 +579,17 @@
       "__plugin-vue_export-helper-CS6j5NdQ.js",
       "_sons-CcegIDmd.js",
       "resources/js/app.js",
+      "_ImageCollee-C-g12HZ9.js",
       "_Ecrit-246Ezx6J.js",
       "_Regle-CZnsz8_W.js",
       "_http-CKiGomCL.js"
     ],
     "css": [
-      "assets/Partie-DuNh2mOE.css"
+      "assets/Partie-DCXKlNpN.css"
     ]
   },
   "resources/js/pages/Quiz.vue": {
-    "file": "assets/Quiz-TlRWeCU-.js",
+    "file": "assets/Quiz-B50yDkLJ.js",
     "name": "Quiz",
     "src": "resources/js/pages/Quiz.vue",
     "isDynamicEntry": true,

@@ -1,0 +1,496 @@
+@nom Sport
+@slug sport
+@onglet corail
+@description Football, Jeux olympiques et sports du monde entier.
+
+# Le football | le-football | Règles, légendes et grands clubs du ballon rond.
+
+Q: Combien de temps dure un match de football, sans les prolongations ?
+= 90 minutes
+- 60 minutes
+- 80 minutes
+- 120 minutes
+E: Un match se joue en deux mi-temps de 45 minutes, auxquelles l'arbitre ajoute le temps additionnel.
+I: Deux mi-temps de 45 minutes.
+
+Q: Quel joueur brésilien est le seul à avoir gagné trois Coupes du monde ?
+= Pelé
+- Ronaldo
+- Ronaldinho
+- Neymar
+E: Pelé a remporté la Coupe du monde en 1958, 1962 et 1970. Aucun autre joueur n'en a gagné trois.
+I: On l'appelait « le roi ».
+
+Q: Quel joueur peut toucher le ballon avec les mains, dans sa surface de réparation ?
+= Le gardien de but
+- Le capitaine
+- Le défenseur central
+- L'avant-centre
+E: Seul le gardien peut jouer le ballon à la main, et seulement dans sa propre surface de réparation.
+I: Il garde les cages.
+
+Q: Que signifie un carton rouge ?
+= Le joueur est expulsé
+- Le joueur reçoit un simple avertissement
+- L'équipe obtient un penalty
+- Le match est terminé
+E: Le carton rouge expulse le joueur, qui ne peut pas être remplacé. Deux cartons jaunes dans le même match valent un rouge.
+I: Il doit quitter le terrain.
+
+Q: Quel club anglais joue dans le stade d'Old Trafford ?
+= Manchester United
+- Liverpool
+- Arsenal
+- Chelsea
+E: Old Trafford, surnommé « le théâtre des rêves », est le stade de Manchester United depuis 1910.
+I: Ses joueurs sont surnommés « les Diables rouges ».
+
+Q: Quel Libérien a été, en 1995, le premier joueur africain à recevoir le Ballon d'or ?
+= George Weah
+- Samuel Eto'o
+- Didier Drogba
+- Roger Milla
+E: George Weah reçoit le Ballon d'or en 1995. Il deviendra plus tard président du Liberia, de 2018 à 2024.
+I: Il est ensuite devenu président de son pays.
+
+Q: Que siffle l'arbitre quand un attaquant reçoit le ballon en étant derrière la ligne des défenseurs adverses au moment de la passe ?
+= Un hors-jeu
+- Un corner
+- Une touche
+- Une sortie de but
+E: Un joueur est hors-jeu s'il est plus près de la ligne de but adverse que l'avant-dernier défenseur au moment où on lui passe le ballon, et qu'il participe à l'action.
+I: Il était trop en avant.
+
+Q: Quel club a remporté le plus de fois la Ligue des champions ?
+= Le Real Madrid
+- Le FC Barcelone
+- Le Bayern Munich
+- Liverpool
+E: Le Real Madrid a remporté la Coupe des clubs champions, devenue Ligue des champions, bien plus souvent que tous les autres clubs.
+I: Un club de la capitale espagnole.
+
+Q: Quel joueur argentin est surnommé « la Pulga », la puce ?
+= Lionel Messi
+- Diego Maradona
+- Sergio Agüero
+- Ángel Di María
+E: Lionel Messi doit ce surnom à sa petite taille quand il était enfant. Il a remporté la Coupe du monde 2022 avec l'Argentine.
+I: Il a joué longtemps au FC Barcelone.
+
+Q: Quel Camerounais a marqué à la Coupe du monde 1994, à 42 ans, un record encore jamais battu ?
+= Roger Milla
+- Samuel Eto'o
+- Rigobert Song
+- Patrick Mboma
+E: Roger Milla est le plus vieux buteur de l'histoire de la Coupe du monde. Ses danses près du poteau de corner sont restées célèbres.
+I: Il dansait près du poteau de corner.
+
+# La Coupe du monde | la-coupe-du-monde | Les grands moments de la compétition reine.
+
+Q: Quel pays a remporté la première Coupe du monde, en 1930 ?
+= L'Uruguay
+- Le Brésil
+- L'Argentine
+- L'Italie
+E: L'Uruguay a organisé et remporté la première Coupe du monde, en battant l'Argentine en finale.
+I: Le pays organisateur.
+
+Q: Quel pays a organisé la première Coupe du monde jouée en Afrique, en 2010 ?
+= L'Afrique du Sud
+- L'Égypte
+- Le Maroc
+- Le Nigeria
+E: L'Afrique du Sud a accueilli la Coupe du monde 2010, restée célèbre pour le bourdonnement des vuvuzelas. L'Espagne l'a remportée.
+I: Le son des vuvuzelas.
+
+Q: Tous les combien d'années la Coupe du monde de football a-t-elle lieu ?
+= Tous les 4 ans
+- Tous les 2 ans
+- Tous les 3 ans
+- Tous les 5 ans
+E: La Coupe du monde a lieu tous les quatre ans depuis 1930, sauf en 1942 et 1946, à cause de la Seconde Guerre mondiale.
+I: Comme les Jeux olympiques.
+
+Q: Quel pays africain a été le premier à atteindre les demi-finales d'une Coupe du monde, en 2022 ?
+= Le Maroc
+- Le Cameroun
+- Le Sénégal
+- Le Ghana
+E: Au Qatar, le Maroc élimine notamment l'Espagne et le Portugal avant de perdre en demi-finale contre la France. Le Cameroun, le Sénégal et le Ghana s'étaient arrêtés en quarts de finale.
+I: Les Lions de l'Atlas.
+
+Q: Quelle équipe a été championne du monde à domicile, en 1998 ?
+= La France
+- Le Brésil
+- L'Italie
+- L'Allemagne
+E: La France bat le Brésil 3-0 en finale au Stade de France, avec deux buts de la tête de Zinédine Zidane.
+I: Zinédine Zidane marque deux fois en finale.
+
+Q: Quel joueur a marqué un but de la main, la « main de Dieu », contre l'Angleterre en 1986 ?
+= Diego Maradona
+- Pelé
+- Lionel Messi
+- Michel Platini
+E: En quart de finale, l'Argentin Maradona marque de la main, puis inscrit quelques minutes plus tard l'un des plus beaux buts de l'histoire.
+I: Un Argentin, numéro 10.
+
+Q: Quelle équipe a remporté la Coupe du monde 2022, au Qatar ?
+= L'Argentine
+- La France
+- La Croatie
+- Le Maroc
+E: Après une finale spectaculaire terminée à 3-3 contre la France, l'Argentine l'emporte aux tirs au but.
+I: L'équipe de Messi.
+
+Q: Comment s'appelait le trophée remis aux champions du monde de 1930 à 1970 ?
+= La coupe Jules-Rimet
+- La coupe Henri-Delaunay
+- La coupe Davis
+- La coupe Stanley
+E: Elle portait le nom du président français de la FIFA. Le Brésil l'a gardée pour toujours après sa troisième victoire, en 1970. La coupe Henri-Delaunay récompense le champion d'Europe.
+I: Le nom d'un président français de la FIFA.
+
+Q: Combien d'équipes participent à la Coupe du monde 2026 ?
+= 48
+- 32
+- 24
+- 64
+E: L'édition 2026, organisée par les États-Unis, le Canada et le Mexique, est la première à réunir 48 équipes, contre 32 auparavant.
+I: Une fois et demie plus qu'avant.
+
+Q: Avec quel pays le Japon a-t-il organisé la Coupe du monde 2002 ?
+= La Corée du Sud
+- La Chine
+- La Thaïlande
+- L'Australie
+E: La Coupe du monde 2002 est la première jouée en Asie, et la première organisée par deux pays. Le Brésil l'a remportée.
+I: Un voisin dont la capitale est Séoul.
+
+# Les Jeux olympiques | les-jeux-olympiques | D'Olympie à Paris, les champions et les symboles des Jeux.
+
+Q: Dans quel pays sont nés les Jeux olympiques de l'Antiquité ?
+= La Grèce
+- L'Italie
+- L'Égypte
+- La Turquie
+E: Les Jeux antiques se tenaient à Olympie, en Grèce, en l'honneur de Zeus. La tradition les fait commencer en 776 av. J.-C.
+I: À Olympie.
+
+Q: Dans quelle ville se sont tenus les premiers Jeux olympiques modernes, en 1896 ?
+= Athènes
+- Paris
+- Londres
+- Rome
+E: Sous l'impulsion du Français Pierre de Coubertin, les premiers Jeux modernes ont lieu à Athènes, en 1896, en hommage à la Grèce antique.
+I: Un hommage aux Jeux antiques.
+
+Q: Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?
+= Paris
+- Los Angeles
+- Tokyo
+- Londres
+E: Paris a accueilli les Jeux en 2024, cent ans après ceux de 1924. Tokyo avait accueilli ceux de 2021, reportés d'un an.
+I: Cent ans après 1924.
+
+Q: Quel nageur américain détient le record du nombre de médailles d'or olympiques ?
+= Michael Phelps
+- Mark Spitz
+- Ian Thorpe
+- Ryan Lochte
+E: Michael Phelps a remporté 23 médailles d'or entre 2004 et 2016, un record absolu.
+I: Plus de vingt médailles d'or.
+
+Q: Quel sprinteur jamaïcain a couru le 100 mètres en 9,58 secondes, en 2009 ?
+= Usain Bolt
+- Carl Lewis
+- Asafa Powell
+- Yohan Blake
+E: À Berlin, en 2009, Usain Bolt court le 100 mètres en 9,58 secondes. Il a aussi remporté huit médailles d'or olympiques.
+I: On l'appelait « l'éclair ».
+
+Q: Quelle gymnaste roumaine a obtenu la première note parfaite de 10 aux Jeux olympiques, en 1976 ?
+= Nadia Comăneci
+- Simone Biles
+- Olga Korbut
+- Larissa Latynina
+E: À Montréal, à 14 ans, Nadia Comăneci obtient un 10 si inattendu que le tableau d'affichage, prévu pour trois chiffres, affiche 1,00.
+I: Elle avait 14 ans.
+
+Q: Quel coureur éthiopien a remporté le marathon olympique de Rome, en 1960, pieds nus ?
+= Abebe Bikila
+- Haile Gebreselassie
+- Kenenisa Bekele
+- Paul Tergat
+E: Abebe Bikila devient à Rome le premier champion olympique d'Afrique subsaharienne. Il gagne à nouveau le marathon à Tokyo, en 1964, cette fois en chaussures.
+I: Il a couru sans chaussures.
+
+Q: Qu'est-ce qui est allumé à Olympie puis porté jusqu'à la ville des Jeux ?
+= La flamme olympique
+- Le drapeau olympique
+- La première médaille
+- Une couronne de laurier
+E: La flamme est allumée à Olympie grâce aux rayons du soleil, concentrés par un miroir, puis transportée par des relayeurs jusqu'au pays hôte.
+I: Elle est allumée par le soleil.
+
+Q: Quelle ville accueillera les Jeux olympiques d'été de 2028 ?
+= Los Angeles
+- Brisbane
+- Madrid
+- Rome
+E: Los Angeles accueillera les Jeux en 2028, pour la troisième fois après 1932 et 1984. Ceux de 2032 auront lieu à Brisbane, en Australie.
+I: Une ville de Californie.
+
+Q: Quel Français a fait renaître les Jeux olympiques à la fin du XIXe siècle ?
+= Pierre de Coubertin
+- Jules Rimet
+- Henri Desgrange
+- Jean Bouin
+E: Pierre de Coubertin fonde le Comité international olympique en 1894 et lance les premiers Jeux modernes en 1896. Jules Rimet a créé la Coupe du monde de football.
+I: Un baron français.
+
+# Sports du monde | sports-du-monde | Rugby, tennis, basket, judo : règles et records.
+
+Q: Quelle distance parcourt-on lors d'un marathon ?
+= 42,195 km
+- 40 km
+- 21,1 km
+- 50 km
+E: Le marathon mesure 42,195 km. Le semi-marathon en fait la moitié, environ 21,1 km.
+I: Un peu plus de 42 km.
+
+Q: Combien de joueurs par équipe sont sur le terrain au basket ?
+= 5
+- 6
+- 7
+- 11
+E: Au basket, chaque équipe aligne cinq joueurs. Le volley en compte six, le handball sept.
+I: Moins qu'au volley.
+
+Q: Dans quel sport utilise-t-on un volant ?
+= Le badminton
+- Le tennis
+- Le squash
+- Le ping-pong
+E: Au badminton, on frappe un volant fait de plumes ou de plastique, qui peut dépasser 400 km/h lors des smashs les plus puissants.
+I: Il a des plumes.
+
+Q: Combien de points vaut un essai au rugby à XV ?
+= 5
+- 3
+- 4
+- 7
+E: Un essai rapporte 5 points, et la transformation qui suit 2 points de plus. Une pénalité ou un drop valent 3 points.
+I: Plus qu'une pénalité.
+
+Q: Quel grand tournoi de tennis se joue sur gazon, à Londres ?
+= Wimbledon
+- Roland-Garros
+- L'US Open
+- L'Open d'Australie
+E: Wimbledon, le plus ancien tournoi du Grand Chelem, se joue sur gazon. Roland-Garros se joue sur terre battue, à Paris.
+I: Les joueurs y portent du blanc.
+
+Q: Quelle est la couleur du maillot du leader du Tour de France ?
+= Jaune
+- Vert
+- Rouge
+- Bleu
+E: Le maillot jaune distingue le premier du classement général. Sa couleur viendrait de celle du papier du journal « L'Auto », qui a créé la course.
+I: Comme le papier du journal qui a créé la course.
+
+Q: Dans quel sport parle-t-on de « home run » ?
+= Le baseball
+- Le cricket
+- Le golf
+- Le hockey sur glace
+E: Au baseball, un « home run » est un coup qui permet au frappeur de faire le tour de toutes les bases d'un coup.
+I: Un sport très populaire aux États-Unis et au Japon.
+
+Q: Quel art martial japonais signifie « la voie de la souplesse » ?
+= Le judo
+- Le karaté
+- Le sumo
+- L'aïkido
+E: Le judo a été créé en 1882 par Jigoro Kano. « Ju » veut dire souplesse et « do » la voie.
+I: On y porte une ceinture de couleur.
+
+Q: Combien de trous compte un parcours de golf classique ?
+= 18
+- 9
+- 12
+- 24
+E: Un parcours classique compte 18 trous. Certains petits parcours n'en ont que 9.
+I: Deux fois neuf.
+
+Q: Quel boxeur, né Cassius Clay, disait « Vole comme un papillon, pique comme une abeille » ?
+= Mohamed Ali
+- Mike Tyson
+- Joe Frazier
+- George Foreman
+E: Champion du monde des poids lourds, Mohamed Ali bat George Foreman à Kinshasa en 1974, lors d'un combat resté légendaire.
+I: Il a combattu à Kinshasa en 1974.
+
+# Le football africain | le-football-africain | La CAN, les Lions, les Éléphants et les Super Eagles.
+
+Q: Que veut dire le sigle CAN, en football ?
+= Coupe d'Afrique des nations
+- Championnat africain national
+- Confédération africaine de nations
+- Coupe des associations nationales
+E: La Coupe d'Afrique des nations réunit les meilleures sélections du continent. La première édition a eu lieu en 1957, au Soudan.
+I: Une coupe entre sélections du continent.
+
+Q: Quel pays a remporté le plus de Coupes d'Afrique des nations ?
+= L'Égypte
+- Le Cameroun
+- Le Ghana
+- Le Nigeria
+E: L'Égypte, avec sept titres, est le pays le plus titré de la CAN. Elle en a gagné trois de suite, en 2006, 2008 et 2010.
+I: Les Pharaons.
+
+Q: Quel pays a organisé la CAN 2025 ?
+= Le Maroc
+- La Côte d'Ivoire
+- Le Sénégal
+- L'Égypte
+E: Le Maroc a accueilli la CAN 2025, jouée de décembre 2025 à janvier 2026. La Côte d'Ivoire avait organisé et remporté l'édition précédente.
+I: Le pays des Lions de l'Atlas.
+
+Q: Quel attaquant ivoirien, deux fois Ballon d'or africain, a été une légende de Chelsea ?
+= Didier Drogba
+- Yaya Touré
+- Salomon Kalou
+- Gervinho
+E: Didier Drogba a été élu meilleur joueur africain en 2006 et 2009. En 2012, il marque le but égalisateur et le tir au but décisif de la finale de la Ligue des champions.
+I: Il a offert la Ligue des champions 2012 à Chelsea.
+
+Q: Quel Ivoirien a été élu meilleur joueur africain quatre années de suite, de 2011 à 2014 ?
+= Yaya Touré
+- Didier Drogba
+- Kolo Touré
+- Wilfried Bony
+E: Yaya Touré, milieu de terrain passé par Barcelone et Manchester City, a été Ballon d'or africain quatre fois de suite.
+I: Son frère Kolo était aussi international.
+
+Q: Quel attaquant égyptien, star de Liverpool, est surnommé « le Pharaon » ?
+= Mohamed Salah
+- Mohamed Elneny
+- Ahmed Hossam
+- Mahmoud Trezeguet
+E: Mohamed Salah est devenu l'un des meilleurs buteurs de l'histoire de Liverpool.
+I: Il porte le maillot rouge de Liverpool depuis 2017.
+
+Q: Quel Sénégalais a été élu Ballon d'or africain en 2019 et en 2022 ?
+= Sadio Mané
+- El Hadji Diouf
+- Kalidou Koulibaly
+- Idrissa Gueye
+E: Sadio Mané a aussi offert au Sénégal sa première CAN, en 2022, en marquant le tir au but décisif.
+I: Il a marqué le tir au but de la victoire en 2022.
+
+Q: Quelle sélection est surnommée « les Lions indomptables » ?
+= Le Cameroun
+- Le Sénégal
+- Le Maroc
+- Le Ghana
+E: Les Lions indomptables du Cameroun ont atteint les quarts de finale de la Coupe du monde 1990. Le Sénégal, ce sont les Lions de la Teranga, et le Maroc les Lions de l'Atlas.
+I: Leur capitale est Yaoundé.
+
+Q: Quelle sélection est surnommée « les Super Eagles » ?
+= Le Nigeria
+- Le Ghana
+- La Zambie
+- L'Égypte
+E: Les Super Eagles du Nigeria ont remporté le tournoi olympique de football en 1996. Le Ghana, ce sont les Black Stars.
+I: Le grand voisin du Bénin.
+
+Q: Quelle équipe a remporté la CAN 2012, près du lieu où son équipe avait péri dans un accident d'avion en 1993 ?
+= La Zambie
+- Le Gabon
+- La Côte d'Ivoire
+- Le Ghana
+E: En 1993, l'avion de la sélection zambienne s'écrase au large du Gabon. En 2012, la Zambie remporte la CAN à Libreville, tout près de là.
+I: Les Chipolopolo.
+
+# Les règles du jeu | les-regles-du-jeu | Filets, raquettes et terrains : comment ça se joue ?
+
+Q: Combien de joueurs par équipe sont sur le terrain au volley-ball ?
+= 6
+- 5
+- 7
+- 9
+E: Au volley-ball, chaque équipe aligne six joueurs, qui tournent de poste à chaque fois qu'ils gagnent le service.
+I: Un de plus qu'au basket.
+
+Q: Au tennis, comment dit-on « zéro » en anglais ?
+= Love
+- Nil
+- Nothing
+- Null
+E: Au tennis, les points se comptent 15, 30, 40, jeu. Zéro se dit « love » en anglais : une origine possible serait le mot « l'œuf », pour sa forme ronde.
+I: En anglais, c'est un mot d'amour.
+
+Q: Au tennis, quel est le score après le premier point gagné dans un jeu ?
+= 15
+- 1
+- 10
+- 5
+E: Les points se comptent 15, 30, puis 40. À 40-40, on parle d'« égalité ».
+I: Puis viennent 30 et 40.
+
+Q: À quelle distance du but se tire un penalty, au football ?
+= 11 mètres
+- 9 mètres
+- 16 mètres
+- 20 mètres
+E: Le point de penalty est à 11 mètres de la ligne de but. La surface de réparation, elle, s'étend à 16,5 mètres.
+I: Un nombre qui fait penser à une équipe de football.
+
+Q: Combien de joueurs par équipe sont sur le terrain au handball ?
+= 7
+- 6
+- 5
+- 11
+E: Au handball, chaque équipe aligne six joueurs de champ et un gardien de but.
+I: Six joueurs et un gardien.
+
+Q: Au basket, combien de points vaut un panier tiré de loin, derrière la ligne à trois points ?
+= 3
+- 2
+- 1
+- 4
+E: Un tir derrière la ligne rapporte 3 points, un panier plus près 2 points, et un lancer franc 1 point.
+I: La ligne porte son nom.
+
+Q: Au badminton et au volley, au-dessus de quoi doit passer le volant ou le ballon ?
+= Le filet
+- La ligne de fond
+- La barre transversale
+- Le panier
+E: Au volley comme au badminton, le volant ou le ballon doit passer au-dessus du filet sans toucher le sol dans son propre camp.
+I: Il sépare les deux camps.
+
+Q: Dans quel sport marque-t-on un « but » en envoyant un palet dans la cage ?
+= Le hockey sur glace
+- Le curling
+- Le patinage
+- Le water-polo
+E: Au hockey sur glace, les joueurs poussent un palet en caoutchouc avec une crosse. Au curling, on fait glisser de lourdes pierres.
+I: On joue sur patins avec une crosse.
+
+Q: Au judo, comment s'appelle le point parfait qui met fin au combat ?
+= Ippon
+- Waza-ari
+- Yuko
+- Kimono
+E: L'ippon met immédiatement fin au combat. Le waza-ari est un avantage moindre ; le kimono est la tenue, appelée judogi.
+I: Il met fin au combat d'un coup.
+
+Q: Combien de sets faut-il gagner pour remporter un match masculin de Grand Chelem, au tennis ?
+= 3
+- 2
+- 4
+- 5
+E: En Grand Chelem, les hommes jouent en trois sets gagnants, donc cinq sets au plus. Les femmes jouent en deux sets gagnants.
+I: En cinq sets au plus.

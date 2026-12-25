@@ -12,6 +12,7 @@ use App\Models\Gommette;
 use App\Models\Partie;
 use App\Models\Question;
 use App\Support\Gommettes;
+use App\Support\Illustrations;
 use App\Support\Niveaux;
 use App\Support\Onglets;
 use Illuminate\Http\RedirectResponse;
@@ -76,6 +77,8 @@ class CahierController extends Controller
             'questions' => Question::with(['quiz.matiere', 'choix'])->findMany(array_slice($ids, 0, 30))
                 ->map(fn (Question $q) => [
                     'enonce' => $q->enonce,
+                    'illustration' => Illustrations::url($q->illustration),
+                    'illustrationAlt' => $q->illustration_alt,
                     'matiere' => $q->quiz->matiere->nom,
                     'onglet' => Onglets::couleur($q->quiz->matiere->onglet),
                 ])->values(),

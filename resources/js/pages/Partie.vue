@@ -12,6 +12,7 @@ import Gribouille from '../composants/Gribouille.vue';
 import Regle from '../composants/Regle.vue';
 import { envoyer } from '../lib/http';
 import { page as tournerPage } from '../lib/sons';
+import ImageCollee from '../composants/ImageCollee.vue';
 
 const props = defineProps({
     partie: { type: Object, required: true },
@@ -199,6 +200,7 @@ const noteVerte = computed(() => {
                         <span v-else-if="correction.points" class="points-gagnes note-rouge chiffres" aria-hidden="true">+{{ correction.points }}</span>
                     </div>
 
+                    <ImageCollee v-if="question.illustration" :src="question.illustration" :alt="question.illustrationAlt" />
                     <h1 class="t-question">{{ question.enonce }}</h1>
 
                     <div class="choix-liste">

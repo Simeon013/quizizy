@@ -1,0 +1,578 @@
+@nom Langue française
+@slug langue-francaise
+@onglet citron
+@description Orthographe, grammaire et expressions : les pièges du français.
+
+# Orthographe et grammaire | orthographe-et-grammaire | Les accords et les pluriels qui font douter.
+
+Q: Quel est le pluriel de « cheval » ?
+= Des chevaux
+- Des chevals
+- Des chevauxs
+- Des chevales
+E: La plupart des noms en -al font leur pluriel en -aux : un cheval, des chevaux. Quelques exceptions : des bals, des festivals, des carnavals.
+I: Comme « journal ».
+
+Q: Complète : « Elles se sont ___ la main. »
+= serré
+- serrées
+- serrés
+- serrer
+E: Le complément « la main » est placé après le verbe : le participe passé ne s'accorde pas. Elles se sont serré la main.
+I: Regarde ce qui vient après le verbe.
+
+Q: Quel mot est bien écrit ?
+= Bonhomme
+- Bonnhomme
+- Bonhome
+- Bonomme
+E: On écrit « bonhomme », avec un seul n et deux m. Au pluriel : des bonshommes.
+I: Un seul n.
+
+Q: Quel est le féminin de « acteur » ?
+= Actrice
+- Acteuse
+- Acteure
+- Actreuse
+E: Beaucoup de noms en -teur font leur féminin en -trice : acteur, actrice ; directeur, directrice.
+I: Comme « directeur ».
+
+Q: Dans « Le chat dort sur le canapé », quel est le sujet ?
+= Le chat
+- dort
+- sur le canapé
+- le canapé
+E: Le sujet fait l'action du verbe. Qui dort ? Le chat.
+I: Demande-toi : qui dort ?
+
+Q: Complète : « Il faut que tu ___ à l'heure. »
+= sois
+- es
+- soit
+- est
+E: « Il faut que » appelle le subjonctif. Avec « tu » : que tu sois. « Soit » s'emploie avec il ou elle.
+I: C'est le subjonctif, avec « tu ».
+
+Q: Lequel de ces mots est un adverbe ?
+= Rapidement
+- Rapide
+- Rapidité
+- Rapides
+E: L'adverbe modifie un verbe ou un adjectif : il court rapidement. Beaucoup d'adverbes se terminent en -ment.
+I: Il se termine souvent en -ment.
+
+Q: Quelle est la bonne orthographe ?
+= Malgré
+- Malgrés
+- Malgret
+- Malgrè
+E: « Malgré » est une préposition : elle ne prend jamais de s, et s'écrit avec un accent aigu.
+I: Un accent aigu, rien après.
+
+
+Q: Quel est le pluriel de « bijou » ?
+= Des bijoux
+- Des bijous
+- Des bijoues
+- Des bijou
+E: Sept noms en -ou prennent un x au pluriel : bijou, caillou, chou, genou, hibou, joujou et pou.
+I: Il est dans la liste de « caillou » et « hibou ».
+
+Q: Complète : « Les fleurs que j'ai ___ sont fanées. »
+= cueillies
+- cueilli
+- cueillis
+- cueillie
+E: Avec « avoir », le participe passé s'accorde avec le complément placé avant le verbe. Ici, « que » reprend « les fleurs », au féminin pluriel.
+I: Le complément est placé avant le verbe.
+# Le sens des mots | le-sens-des-mots | Synonymes, contraires et expressions imagées.
+
+Q: Quel mot est un synonyme de « rapide » ?
+= Véloce
+- Lent
+- Lourd
+- Paisible
+E: « Véloce » veut dire rapide, agile. Il a donné le mot « vélo ».
+I: Il a donné le mot « vélo ».
+
+Q: Quel est le contraire de « généreux » ?
+= Avare
+- Prodigue
+- Aimable
+- Riche
+E: L'avare garde tout pour lui. « Prodigue », au contraire, désigne quelqu'un qui dépense sans compter.
+I: Pense à la pièce de Molière.
+
+Q: Que signifie « avoir le cafard » ?
+= Être triste
+- Avoir peur
+- Être en colère
+- Avoir faim
+E: Avoir le cafard, c'est avoir des idées noires, comme l'insecte.
+I: L'insecte est noir.
+
+Q: Que veut dire « poser un lapin » ?
+= Ne pas venir à un rendez-vous
+- Faire une blague
+- Partir en courant
+- Offrir un cadeau
+E: Poser un lapin à quelqu'un, c'est le laisser attendre à un rendez-vous où l'on ne vient pas.
+I: Quelqu'un attend pour rien.
+
+Q: Qu'est-ce qu'un homonyme ?
+= Un mot qui se prononce comme un autre mais n'a pas le même sens
+- Un mot qui a le même sens qu'un autre
+- Un mot de sens contraire
+- Un mot venu d'une autre langue
+E: Les homonymes se prononcent pareil mais ne veulent pas dire la même chose : verre, vert, ver, vers.
+I: Pense à « vert » et « verre ».
+
+Q: Que veut dire « s'évertuer à » ?
+= Faire de grands efforts pour
+- Renoncer à
+- Se moquer de
+- Oublier de
+E: S'évertuer à faire quelque chose, c'est s'y appliquer avec beaucoup d'efforts.
+I: C'est le contraire d'abandonner.
+
+Q: De quelle langue vient le mot « algèbre » ?
+= De l'arabe
+- Du latin
+- Du grec
+- De l'anglais
+E: « Algèbre » vient de l'arabe « al-jabr », tiré du titre d'un traité du mathématicien al-Khwârizmî, au IXe siècle.
+I: Comme « zéro » et « chiffre ».
+
+Q: Qu'est-ce qu'un bibliophile ?
+= Une personne qui aime les livres
+- Un vendeur de bibles
+- Un collectionneur de timbres
+- Un employé de bibliothèque
+E: « Biblio » veut dire livre et « phile », qui aime. Le collectionneur de timbres est un philatéliste.
+I: « -phile » veut dire « qui aime ».
+
+Q: Quel est le contraire de « éphémère » ?
+= Durable
+- Bref
+- Passager
+- Fragile
+E: Est éphémère ce qui ne dure qu'un temps très court, comme l'insecte du même nom, qui vit très peu de temps une fois adulte.
+I: Ce qui dure longtemps.
+
+Q: Que veut dire « procrastiner » ?
+= Remettre à plus tard
+- Travailler très vite
+- Se plaindre sans cesse
+- Parler en public
+E: Le mot vient du latin « crastinus », « de demain ». Procrastiner, c'est toujours repousser au lendemain.
+I: Ce qu'on fait avec les devoirs qu'on n'a pas envie de faire.
+
+# Expressions imagées | expressions-imagees | Avoir un poil dans la main, tomber dans les pommes…
+
+Q: Que veut dire « avoir un poil dans la main » ?
+= Être paresseux
+- Être très poilu
+- Être maladroit
+- Être généreux
+E: Celui qui ne se sert jamais de ses mains pour travailler pourrait, dit-on, y laisser pousser un poil.
+I: Ce n'est pas un compliment pour un travailleur.
+
+Q: Que veut dire « tomber dans les pommes » ?
+= S'évanouir
+- Tomber d'un arbre
+- Avoir très faim
+- Se tromper
+E: Tomber dans les pommes, c'est perdre connaissance. L'expression viendrait de « tomber en pâmoison ».
+I: On perd connaissance.
+
+Q: Que veut dire « coûter les yeux de la tête » ?
+= Coûter très cher
+- Faire pleurer
+- Fatiguer la vue
+- Être gratuit
+E: Nos yeux sont si précieux qu'on ne les donnerait pas pour un objet ordinaire : ce qui coûte les yeux de la tête est hors de prix.
+I: Regarde ton porte-monnaie.
+
+Q: Que veut dire « mettre la main à la pâte » ?
+= Participer au travail
+- Faire du pain
+- Voler quelque chose
+- Se salir les mains par jeu
+E: Comme le boulanger qui pétrit, on met la main à la pâte quand on aide concrètement à faire le travail.
+I: On aide les autres.
+
+Q: Que veut dire « avoir la tête dans les nuages » ?
+= Être distrait et rêveur
+- Être très grand
+- Avoir de la fièvre
+- Avoir le vertige
+E: Celui qui a la tête dans les nuages est perdu dans ses pensées et ne fait pas attention à ce qui l'entoure.
+I: Il ne fait pas attention.
+
+Q: Que veut dire « casser les pieds à quelqu'un » ?
+= L'ennuyer, l'agacer
+- Lui faire mal
+- Le faire danser
+- L'aider à marcher
+E: Casser les pieds, c'est importuner quelqu'un, l'agacer à force d'insister.
+I: Rien à voir avec une blessure.
+
+Q: Que veut dire « mettre les pieds dans le plat » ?
+= Aborder maladroitement un sujet délicat
+- Renverser son repas
+- Arriver en retard
+- Manger trop vite
+E: On met les pieds dans le plat quand on parle sans délicatesse d'un sujet qu'il aurait mieux valu éviter.
+I: Une maladresse en paroles.
+
+Q: Que veut dire « avoir une mémoire d'éléphant » ?
+= Avoir une très bonne mémoire
+- Tout oublier
+- Être très lourd
+- Avoir de grandes oreilles
+E: L'éléphant est réputé se souvenir très longtemps des lieux et des autres éléphants. Celui qui a une mémoire d'éléphant n'oublie rien.
+I: L'éléphant n'oublie rien, dit-on.
+
+Q: Que veut dire « prendre ses jambes à son cou » ?
+= S'enfuir en courant
+- S'étirer
+- Faire une chute
+- Faire de la gymnastique
+E: Prendre ses jambes à son cou, c'est partir en courant le plus vite possible.
+I: On court très vite.
+
+Q: Que veut dire « il pleut des cordes » ?
+= Il pleut très fort
+- Il y a beaucoup de vent
+- Il fait très froid
+- Il pleut à peine
+E: La pluie tombe si fort que les gouttes semblent former des cordes tendues du ciel au sol.
+I: Prends ton parapluie.
+
+# Conjugaison | conjugaison | Passé simple, subjonctif et participes : les temps qui font hésiter.
+
+Q: Complète au passé simple : « Ils ___ la porte. » (ouvrir)
+= ouvrirent
+- ouvrèrent
+- ouvraient
+- ouvrissent
+E: Au passé simple, « ouvrir » se conjugue comme les verbes en -ir : ils ouvrirent. « Ouvraient » est l'imparfait, « ouvrissent » le subjonctif imparfait.
+I: Comme « ils finirent ».
+
+Q: Comment conjugue-t-on « voir » au futur, à la première personne du singulier ?
+= Je verrai
+- Je voirai
+- Je voierai
+- Je verrais
+E: Au futur, on écrit « je verrai », sans s. « Je verrais », avec un s, est le conditionnel.
+I: Pas de « s » au futur.
+
+Q: Complète : « Il faut que nous ___ attention. » (faire)
+= fassions
+- faisions
+- ferions
+- faisons
+E: Après « il faut que », on emploie le subjonctif : que nous fassions. « Faisions » est l'imparfait.
+I: Après « il faut que », le subjonctif.
+
+Q: Quel est le participe passé de « résoudre » ?
+= Résolu
+- Résout
+- Résoudu
+- Résolvé
+E: On dit « j'ai résolu le problème ». « Résout » est la forme du présent : il résout.
+I: « J'ai ___ l'énigme. »
+
+Q: Quel est l'infinitif du verbe dans « nous buvons » ?
+= Boire
+- Buver
+- Bouvoir
+- Buvoir
+E: « Boire » change de radical : je bois, nous buvons, ils boivent.
+I: On le fait avec un verre d'eau.
+
+Q: Complète : « Si j'___ le temps, je viendrais. »
+= avais
+- aurais
+- aurai
+- ai
+E: Après un « si » de condition, on n'emploie pas le conditionnel : « si j'avais… je viendrais ».
+I: Les « si » n'aiment pas les « -rais ».
+
+Q: Complète : « Elle ___ en 2010. » (naître, au passé composé)
+= est née
+- a né
+- a naît
+- est naît
+E: « Naître » se conjugue avec l'auxiliaire être, et le participe s'accorde avec le sujet : elle est née.
+I: Auxiliaire « être ».
+
+Q: Comment conjugue-t-on « dire » au présent, avec « vous » ?
+= Vous dites
+- Vous disez
+- Vous dîtes
+- Vous disiez
+E: Trois verbes font « -tes » avec vous au présent : vous dites, vous faites, vous êtes. « Vous disiez » est l'imparfait.
+I: Comme « vous faites ».
+
+Q: À quel temps est le verbe dans « nous chanterions » ?
+= Au conditionnel présent
+- Au futur simple
+- À l'imparfait
+- Au subjonctif présent
+E: La terminaison « -rions » est celle du conditionnel présent. Au futur, on dirait « nous chanterons ».
+I: Au futur, on dirait « chanterons ».
+
+Q: Quel est l'impératif de « aller » à la deuxième personne du singulier ?
+= Va
+- Vas
+- Vais
+- Vat
+E: À l'impératif, on écrit « va », sans s. Il prend un s seulement devant « y » : « vas-y ! »
+I: Comme dans « vas-y », mais sans le « y ».
+
+# Mots venus d'ailleurs | mots-venus-d-ailleurs | Le français a emprunté des mots au monde entier.
+
+Q: De quelle langue vient le mot « pyjama » ?
+= Du persan
+- Du japonais
+- Du russe
+- Du grec
+E: « Pyjama » vient du persan « pāy jāma », « vêtement pour les jambes ». Il est passé par l'hindi, puis par l'anglais.
+I: Il a voyagé par l'Inde avant d'arriver jusqu'à nous.
+
+Q: De quelle langue vient le mot « safari » ?
+= Du swahili
+- Du zoulou
+- Du portugais
+- De l'afrikaans
+E: En swahili, langue d'Afrique de l'Est, « safari » veut dire « voyage ». Le mot vient lui-même de l'arabe « safar ».
+I: Une langue parlée au Kenya et en Tanzanie.
+
+Q: De quelle langue vient le mot « robot » ?
+= Du tchèque
+- De l'anglais
+- Du japonais
+- De l'allemand
+E: Le mot a été créé en 1920 pour la pièce « R.U.R. » de l'écrivain tchèque Karel Čapek, à partir de « robota », le travail pénible.
+I: Il est né dans une pièce de théâtre de Prague.
+
+Q: D'où vient le mot « kangourou » ?
+= D'une langue aborigène d'Australie
+- De l'anglais
+- Du maori
+- Du latin
+E: Le mot vient du guugu yimithirr, une langue aborigène. L'équipage de James Cook l'a entendu en 1770, en Australie.
+I: Les premiers habitants de l'Australie.
+
+Q: De quelle langue vient le mot « chocolat » ?
+= Du nahuatl, la langue des Aztèques
+- Du portugais
+- De l'arabe
+- Du turc
+E: Le mot vient du nahuatl, la langue des Aztèques, et nous est arrivé par l'espagnol, avec la boisson au cacao.
+I: Le cacao vient d'Amérique centrale.
+
+Q: De quelle langue vient le mot « café » ?
+= De l'arabe
+- Du portugais
+- Du grec
+- De l'hindi
+E: Il vient de l'arabe « qahwa », passé par le turc « kahve » puis par l'italien « caffè ».
+I: Le café a d'abord été bu au Yémen.
+
+Q: De quelle langue vient le mot « bazar » ?
+= Du persan
+- Du chinois
+- De l'espagnol
+- Du russe
+E: En persan, « bāzār » désigne le marché. Le mot est arrivé en français par le portugais.
+I: Une langue parlée en Iran.
+
+Q: De quelle langue vient le mot « tsunami » ?
+= Du japonais
+- Du chinois
+- De l'hawaïen
+- De l'indonésien
+E: En japonais, « tsu » veut dire le port et « nami » la vague : la vague qui frappe le port.
+I: Une langue d'un pays d'îles souvent frappé par ces vagues.
+
+Q: De quelle langue vient le mot « kiosque » ?
+= Du turc
+- Du japonais
+- Du grec
+- Du russe
+E: « Kiosque » vient du turc « köşk », un pavillon de jardin. Le mot turc venait lui-même du persan.
+I: Une langue parlée à Istanbul.
+
+Q: D'où vient le mot « toboggan » ?
+= D'une langue amérindienne du Canada
+- Du russe
+- De l'italien
+- Du norvégien
+E: Le mot vient d'une langue algonquienne du Canada, où il désignait un traîneau. Il est arrivé en français par l'anglais canadien.
+I: Il désignait d'abord un traîneau sur la neige.
+
+# Le bon mot | le-bon-mot | Homophones, paronymes et mots qu'on écorche.
+
+Q: Complète : « Il est parti ___ Paris. »
+= à
+- a
+- as
+- ah
+E: « À » avec un accent est une préposition. « A » sans accent est le verbe avoir : on peut le remplacer par « avait ».
+I: On ne peut pas dire « avait » à la place.
+
+Q: Complète : « Le départ est ___ : il aura lieu dans une minute. »
+= imminent
+- éminent
+- immanent
+- émanant
+E: Imminent : qui va arriver très bientôt. Éminent : remarquable, supérieur aux autres.
+I: Il va arriver très bientôt.
+
+Q: Complète : « La ___ économique est difficile cette année. »
+= conjoncture
+- conjecture
+- jointure
+- conjugaison
+E: La conjoncture est la situation du moment. Une conjecture est une supposition.
+I: La situation du moment.
+
+Q: Comment s'écrit le mot qui veut dire « croissance, progrès » ?
+= Développement
+- Dévelloppement
+- Développemant
+- Dévellopement
+E: « Développement » s'écrit avec un seul l et deux p.
+I: Un « l », deux « p ».
+
+Q: Comment s'écrit le mot qu'on lit à l'entrée d'un hôtel, là où l'on reçoit les visiteurs ?
+= Accueil
+- Acceuil
+- Acueil
+- Accuiel
+E: Après un c ou un g, on écrit « ue » devant « il » pour garder le son dur : accueil, cercueil, orgueil.
+I: Comme « cercueil ».
+
+Q: Complète : « ___ à moi, je reste ici. »
+= Quant
+- Quand
+- Qu'en
+- Camp
+E: « Quant », avec un t, veut dire « en ce qui concerne ». « Quand », avec un d, parle du moment.
+I: « En ce qui me concerne… »
+
+Q: Complète : « Il voudrait ___ de temps. »
+= davantage
+- d'avantage
+- d'avantages
+- davantages
+E: « Davantage », en un seul mot, veut dire « plus ». « Un avantage », c'est autre chose : un bénéfice.
+I: En un seul mot quand il veut dire « plus ».
+
+Q: Complète : « Tu es ___ arriver à huit heures. »
+= censé
+- sensé
+- sancé
+- censer
+E: « Censé » veut dire « supposé ». « Sensé », avec un s, veut dire « qui a du bon sens ».
+I: Synonyme de « supposé ».
+
+Q: Comment s'écrit le mot qui désigne la cadence d'une musique ?
+= Rythme
+- Rhythme
+- Ryhtme
+- Rithme
+E: « Rythme » vient du grec « rhuthmos ». Le français a gardé le y et un h, placé juste après le t.
+I: Un « y », et le « h » vient après le « t ».
+
+Q: Complète : « Il se fait ___, rentrons. »
+= tard
+- tare
+- tar
+- tards
+E: « Tard » s'écrit avec un d, comme dans « tarder » et « retard ». Une tare est un défaut.
+I: Pense à « retard ».
+
+# Proverbes | proverbes | Complète les proverbes et trouve ce qu'ils veulent dire.
+
+Q: Complète le proverbe : « Petit à petit, l'oiseau fait son… »
+= nid
+- vol
+- chant
+- œuf
+E: « Petit à petit, l'oiseau fait son nid » : avec de la patience, on arrive au bout de ce qu'on entreprend.
+I: Il le construit brindille après brindille.
+
+Q: Complète le proverbe : « Qui vole un œuf vole un… »
+= bœuf
+- œuf
+- poulet
+- nid
+E: « Qui vole un œuf vole un bœuf » : celui qui commet une petite faute finira par en commettre de grandes.
+I: Ça rime avec « œuf ».
+
+Q: Complète le proverbe : « L'habit ne fait pas le… »
+= moine
+- roi
+- tailleur
+- bonheur
+E: « L'habit ne fait pas le moine » : il ne faut pas juger quelqu'un sur son apparence.
+I: Il porte une robe de bure.
+
+Q: Complète le proverbe : « Il ne faut pas vendre la peau de l'ours avant de l'avoir… »
+= tué
+- vu
+- acheté
+- mangé
+E: Ce proverbe rappelle qu'il ne faut pas se réjouir d'un succès avant de l'avoir obtenu.
+I: Le chasseur doit d'abord l'attraper.
+
+Q: Complète le proverbe : « Les chiens aboient, la caravane… »
+= passe
+- s'arrête
+- dort
+- recule
+E: « Les chiens aboient, la caravane passe » : on continue son chemin sans se soucier des critiques.
+I: Elle continue son chemin.
+
+Q: Que veut dire « Tel père, tel fils » ?
+= Les enfants ressemblent souvent à leurs parents
+- Un fils doit obéir à son père
+- Le fils remplace le père
+- Les pères sont sévères
+E: Ce proverbe dit que les enfants héritent souvent des qualités ou des défauts de leurs parents.
+I: Une histoire de ressemblance.
+
+Q: Complète le proverbe : « Il faut battre le fer pendant qu'il est… »
+= chaud
+- dur
+- neuf
+- froid
+E: Le forgeron frappe le fer quand il est chaud, car il se travaille alors facilement : il faut agir au bon moment.
+I: Le forgeron le sort du feu.
+
+Q: Complète le proverbe : « Après la pluie, le… »
+= beau temps
+- vent
+- froid
+- brouillard
+E: « Après la pluie, le beau temps » : les moments difficiles finissent toujours par passer.
+I: Le soleil revient.
+
+Q: Complète le proverbe : « Loin des yeux, loin du… »
+= cœur
+- corps
+- regard
+- chemin
+E: Ce proverbe dit que l'on oublie plus facilement ceux qu'on ne voit plus.
+I: L'organe des sentiments.
+
+Q: Complète le proverbe : « Qui sème le vent récolte la… »
+= tempête
+- pluie
+- moisson
+- poussière
+E: « Qui sème le vent récolte la tempête » : celui qui provoque des troubles en subira de pires.
+I: Bien pire que le vent.

@@ -1,0 +1,250 @@
+@nom Cinéma et dessins animés
+@slug cinema
+@onglet ciel
+@description Films, réalisateurs, dessins animés et coulisses du septième art.
+
+# Le cinéma | le-cinema | Des frères Lumière aux grands studios.
+
+Q: Quels frères français ont organisé la première projection publique et payante de cinéma, en 1895 ?
+= Les frères Lumière
+- Les frères Pathé
+- Les frères Montgolfier
+- Les frères Wright
+E: Le 28 décembre 1895, à Paris, Auguste et Louis Lumière projettent leurs films devant un public payant. Les Montgolfier ont inventé la montgolfière, les Wright l'avion.
+I: Leur nom évoque la clarté.
+
+Q: Quel acteur britannique a créé le personnage de Charlot, petit vagabond à canne et chapeau melon ?
+= Charlie Chaplin
+- Buster Keaton
+- Stan Laurel
+- Harold Lloyd
+E: Charlie Chaplin a fait de Charlot une star du cinéma muet, dans des films comme « Le Kid » ou « Les Temps modernes ».
+I: Une moustache et une démarche de canard.
+
+Q: Comment appelle-t-on le prix le plus célèbre du cinéma américain ?
+= L'Oscar
+- La Palme d'or
+- Le César
+- L'Ours d'or
+E: Les Oscars sont remis chaque année à Los Angeles depuis 1929. La Palme d'or récompense le meilleur film à Cannes, le César le cinéma français, l'Ours d'or le festival de Berlin.
+I: Une statuette dorée remise à Los Angeles.
+
+Q: Dans quelle ville se tient le festival qui remet la Palme d'or ?
+= Cannes
+- Venise
+- Berlin
+- Deauville
+E: Le Festival de Cannes a lieu chaque année en mai, sur la Côte d'Azur. Venise remet le Lion d'or, Berlin l'Ours d'or.
+I: Sur la Côte d'Azur.
+
+Q: Dans quel pays se trouve Bollywood, l'une des plus grandes industries du cinéma au monde ?
+= L'Inde
+- Le Pakistan
+- Le Bangladesh
+- Le Sri Lanka
+E: Bollywood, à Mumbai (ancienne Bombay), produit des centaines de films par an, souvent pleins de chansons et de danses. Le nom mêle « Bombay » et « Hollywood ».
+I: Le nom mêle Bombay et Hollywood.
+
+Q: Comment surnomme-t-on l'industrie du cinéma du Nigeria ?
+= Nollywood
+- Bollywood
+- Kollywood
+- Lollywood
+E: Nollywood produit chaque année un très grand nombre de films, ce qui en fait l'une des plus grandes industries du cinéma au monde par le nombre de films.
+I: N comme Nigeria.
+
+Q: Dans quel pays a lieu le Fespaco, le grand festival du cinéma africain ?
+= Le Burkina Faso
+- Le Sénégal
+- Le Mali
+- La Côte d'Ivoire
+E: Le Fespaco se tient à Ouagadougou tous les deux ans depuis 1969. Sa plus haute récompense est l'Étalon d'or de Yennenga.
+I: À Ouagadougou.
+
+Q: Quel réalisateur sénégalais est souvent appelé « le père du cinéma africain » ?
+= Ousmane Sembène
+- Djibril Diop Mambéty
+- Souleymane Cissé
+- Idrissa Ouédraogo
+E: Ousmane Sembène, aussi écrivain, a réalisé « La Noire de… » en 1966, l'un des premiers longs-métrages d'Afrique subsaharienne.
+I: Il était aussi romancier.
+
+Q: Quel réalisateur américain a réalisé « Les Dents de la mer », « E.T. » et « Jurassic Park » ?
+= Steven Spielberg
+- George Lucas
+- James Cameron
+- Martin Scorsese
+E: Steven Spielberg a signé ces trois immenses succès. George Lucas a créé « Star Wars », James Cameron « Titanic » et « Avatar ».
+I: Il a aussi réalisé « Indiana Jones ».
+
+Q: Comment s'appelle le dispositif qui permet de voir des images en relief au cinéma, avec des lunettes ?
+= La 3D
+- Le Technicolor
+- Le CinemaScope
+- Le ralenti
+E: En 3D, chaque œil reçoit une image légèrement différente, que le cerveau assemble en relief. Le CinemaScope est un format d'image très large.
+I: Trois dimensions.
+
+# Dessins animés | dessins-animes | Princesses, lions, poissons et robots.
+
+Q: Quel est le premier long-métrage d'animation de Walt Disney, sorti en 1937 ?
+= Blanche-Neige et les Sept Nains
+- Cendrillon
+- Pinocchio
+- Bambi
+E: « Blanche-Neige et les Sept Nains » a demandé des années de travail à des centaines d'artistes. « Pinocchio » et « Bambi » ont suivi.
+I: Sept petits hommes chantent en allant au travail.
+
+Q: Dans « Le Roi lion », comment s'appelle le lionceau héros ?
+= Simba
+- Mufasa
+- Scar
+- Nala
+E: Simba est le fils du roi Mufasa. Son oncle Scar complote pour prendre le trône. « Simba » veut dire « lion » en swahili.
+I: Son nom veut dire « lion » en swahili.
+
+Q: Dans « Le Roi lion », que veut dire « Hakuna matata » ?
+= Pas de soucis
+- Bonjour l'ami
+- Longue vie au roi
+- Le cercle de la vie
+E: « Hakuna matata » est une expression swahilie qui veut dire « il n'y a pas de problème ». Timon et Pumbaa en font leur devise.
+I: La devise de Timon et Pumbaa.
+
+Q: Dans « Le Monde de Nemo », quel est le poisson que son père cherche dans tout l'océan ?
+= Un poisson-clown
+- Un poisson-chirurgien
+- Un hippocampe
+- Un requin
+E: Nemo est un poisson-clown. Dory, qui aide son père Marin, est un poisson-chirurgien bleu.
+I: Orange à rayures blanches.
+
+Q: Quel studio a réalisé « Toy Story », le premier long-métrage entièrement en images de synthèse ?
+= Pixar
+- DreamWorks
+- Ghibli
+- Aardman
+E: « Toy Story », sorti en 1995, est le premier long-métrage entièrement réalisé en images de synthèse.
+I: Sa lampe de bureau saute dans le générique.
+
+Q: Quel studio japonais a réalisé « Le Voyage de Chihiro » et « Mon voisin Totoro » ?
+= Le studio Ghibli
+- Pixar
+- Toei Animation
+- DreamWorks
+E: Fondé notamment par Hayao Miyazaki, le studio Ghibli a reçu l'Oscar du meilleur film d'animation pour « Le Voyage de Chihiro ».
+I: Hayao Miyazaki y a travaillé.
+
+Q: Quel petit garçon africain, héros de Michel Ocelot, affronte la sorcière Karaba ?
+= Kirikou
+- Simba
+- Aya
+- Mowgli
+E: « Kirikou et la Sorcière », sorti en 1998, s'inspire de contes d'Afrique de l'Ouest. Kirikou est tout petit, mais très malin.
+I: Il est tout petit mais très malin.
+
+Q: Comment s'appelle l'ogre vert de DreamWorks qui vit dans un marais ?
+= Shrek
+- Hulk
+- Grinch
+- Fiona
+E: Shrek vit seul dans son marais jusqu'à ce qu'un âne bavard et une princesse changent sa vie. Fiona est la princesse.
+I: Il est accompagné d'un âne qui parle.
+
+Q: Dans « La Reine des neiges », quel est le prénom de la reine aux pouvoirs de glace ?
+= Elsa
+- Anna
+- Ariel
+- Raiponce
+E: Elsa crée de la glace et de la neige. Sa sœur Anna part à sa recherche avec Kristoff et le bonhomme de neige Olaf.
+I: Sa sœur s'appelle Anna.
+
+Q: Comment s'appelle la souris la plus célèbre de Disney ?
+= Mickey
+- Jerry
+- Speedy Gonzales
+- Minnie
+E: Mickey est apparu en 1928 dans « Steamboat Willie ». Jerry est la souris de « Tom et Jerry », et Minnie l'amie de Mickey.
+I: Il a de grandes oreilles rondes.
+
+# Personnages célèbres | personnages-celebres-du-cinema | Super-héros, sorciers et aventuriers de l'écran.
+
+Q: Quelle est l'identité secrète de Spider-Man ?
+= Peter Parker
+- Bruce Wayne
+- Clark Kent
+- Tony Stark
+E: Peter Parker a été mordu par une araignée. Bruce Wayne est Batman, Clark Kent Superman, Tony Stark Iron Man.
+I: Il a été mordu par une araignée.
+
+Q: Dans quelle ville vit Batman ?
+= Gotham City
+- Metropolis
+- New York
+- Smallville
+E: Batman veille sur Gotham City. Superman, lui, vit à Metropolis.
+I: Une ville sombre et inventée.
+
+Q: De quelle planète vient Superman ?
+= Krypton
+- Mars
+- Vulcain
+- Tatooine
+E: Superman est né sur Krypton, une planète détruite. La kryptonite, un minéral de sa planète, est sa seule faiblesse.
+I: Son unique faiblesse en porte le nom.
+
+Q: Dans quel pays imaginaire règne Black Panther ?
+= Le Wakanda
+- Le Zamunda
+- L'Atlantide
+- Asgard
+E: Le Wakanda est un pays africain inventé, très avancé grâce au vibranium. Zamunda est le royaume du film « Un prince à New York ».
+I: Son métal précieux est le vibranium.
+
+Q: Comment s'appelle l'école de sorcellerie de Harry Potter ?
+= Poudlard
+- Beauxbâtons
+- Durmstrang
+- Narnia
+E: Harry Potter étudie à Poudlard, « Hogwarts » en anglais. Beauxbâtons et Durmstrang sont deux autres écoles du même univers.
+I: En anglais, Hogwarts.
+
+Q: Dans « Star Wars », qui est le père de Luke Skywalker ?
+= Dark Vador
+- Obi-Wan Kenobi
+- Yoda
+- Han Solo
+E: « Je suis ton père » : la révélation de Dark Vador, dans « L'Empire contre-attaque », en 1980, est l'une des plus célèbres du cinéma.
+I: Il respire bruyamment sous son casque noir.
+
+Q: Quel agent secret britannique porte le matricule 007 ?
+= James Bond
+- Jason Bourne
+- Ethan Hunt
+- Johnny English
+E: James Bond a été créé par le romancier Ian Fleming en 1953. Ethan Hunt est le héros de « Mission impossible ».
+I: Il commande son cocktail « au shaker, pas à la cuillère ».
+
+Q: Quel singe géant grimpe en haut de l'Empire State Building, en 1933 ?
+= King Kong
+- Godzilla
+- Tarzan
+- César
+E: Dans le film de 1933, King Kong grimpe au sommet de l'Empire State Building en tenant Ann Darrow. Godzilla est un monstre japonais.
+I: Un gorille géant.
+
+Q: Quel célèbre archéologue au chapeau et au fouet a peur des serpents ?
+= Indiana Jones
+- Lara Croft
+- Allan Quatermain
+- Nathan Drake
+E: Joué par Harrison Ford, Indiana Jones déteste les serpents, comme le montre « Les Aventuriers de l'arche perdue », en 1981.
+I: Il est joué par Harrison Ford.
+
+Q: Quel extraterrestre au long cou veut « téléphoner maison » ?
+= E.T.
+- Alf
+- Yoda
+- Stitch
+E: Dans le film de Steven Spielberg, en 1982, E.T. se lie d'amitié avec le petit Elliott, qui l'aide à rentrer chez lui.
+I: Le film de Spielberg porte son nom.

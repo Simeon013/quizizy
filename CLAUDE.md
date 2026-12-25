@@ -95,9 +95,15 @@ L'aperçu d'un lien collé dans WhatsApp, Facebook ou un SMS : titre, descriptio
 - **Coût de l'IA** : journal `generations`, coût **estimé** d'après `eureka.atelier.prix` (prix publics en dollars par million de jetons, relevés le 3/12/2026 : à revoir s'ils changent ; un modèle absent est signalé et hors estimation). Comptes qui en demandent le plus, dernières demandes déclinées ou en échec.
 - **Comptes** : nom, adresse **masquée** (`s•••@domaine`), inscription, dernière partie, copies, quiz écrits, propositions IA ; recherche par nom (`%` et `_` cherchés tels quels). Jamais une adresse entière, ni le contenu d'une copie.
 
-## Contenu
+## Contenu (1000 questions, 25 décembre 2026)
 
-`database/seeders/contenu/*.php` : une matière par fichier, **le premier choix de chaque question est le bon** (mélangé à l'affichage). `ContenuSeeder` met à jour par slug et peut tourner en production ; il ne remplace jamais les questions d'un quiz déjà joué (la suppression effacerait les réponses en cascade). Chaque question a 4 choix, une explication et un indice : un test le vérifie. **Aucun chiffre ni fait sans être sûr** : une phrase non vérifiée (« popularisée par Baudelaire ») a été retirée.
+19 matières, 100 quiz de 10 questions, tout public, international et Afrique/Bénin : sciences, histoire (dont préhistoire), géographie (capitales, monnaies, 60 drapeaux), langue française, culture générale, Afrique, Bénin, sport, nature, arts, musique, cinéma, littérature, maths et logique, langues du monde, technologie, cuisine, mythologie, jeux.
+
+- **On écrit les fiches `database/seeders/sources/*.txt`, jamais les `contenu/*.php`** : `python3 database/seeders/sources/generer.py` les régénère (et vérifie 2 ou 4 choix distincts, explication, indice). Format : `@nom/@slug/@onglet/@description`, `# Titre | slug | description`, `Q:` énoncé, `=` bonne réponse (toujours la première), `-` mauvaises, `E:` explication, `I:` indice, `IMG: chemin | alt` facultatif. « Vrai ou faux » : deux choix, Vrai/Faux.
+- Deux énoncés identiques dans un quiz ne sont permis qu'avec une image différente (drapeaux) : un test le vérifie.
+- **Images de question** (`questions.illustration`, `illustration_alt`) : SVG sources dans `resources/illustrations/` (drapeaux : paquet `flag-icons`, MIT), publiés par le seeder dans `public/illustrations/<empreinte>.svg` (ignoré par git) après `Illustrations::neutraliser()`, qui renomme tous les `id` : le nom du fichier et son contenu ne trahissent jamais la réponse. L'alt est neutre (« Un drapeau à reconnaître »). Affichées en photo scotchée (`ImageCollee.vue`) dans la partie, la copie, « À revoir » et le grand écran du direct.
+- `ContenuSeeder` met à jour par slug et peut tourner en production ; il ne remplace jamais les questions d'un quiz déjà joué (la suppression effacerait les réponses en cascade) : en local, un quiz joué garde son ancienne version.
+- **Aucun chiffre ni fait sans être sûr** : seulement des faits établis et durables (pas de champion en titre, pas de classement qui bouge) ; un fait douteux est vérifié ou retiré (le point culminant du Bénin, contesté depuis 2026, a été retiré). Pas de doublon entre matières : chercher l'énoncé et la réponse dans toutes les fiches avant d'ajouter.
 
 Couleurs d'onglet : liste fermée `App\Support\Onglets`, jamais une couleur libre.
 

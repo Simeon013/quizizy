@@ -14,7 +14,7 @@ it('démarre une partie en invité et affiche la première question sans la rép
     $this->get("/parties/{$id}")->assertOk()->assertInertia(fn (Page $p) => $p
         ->component('Partie')
         ->where('question.numero', 1)
-        ->where('question.total', 8)
+        ->where('question.total', 10)
         ->has('question.choix', 4)
         ->missing('question.choix.0.juste')
         ->where('question.indice', null));
@@ -109,7 +109,7 @@ it('ne démarre pas le chrono de la question suivante avant qu\'on la demande', 
 
 it('termine la partie et rend une copie corrigée', function () {
     $id = demarrerPartie();
-    for ($i = 0; $i < 8; $i++) {
+    for ($i = 0; $i < 10; $i++) {
         $correction = repondre($id, juste: $i !== 0)->json();
     }
     expect($correction['termine'])->toBeTrue();
@@ -117,11 +117,11 @@ it('termine la partie et rend une copie corrigée', function () {
     $this->get("/parties/{$id}")->assertRedirect("/parties/{$id}/copie");
     $this->get("/parties/{$id}/copie")->assertOk()->assertInertia(fn (Page $p) => $p
         ->component('Copie')
-        ->where('partie.bonnes', 7)
-        ->where('partie.total', 8)
-        ->where('partie.surVingt', 17.5)
+        ->where('partie.bonnes', 9)
+        ->where('partie.total', 10)
+        ->where('partie.surVingt', 18)
         ->where('invite', true)
-        ->has('questions', 8)
+        ->has('questions', 10)
         ->has('questions.0.choix', 4)
         ->has('gommettes', 0));
 });
@@ -131,7 +131,7 @@ it('décerne des gommettes à un joueur connecté', function () {
     $this->actingAs($user);
 
     $id = demarrerPartie();
-    for ($i = 0; $i < 8; $i++) {
+    for ($i = 0; $i < 10; $i++) {
         repondre($id, juste: true);
     }
 

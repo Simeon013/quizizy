@@ -53,7 +53,7 @@ it('ouvre une salle avec un code à six chiffres, réservée aux comptes', funct
     $this->post('/quiz/le-corps-humain/direct')->assertRedirect('/connexion');
 
     $salle = ouvrirSalle();
-    expect($salle->code)->toMatch('/^\d{6}$/')->and($salle->etat)->toBe('attente')->and($salle->total())->toBe(8);
+    expect($salle->code)->toMatch('/^\d{6}$/')->and($salle->etat)->toBe('attente')->and($salle->total())->toBe(10);
 
     $this->get("/animer/{$salle->id}")->assertOk()->assertInertia(fn (Page $p) => $p
         ->component('Direct/Ecran')->where('etat.code', $salle->code)->where('etat.etat', 'attente'));
@@ -120,7 +120,7 @@ it('déroule une partie : question, réponses, correction, palmarès, podium', f
     expect($ecran['etat'])->toBe('question')->and($ecran['question']['numero'])->toBe(2);
 
     // On saute à la fin.
-    for ($i = 2; $i <= 8; $i++) {
+    for ($i = 2; $i <= 10; $i++) {
         commande($salle, 'corriger')->assertOk();
         commande($salle, 'suivante')->assertOk();
     }

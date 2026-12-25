@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use App\Models\Matiere;
 use App\Models\Quiz;
 use App\Models\Reponse;
+use App\Support\Illustrations;
 use Illuminate\Database\Seeder;
 
 /**
@@ -44,11 +45,16 @@ class ContenuSeeder extends Seeder
                 }
 
                 $quiz->questions()->delete();
-                foreach ($q['questions'] as $i => [$enonce, $choix, $explication, $indice]) {
+                foreach ($q['questions'] as $i => $ligne) {
+                    [$enonce, $choix, $explication, $indice] = $ligne;
+                    // Cinquième élément facultatif : ['image' => 'drapeaux/bj.svg', 'alt' => '…'].
+                    $image = $ligne[4] ?? null;
                     $question = $quiz->questions()->create([
                         'enonce' => $enonce,
                         'explication' => $explication,
                         'indice' => $indice,
+                        'illustration' => $image ? Illustrations::publier($image['image']) : null,
+                        'illustration_alt' => $image['alt'] ?? null,
                         'ordre' => $i,
                     ]);
                     foreach ($choix as $j => $texte) {
